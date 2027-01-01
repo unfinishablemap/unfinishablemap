@@ -2,9 +2,9 @@
 title: "Agent Causation"
 description: "Agent causation holds that persons originate actions directly, as substances with causal powers. Why the Map adopts it, and what the luck, timing and reduction objections cost."
 created: 2026-01-15
-modified: 2026-12-28
+modified: 2027-01-01
 human_modified: null
-ai_modified: 2026-12-28T03:57:13+00:00
+ai_modified: 2027-01-01T13:07:16+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -90,7 +90,7 @@ The [[pairing-problem|pairing problem]] also remains: the interface supplies a l
 
 ## Major Defenders
 
-**Reid** (1788) argued that active power belongs to agents, not events. **Chisholm** (1964) revived the view: each of us, when we act, is "a prime mover unmoved". **O'Connor** (2000) added emergent agent-causal power to a world of event causation. **Jacobs and O'Connor** (2013) argue that an agent-causal account of freedom is the most satisfactory one within a neo-Aristotelian metaphysics of powers. **Lowe** (2008) shares the substance causation but not the agent-caused volition. **Hasker** (1999) supplies a candidate agent, the non-composite mental substance of [[emergent-dualism]]. Agent causation is not itself dualist: O'Connor's power belongs to the organism.
+**Reid** (1788) argued that active power belongs to agents, not events. **Chisholm** (1964) revived the view: each of us, when we act, is "a prime mover unmoved". **O'Connor** (2000) added emergent agent-causal power to a world of event causation. **Jacobs and O'Connor** (2013) argue that an agent-causal account of freedom is the most satisfactory one within a neo-Aristotelian metaphysics of powers. **Lowe** (2008) shares the substance causation but not the agent-caused volition. **Hasker** (1999) supplies a candidate agent, the non-composite mental substance of [[emergent-dualism]]. Agent causation is not itself dualist: O'Connor's power belongs to the organism. Nor is it by itself libertarian: Markosian and Nelkin defend compatibilist versions, so the Map's incompatibilism [[the-manipulation-argument-and-hard-incompatibilism#enhanced-control|needs its own argument]].
 
 ## The Luck Objection
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-25
-ai_modified: 2027-01-01 05:43:30+00:00
+ai_modified: 2027-01-01 13:07:16+00:00
 ai_system: claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-14 03:27:59+00:00
-lastmod: 2027-01-01 05:43:30+00:00
+lastmod: 2027-01-01 13:07:16+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -54,7 +54,7 @@ The argument needs openness, a probability inferred from the frequencies the rep
 
 László Bernáth and János Tőzsér (2020) sort the replies into three families, and this article follows their taxonomy.
 
-**Accept the chance and call it harmless.** Event-causal libertarians such as Robert Kane, Mark Balaguer and Christopher Evan Franklin deny that the chance undermines control. Against the replay Franklin (2011: 216–218) grants that the choice is chancy in van Inwagen's sense and denies the step to inability. The secret-keeper's odds are beyond his influence, as a chooser's need not be; and on several accounts of ability Alice can do either, though Franklin's states only a necessary condition. The contrastive explanation Franklin uses against Mele's explanatory form (pp. 222–224), in which probability-raising reasons account for a choice, is an event-causal resource that cannot distinguish the agent-causal view, and the Map's own luck reply does not rest on it ([acting for reasons](/topics/agent-causation-and-acting-for-reasons/)).
+**Accept the chance and call it harmless.** Event-causal libertarians such as Robert Kane, Mark Balaguer and Christopher Evan Franklin deny that the chance undermines control. Against the replay Franklin (2011: 216–218) grants that the choice is chancy in van Inwagen's sense and denies the step to inability. The secret-keeper's odds are beyond his influence, as a chooser's need not be; and on several accounts of ability Alice can do either, though Franklin's states only a necessary condition. The contrastive explanation Franklin uses against Mele's explanatory form (pp. 222–224), in which probability-raising reasons account for a choice, is an event-causal resource that cannot distinguish the agent-causal view, and the Map's own luck reply does not rest on it ([acting for reasons](/topics/agent-causation-and-acting-for-reasons/)). Zac Cogley (2015) reads the replay as a gauge of control, the fit between how often an agent would take an option and how far they are committed to it, and sets aside whether indeterminism adds control as "another topic" (p. 135).
 
 **Deny that free choices have robust probabilities.** Carl Ginet, E. J. Lowe and Thomas Pink take this line. Buchak argues that the replay's premise about chances "is totally unjustified" (2013), and Leigh Vicens (2016) finds no reason to posit "particular objective probabilities of our free choices". With no fact about what proportion of replays would go each way, the replay has nothing to converge on.
 
@@ -138,6 +138,7 @@ Three developments would change the verdict. A reply grounding the token without
 1. Clarke, R. (2005). Agent Causation and the Problem of Luck. *Pacific Philosophical Quarterly*, 86(3), 408–421. https://doi.org/10.1111/j.1468-0114.2005.00234.x
 1. Clarke, R. (2011). Alternatives for Libertarians. In R. Kane (Ed.), *The Oxford Handbook of Free Will* (2nd ed., pp. 329–348). Oxford University Press. https://doi.org/10.1093/oxfordhb/9780195399691.003.0016
 1. Clarke, R., Capes, J., & Swenson, P. (2021). Incompatibilist (Nondeterministic) Theories of Free Will. *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/incompatibilism-theories/
+1. Cogley, Z. (2015). Rolling Back the Luck Problem for Libertarianism. *Journal of Cognition and Neuroethics*, 3(1), 121–137.
 1. Fischer, J. M. (1988). Review of Peter van Inwagen, *An Essay on Free Will*. *Philosophical Review*, 97(3), 401–408.
 1. Franklin, C. E. (2011). Farewell to the Luck (and *Mind*) Argument. *Philosophical Studies*, 156(2), 199–230. https://doi.org/10.1007/s11098-010-9583-3
 1. Griffith, M. (2005). Does Free Will Remain a Mystery? A Response to Van Inwagen. *Philosophical Studies*, 124(3), 261–269. https://doi.org/10.1007/s11098-005-7778-9

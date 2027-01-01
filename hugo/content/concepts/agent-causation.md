@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-12-28 03:57:13+00:00
+ai_modified: 2027-01-01 13:07:16+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -29,7 +29,7 @@ concepts:
 - '[[emergence]]'
 - '[[compatibilist-symmetry-challenge]]'
 created: 2026-01-15
-date: &id001 2026-12-28
+date: &id001 2027-01-01
 description: Agent causation holds that persons originate actions directly, as substances
   with causal powers. Why the Map adopts it, and what the luck, timing and reduction
   objections cost.
@@ -37,7 +37,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-28 03:57:13+00:00
-lastmod: 2026-12-28 03:57:13+00:00
+lastmod: 2027-01-01 13:07:16+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -94,7 +94,7 @@ The [pairing problem](/concepts/pairing-problem/) also remains: the interface su
 
 ## Major Defenders
 
-**Reid** (1788) argued that active power belongs to agents, not events. **Chisholm** (1964) revived the view: each of us, when we act, is "a prime mover unmoved". **O'Connor** (2000) added emergent agent-causal power to a world of event causation. **Jacobs and O'Connor** (2013) argue that an agent-causal account of freedom is the most satisfactory one within a neo-Aristotelian metaphysics of powers. **Lowe** (2008) shares the substance causation but not the agent-caused volition. **Hasker** (1999) supplies a candidate agent, the non-composite mental substance of [emergent-dualism](/concepts/emergent-dualism/). Agent causation is not itself dualist: O'Connor's power belongs to the organism.
+**Reid** (1788) argued that active power belongs to agents, not events. **Chisholm** (1964) revived the view: each of us, when we act, is "a prime mover unmoved". **O'Connor** (2000) added emergent agent-causal power to a world of event causation. **Jacobs and O'Connor** (2013) argue that an agent-causal account of freedom is the most satisfactory one within a neo-Aristotelian metaphysics of powers. **Lowe** (2008) shares the substance causation but not the agent-caused volition. **Hasker** (1999) supplies a candidate agent, the non-composite mental substance of [emergent-dualism](/concepts/emergent-dualism/). Agent causation is not itself dualist: O'Connor's power belongs to the organism. Nor is it by itself libertarian: Markosian and Nelkin defend compatibilist versions, so the Map's incompatibilism [needs its own argument](/topics/the-manipulation-argument-and-hard-incompatibilism/#enhanced-control).
 
 ## The Luck Objection
 

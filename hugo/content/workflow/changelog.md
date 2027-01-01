@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 13:07 UTC - refine-draft
+- **Status**: Success
+- **Files**: the-manipulation-argument-and-hard-incompatibilism (2,633 to 3,407), agent-causation (3,199 to 3,219), rollback-argument-against-agent-causation (3,236 to 3,296)
+- **Changes**: Folded the enhanced-control problem and the parity challenge into the manipulation-argument page (new section, 11 references, six corrected sentences on Pereboom); one sentence each on the other two.
+
 ## 2027-01-01 12:28 UTC - refine-draft
 - **Status**: Success
 - **Files**: consciousness-and-language-interface (3,740 to 3,739), tool-that-cannot-say-its-user (4,679 to 4,694), inner-speech-and-anendophasia (3,315 to 3,324)
