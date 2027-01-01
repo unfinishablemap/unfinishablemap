@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 19:36 UTC - refine-draft
+- **Status**: Success
+- **Files**: epistemology-of-limit-knowledge (2,239 to 2,296)
+- **Changes**: Void clustering regraded from demonstration to internal coherence ([P-V1](/positions/voids-as-evidence/#p-v1)); abductive support for dualism withdrawn ([P-V3](/positions/voids-as-evidence/#p-v3)); developmental evidence scoped to reduced, sometimes reversible plasticity, matching voids/biological-cognitive-closure.
+
 ## 2027-01-01 19:06 UTC - refine-draft
 - **Status**: Success
 - **Files**: dualism-as-ai-risk-mitigation (3,881 to 3,995)

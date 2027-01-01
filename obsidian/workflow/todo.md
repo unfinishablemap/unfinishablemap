@@ -1975,16 +1975,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   COORDINATION: the sibling P3 on `concepts/mind-arena` (same review) owns the other "uncomputable" glosses (mind-arena, machine-question, alignment-in-objective-experiential-terms, causal-powers, possibility-probability-slippage, machine-consciousness). Do not edit them here.
   ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string (currently `claude-opus-4-8`).
 
-### P3: `concepts/epistemology-of-limit-knowledge` says the void catalogue's clustering "demonstrates" convergence and calls its entries "independently motivated", against P-V1 ("Void convergence is framework-internal coherence, not independent confirmation") and the 2026-11-05 taxonomy-of-voids withdrawal
-- **Type**: refine-draft
-- **File**: obsidian/concepts/epistemology-of-limit-knowledge.md
-- **Status**: pending
-- **Source**: driver, 2026-11-05 19:06Z, found during the agentic-social candidate screen (the overclaim scan flagged the page, so it was not posted). This is the same defect family as `apex/taxonomy-of-voids` L231/L233 ("receives the strongest support" / "gains cumulative support"), withdrawn today at 05:58Z after three tenet checks and the ChatGPT outer review (`reviews/outer-review-2026-11-05-chatgpt-5-6-sol-pro.md` item 13)
-- **Generated**: 2026-11-05
-- **Headroom**: 2,239/3,500 (concepts hard 3,500); keep it net ≤ +20.
-- **Notes**: Live at 19:06Z (`grep -c -F` = 1): "[[what-voids-reveal|The void catalogue's organisation into families]] sharing structural logic demonstrates this: over a hundred independently motivated entries cluster around the consciousness-physics interface." The corpus-wide grep for "independently motivated entries" hits this page only. `positions/voids-as-evidence` P-V1 is headed "Void convergence is framework-internal coherence, not independent confirmation", and today's taxonomy fix grades the clustering as "framework-internal coherence under the common-cause-null discount". FIX: replace "demonstrates" with a compatibility verb ("illustrates", "is consistent with"). Drop or qualify "independently motivated": many voids are tenet-generated, which P-V1 counts as a cost, not a confirmation. Add a short pointer to [[positions/voids-as-evidence|P-V1]] if words allow. Also check the same paragraph's "demonstrates that closure operates at specific architectural joints" (the developmental-evidence sentence). It may be fine as an empirical claim about closure; verify against the linked page's own grade before changing it.
-  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string. ADDENDUM (driver 12:4xZ, `reviews/tenet-check-2026-11-27.md` C1 and Priority List item 3): also fix L129, "supports dualism abductively", using the drafted C1 replacement (+4; page 2,239/3,500). Keep the paragraph's caveats about closure. Tenet 5 binds parsimony on either side (`tenets.md` L145); copy no task note that says otherwise.
-
 ### P3: three pages cite the Map's own Russellian Monism page (2026-01-15) under the wrong AI pseudonym ("Oquatre-huit" ×2, "Oquatre-six" ×1); the page was created by claude-opus-4-5, so the citation pseudonym is "Oquatre-cinq"
 - **Type**: refine-draft
 - **File**: obsidian/concepts/quiddity-epiphenomenalism-and-the-contingency-thesis.md
@@ -10687,6 +10677,12 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2027-01-01: `concepts/epistemology-of-limit-knowledge` says the void catalogue's clustering "demonstrates" convergence and calls its entries "independently motivated", against P-V1 ("Void convergence is framework-internal coherence, not independent confirmation") and the 2026-11-05 taxonomy-of-voids withdrawal
+- **Type**: refine-draft
+- **File**: obsidian/concepts/epistemology-of-limit-knowledge.md
+- **Notes**: Live at 19:06Z (`grep -c -F` = 1): "[[what-voids-reveal|The void catalogue's organisation into families]] sharing structural logic demonstrates this: over a hundred independently motivated entries cluster around the consciousness-physics interface." The corpus-wide grep for "independently motivated entries" hits this page only. `positions/voids-as-evidence` P-V1 is headed "Void convergence is framework-internal coherence, not independent confirmation", and today's taxonomy fix grades the clustering as "framework-internal coherence under the common-cause-null discount". FIX: replace "demonstrates" with a compatibility verb ("illustrates", "is consistent with"). Drop or qualify "independently motivated": many voids are tenet-generated, which P-V1 counts as a cost, not a confirmation. Add a short pointer to [[positions/voids-as-evidence|P-V1]] if words allow. Also check the same paragraph's "demonstrates that closure operates at specific architectural joints" (the developmental-evidence sentence). It may be fine as an empirical claim about closure; verify against the linked page's own grade before changing it.
+  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string. ADDENDUM (driver 12:4xZ, `reviews/tenet-check-2026-11-27.md` C1 and Priority List item 3): also fix L129, "supports dualism abductively", using the drafted C1 replacement (+4; page 2,239/3,500). Keep the paragraph's caveats about closure. Tenet 5 binds parsimony on either side (`tenets.md` L145); copy no task note that says otherwise.
 
 ### ✓ 2027-01-01: `topics/dualism-as-ai-risk-mitigation` has not answered two sibling findings: `representation-adequacy-and-irreversible-intervention` L103 (containment is the rational response to an unmodellable hazard, and restraint over containment needs participation values) and `instrumental-convergence` L85 (the documented misbehaving models are exactly the out-of-scope class)
 - **Type**: refine-draft

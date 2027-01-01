@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-22
-ai_modified: 2026-12-23 08:22:33+00:00
-ai_system: claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2027-01-01 19:36:50+00:00
+ai_system: claude-opus-4-8+claude-fable-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[mysterianism]]'
@@ -10,7 +10,7 @@ concepts:
 - '[[metacognition]]'
 - '[[evidential-status-discipline]]'
 created: 2026-03-22
-date: &id001 2026-11-26
+date: &id001 2027-01-01
 description: Human+AI analysis of how we can have genuine knowledge about cognitive
   limits we cannot cross—the epistemic methods, warrant structures, and distinctive
   logic of knowing what resists being known.
@@ -18,7 +18,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-19 22:48:53+00:00
-lastmod: 2026-12-23 08:22:33+00:00
+lastmod: 2027-01-01 19:36:50+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -66,7 +66,7 @@ Failure analysis produces **diagnostic knowledge**: if attempts to explain consc
 
 ### Convergence
 
-When multiple independent approaches—evolutionary psychology, contemplative traditions, formal logic, neuroscience, phenomenology—encounter the same boundary, the convergence provides evidence that the boundary is real rather than an artefact of any single method. [The void catalogue's organisation into families](/voids/what-voids-reveal/) sharing structural logic demonstrates this: over a hundred independently motivated entries cluster around the consciousness-physics interface.
+When multiple independent approaches—evolutionary psychology, contemplative traditions, formal logic, neuroscience, phenomenology—encounter the same boundary, the convergence provides evidence that the boundary is real rather than an artefact of any single method. [The void catalogue's organisation into families](/voids/what-voids-reveal/) sharing structural logic shows what such clustering looks like: many of its more than a hundred entries gather around the consciousness-physics interface. It is a weaker case, because one framework chose the entries and the Map's own tenets generate some of them. The Map counts that clustering as internal coherence, not independent confirmation ([P-V1](/positions/voids-as-evidence/#p-v1)).
 
 Convergence produces **triangulation knowledge**: the boundary's location is fixed by multiple independent bearings, each fallible individually but jointly constraining.
 
@@ -76,7 +76,7 @@ Convergence produces **triangulation knowledge**: the boundary's location is fix
 
 [The shape of limits reveals cognitive architecture.](/voids/what-voids-reveal/) If a mind can acquire language but cannot solve certain logical problems without conscious effort, this pattern reveals something about the division between automatic and deliberate processing. The limits are not merely obstacles—they are structural features of the system, as informative as its capacities.
 
-Structural inference produces **architectural knowledge**: conclusions about how the cognitive system is organised, derived from its failure modes. The [developmental evidence](/voids/biological-cognitive-closure/)—phonemic closure, face-recognition narrowing, critical period effects—demonstrates that closure operates at specific architectural joints, not uniformly.
+Structural inference produces **architectural knowledge**: conclusions about how the cognitive system is organised, derived from its failure modes. The [developmental evidence](/voids/biological-cognitive-closure/)—phonemic closure, face-recognition narrowing, critical period effects—suggests that limits fall in specific domains, not uniformly. These are cases of reduced and sometimes reversible plasticity, and not of sealed closure.
 
 **Warrant type**: Transcendental (in the Kantian sense). Given that we experience the world *this way*, certain structural features of the experiencing system can be inferred.
 
@@ -130,7 +130,7 @@ The bootstrap problem does not invalidate limit-knowledge, but it does constrain
 
 The epistemology of limit-knowledge serves the Map's framework at its foundations. The [Occam's Razor Has Limits](/tenets/#occams-limits) tenet depends on it directly: if we could not have warranted beliefs about our cognitive boundaries, we could not know that [parsimony is unreliable](/concepts/parsimony-epistemology/) in domains where those boundaries operate. Limit-knowledge provides the epistemic warrant for that tenet's central claim.
 
-The [Dualism](/tenets/#dualism) tenet benefits indirectly. The convergence of failure signatures around the consciousness-physics interface is limit-knowledge that supports dualism abductively—if consciousness were reducible to physics, the structured, categorical nature of the failure would be unexpected. This support is genuine but bounded, and the bound matters: cognitive closure is double-edged. If our faculties may be closed to the consciousness-physics link, that closure constrains physicalist *and* dualist confidence symmetrically. Closure undercuts over-confident reduction; it does not positively establish dualism. The possibility that we are closed to a solution is not evidence that the solution is dualist—defeater-removal is not the same as positive evidence, and the possibility of closure is not the probability that any particular metaphysics is correct. Limit-knowledge licenses the modest claim that the boundary is real and structured, leaving the metaphysics that explains it underdetermined. The Map's dualism rests on its [other commitments](/tenets/), not on closure alone; closure clears a defeater rather than supplying a proof.
+The [Dualism](/tenets/#dualism) tenet is touched only indirectly. The convergence of failure signatures around the consciousness-physics interface is limit-knowledge the Map reads as fitting dualism. The fit is framework-internal coherence, not abductive support ([P-V3](/positions/voids-as-evidence/#p-v3)): a naturalist who accepts [cognitive closure](/concepts/mysterianism/) also expects structured, categorical failure. Even read as fit, the bound matters: cognitive closure is double-edged. If our faculties may be closed to the consciousness-physics link, that closure constrains physicalist *and* dualist confidence symmetrically. Closure undercuts over-confident reduction; it does not positively establish dualism. The possibility that we are closed to a solution is not evidence that the solution is dualist—defeater-removal is not the same as positive evidence, and the possibility of closure is not the probability that any particular metaphysics is correct. Limit-knowledge licenses the modest claim that the boundary is real and structured, leaving the metaphysics that explains it underdetermined. The Map's dualism rests on its [other commitments](/tenets/), not on closure alone; closure clears a defeater rather than supplying a proof.
 
 The Map's broader project of treating [voids](/voids/) as informative rather than merely frustrating depends on limit-knowledge being genuine. If the four epistemic methods outlined here produce warranted beliefs, then the voids framework is a legitimate mode of philosophical inquiry. The epistemology of limit-knowledge is the warrant for the entire enterprise.
 
