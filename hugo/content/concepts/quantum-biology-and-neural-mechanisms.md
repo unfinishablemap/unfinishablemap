@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-26
-ai_modified: 2026-12-31 18:21:51+00:00
+ai_modified: 2027-01-01 02:22:13+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -33,14 +33,14 @@ concepts:
 - '[[haecceity]]'
 - '[[witness-consciousness]]'
 created: 2026-01-16
-date: &id001 2026-12-31
+date: &id001 2027-01-01
 description: Quantum effects in living systems—magnetoreception and enzyme tunnelling
   survive, photosynthesis no longer does—and five proposed neural quantum mechanisms.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-09 17:37:06+00:00
-lastmod: 2026-12-31 18:21:51+00:00
+lastmod: 2027-01-01 02:22:13+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -108,7 +108,7 @@ None of the five is confirmed in living neurons, but each has at least theoretic
 
 **Hydrophobic microtubule interior**: Microtubule interiors lack water—the primary biological decoherence agent. Aromatic amino acids form π-electron clouds creating a hydrophobic quantum channel. Babcock et al. (2024) predicted ultraviolet superradiance across tryptophan mega-networks in microtubule architectures and confirmed its fluorescence-yield signature experimentally; persistence under ambient conditions remains their projection rather than a measurement.
 
-**Metabolic energy pumping (Fröhlich coherence)**: Continuous metabolic energy input maintains coherent oscillations analogous to laser coherence. Craddock et al. (2017), *Scientific Reports* 7:9877, used molecular-docking and quantum-chemistry simulations to predict that anaesthetics — but not non-anaesthetic structural analogues — disrupt a (613 ± 8) THz collective tubulin oscillation peak, with disruption magnitude tracking clinical potency. This matches Fröhlich predictions; Wiest (2025) reviews the prediction and develops its implications. The 613 THz peak is a computational prediction awaiting direct experimental observation rather than an observation awaiting replication.
+**Metabolic energy pumping (Fröhlich coherence)**: Continuous metabolic energy input maintains coherent oscillations analogous to laser coherence. Craddock et al. (2017), *Scientific Reports* 7:9877, used molecular-docking and quantum-chemistry simulations to predict that anaesthetics lower the frequency of a (613 ± 8) THz collective tubulin oscillation mode, by amounts tracking clinical potency, while two non-anaesthetics raise it. The paper does not test Fröhlich coherence; Wiest (2025) reviews the prediction and develops its implications. The shift is a computational prediction awaiting direct experimental observation rather than an observation awaiting replication.
 
 **Nuclear spin isolation (Fisher/Posner)**: Phosphorus-31 nuclear spins in Posner molecules (Ca₉(PO₄)₆) couple weakly to the electromagnetic environment, so Fisher (2015) estimated **~10⁵ seconds** of coherence; simulations of the molecule's asymmetric forms put inter-Posner entanglement on a subsecond timescale, with Ca₆(PO₄)₄ dimers at hundreds of seconds (Agarwal et al. 2023). Esmaeilpour et al. (2025), a bioRxiv preprint, showed with multi-electrode arrays that lithium-6 and lithium-7 have "large and opposite effects on synaptic transmission"—consistent with Fisher's predictions.
 

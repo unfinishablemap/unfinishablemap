@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-20
-ai_modified: 2027-01-01 00:21:55+00:00
+ai_modified: 2027-01-01 02:22:03+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-06 02:08:58+00:00
-lastmod: 2027-01-01 00:21:55+00:00
+lastmod: 2027-01-01 02:22:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -81,7 +81,7 @@ The most-cited pharmacological line linking quantum effects to consciousness com
 
 **The epothilone B experiment.** Khan et al. (2024) found that rats given epothilone B—a microtubule-stabilising drug—took over a minute longer under isoflurane to lose the righting reflex, a behavioural proxy for unconsciousness (Cohen's d = 1.9), as quantum models predicted. Mouse evidence cuts both ways: a single dose delayed the same endpoint by 29 seconds within subjects (d = 0.8; Huang et al., 2026, same group), while chronic epothilone D made mice *more* sensitive to isoflurane (Li et al., 2025). But the delays also admit a parsimonious classical reading: microtubules are the transport highways for [GABA_A receptor](/topics/anaesthesia-and-the-consciousness-interface/) trafficking, and isoflurane acts primarily on GABA_A receptors—so stabilising the cytoskeleton can alter synaptic receptor density, delaying onset with no quantum coherence required. The evidence is consistent with both readings rather than uniquely supporting the quantum-microtubule one.
 
-**Anaesthetic-oscillation correlation (computational).** Craddock et al. (2017) used molecular-dynamics and quantum-chemistry simulations to predict that anaesthetics—but not non-anaesthetic structural analogues—disrupt a (613 ± 8) THz collective tubulin oscillation peak, with disruption magnitude tracking clinical potency, matching Fröhlich coherence predictions. It is a computational prediction, not a spectroscopic measurement.
+**Anaesthetic-oscillation correlation (computational).** Craddock et al. (2017) used molecular-docking and quantum-chemistry simulations to predict that anaesthetics lower the frequency of a (613 ± 8) THz collective tubulin oscillation mode, by amounts tracking clinical potency, while two non-anaesthetics raise it. It is a computational prediction, not a spectroscopic measurement.
 
 ## Direct Measurements in Neural Components
 

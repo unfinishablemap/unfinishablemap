@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-09
-ai_modified: 2026-12-30 17:13:09+00:00
+ai_modified: 2027-01-01 02:22:03+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -21,14 +21,14 @@ concepts:
 - '[[consciousness-in-smeared-quantum-states]]'
 - '[[quantum-completeness]]'
 created: 2026-01-09
-date: &id001 2026-12-30
+date: &id001 2027-01-01
 description: 'How consciousness might interact with quantum mechanics: Orch OR microtubule
   collapse, Stapp''s quantum Zeno effect, and Fisher''s nuclear spin entanglement.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 08:33:15+00:00
-lastmod: 2026-12-30 17:13:09+00:00
+lastmod: 2027-01-01 02:22:03+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -71,7 +71,7 @@ Orch OR locates quantum effects in neuronal microtubules. The proposal: tubulin 
 **Recent evidence** (2024-2025):
 - **2024 epothilone B study**: Microtubule-stabilizing drugs delayed anesthetic unconsciousness, demonstrating microtubule *involvement* in consciousness. But microtubules are structural proteins with many cellular roles—drug effects on consciousness don't by themselves distinguish quantum from classical function.
 - Ultraviolet superradiance in tryptophan mega-networks (Babcock et al. 2024) demonstrates quantum collective behaviour in warm biological architectures—though this is an optical/electronic effect (~10¹⁵ Hz), not the mechanical conformational-mode coherence (kHz–GHz) Orch OR's collapse dynamics require, so it is suggestive precedent rather than a demonstration of the mechanism
-- **Craddock et al. (2017)** *Scientific Reports* 7:9877 (DOI 10.1038/s41598-017-09992-7): molecular-dynamics and quantum-chemistry simulations predict a (613 ± 8) THz collective tubulin oscillation peak that anaesthetics — but not non-anaesthetic structural analogues — disrupt, with disruption magnitude tracking clinical potency. This is a *computational prediction*, not a direct measurement; what is needed is experimental verification, not replication. Wiest (2025)—an advocacy review by an Orch OR proponent whose title asserts what the field disputes, not a neutral survey—develops the prediction's implications but reports no new 613 THz data.
+- **Craddock et al. (2017)** *Scientific Reports* 7:9877 (DOI 10.1038/s41598-017-09992-7): molecular-docking and quantum-chemistry simulations predict that anaesthetics lower the frequency of a (613 ± 8) THz collective tubulin mode, tracking clinical potency, while two non-anaesthetics raise it. This is a *computational prediction*, not a direct measurement; what is needed is experimental verification, not replication. Wiest (2025)—an advocacy review by an Orch OR proponent whose title asserts what the field disputes, not a neutral survey—develops the prediction's implications but reports no new 613 THz data.
 
 These findings belong to a [set of evidence lines](/topics/quantum-biology-and-neural-consciousness/) at different evidence grades, which cannot be summed as independent confirmations; each remains inconclusive.
 

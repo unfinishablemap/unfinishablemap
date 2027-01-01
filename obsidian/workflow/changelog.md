@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T01:42:58+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 02:22 UTC - refine-draft
+- **Status**: Success
+- **Files**: concepts/quantum-biology-and-neural-mechanisms (3493 to 3494), topics/quantum-biology-and-neural-consciousness (4364 to 4364), concepts/quantum-consciousness (3693 to 3690), topics/comparing-quantum-consciousness-mechanisms (3997 to 3996)
+- **Changes**: Craddock et al. (2017) described as the paper reports it (read in full text): molecular docking; anaesthetics lower the (613 ± 8) THz mode, two non-anaesthetics raise it. "Matches Fröhlich" claim removed from two pages: the paper does not mention Fröhlich.
+
 ## 2027-01-01 01:42 UTC - deep-review
 - **Status**: Success
 - **File**: [[topics/comparative-phenomenology-of-meditative-traditions]]

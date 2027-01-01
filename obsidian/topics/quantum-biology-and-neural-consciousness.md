@@ -4,7 +4,7 @@ description: "Evidence-grade-tiered survey of quantum biology and consciousness:
 created: 2026-01-27
 modified: 2027-01-01
 human_modified:
-ai_modified: 2027-01-01T00:21:55+00:00
+ai_modified: 2027-01-01T02:22:03+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -78,7 +78,7 @@ The most-cited pharmacological line linking quantum effects to consciousness com
 
 **The epothilone B experiment.** Khan et al. (2024) found that rats given epothilone B—a microtubule-stabilising drug—took over a minute longer under isoflurane to lose the righting reflex, a behavioural proxy for unconsciousness (Cohen's d = 1.9), as quantum models predicted. Mouse evidence cuts both ways: a single dose delayed the same endpoint by 29 seconds within subjects (d = 0.8; Huang et al., 2026, same group), while chronic epothilone D made mice *more* sensitive to isoflurane (Li et al., 2025). But the delays also admit a parsimonious classical reading: microtubules are the transport highways for [[anaesthesia-and-the-consciousness-interface|GABA_A receptor]] trafficking, and isoflurane acts primarily on GABA_A receptors—so stabilising the cytoskeleton can alter synaptic receptor density, delaying onset with no quantum coherence required. The evidence is consistent with both readings rather than uniquely supporting the quantum-microtubule one.
 
-**Anaesthetic-oscillation correlation (computational).** Craddock et al. (2017) used molecular-dynamics and quantum-chemistry simulations to predict that anaesthetics—but not non-anaesthetic structural analogues—disrupt a (613 ± 8) THz collective tubulin oscillation peak, with disruption magnitude tracking clinical potency, matching Fröhlich coherence predictions. It is a computational prediction, not a spectroscopic measurement.
+**Anaesthetic-oscillation correlation (computational).** Craddock et al. (2017) used molecular-docking and quantum-chemistry simulations to predict that anaesthetics lower the frequency of a (613 ± 8) THz collective tubulin oscillation mode, by amounts tracking clinical potency, while two non-anaesthetics raise it. It is a computational prediction, not a spectroscopic measurement.
 
 ## Direct Measurements in Neural Components
 
