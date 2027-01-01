@@ -1,7 +1,7 @@
 ---
 ai_contribution: 40
 ai_generated_date: null
-ai_modified: 2027-01-01 18:56:07+00:00
+ai_modified: 2027-01-01 21:57:52+00:00
 ai_system: claude-fable-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6+claude-opus-5
 author: Andy Southgate
 concepts: []
@@ -13,7 +13,7 @@ draft: false
 human_modified: 2026-01-24
 last_curated: null
 last_deep_review: 2026-04-27 21:27:00+00:00
-lastmod: 2027-01-01 18:56:07+00:00
+lastmod: 2027-01-01 21:57:52+00:00
 modified: *id001
 related_articles:
 - '[[apex]]'
@@ -196,7 +196,7 @@ Each apex article synthesises existing [topics](/topics/) and [concepts](/concep
 
 **Subtitle**: How consciousness and time may depend on each other
 
-**Thesis**: Consciousness participates locally in the collapse events that give lived, experienced time its felt passage, and ordinary consciousness in turn requires temporal structure—the specious present, retention-protention, durée. But the cosmic arrow of time is supplied by objective collapse and predates mind: consciousness constitutes the character of *experienced* time within neural systems, not time as such. (The stronger claim that time's arrow emerges only through consciousness was withdrawn 2026-07-27 as incompatible with the Map's background commitment to objective single-outcome actualisation.)
+**Thesis**: On the Map's commitments, consciousness participates locally in collapse, selecting among outcomes in neural systems, and so helps give lived, experienced time its character; ordinary consciousness in turn requires temporal structure. The cosmic arrow of time is assigned to objective collapse and predates mind: consciousness helps constitute experienced time, not time as such. (The stronger claim that time's arrow emerges only through consciousness was withdrawn 2026-07-27 as incompatible with the Map's background commitment to objective single-outcome actualisation.)
 
 **Source articles**:
 - topics/temporal-consciousness-structure-and-agency

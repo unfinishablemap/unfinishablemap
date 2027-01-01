@@ -5,6 +5,17 @@ ai_modified: 2027-01-01T21:00:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 21:58 UTC - deep-review
+- **Status**: Success
+- **File**: [[apex/time-consciousness-growing-block]]
+- **Word count**: 4657 → 4578 (-79)
+- **Critical issues addressed**: 12
+- **Medium issues addressed**: 6
+- **Enhancements made**: two standing objections added (how we know we are at the edge; relativity of simultaneity)
+- **Changes**: collapse arrow graded a commitment (Bedingham & Maroney 2017); "root of the arrow of time" quotation removed; Hoel, Fuchs, Kelly/"Clay", specious-present range, sleep, determinism, IIT and Kastner passages corrected; Tenet 5 stated both ways; thesis regraded here and in apex-articles
+- **Engagement modes**: Dennett and eternalism: framework boundary; Braddon-Mitchell/Bourne: reply internal to the framework; determinism: no refutation claimed
+- **Output**: [[reviews/deep-review-2027-01-01-time-consciousness-growing-block]]
+
 ## 2027-01-01 21:37 UTC - refine-draft
 - **Status**: Success
 - **Files**: evolutionary-case-for-quantum-neural-effects (3,923 to 3,956), quantum-biology-and-neural-consciousness (4,364 to 4,364), psychophysical-laws-bridging-mind-and-matter (3,578 to 3,577), substance-property-dualism (3,463 to 3,463)
