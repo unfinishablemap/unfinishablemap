@@ -1952,20 +1952,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Notes**: Research note: "P-SC3's *Would shift if* and P-SC2's booked gaps should name the fluctuation subject as the limiting case of the undated channel". Its reasoning: "A Boltzmann brain is a subject whose channel begins and ends within seconds, which is precisely the undated onset and cessation [[positions/subject-census|P-SC3]] registers as unaccounted for." Live at 12:59Z (`grep -c -F` = 1 each): P-SC3 L73 "- **Would shift if**: an account were produced of what establishes and terminates subject–substrate pairing, which would date the channel"; P-SC2 L59 "that it has no worked account of *subject pairing*". When unblocked, add the fluctuation subject as the limiting case at each locus, in one clause each. Add the dated Updated note (the sidecar may hold the history). Move no band. P-CS7 now carries the matching cost: "An adequate Boltzmann fluctuation is likewise a subject, which costs the Map Saad's (2025) zombie shield for physics".
   ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string. ADDENDUM 2026-11-25 19:4xZ (pessimistic review `reviews/pessimistic-2026-11-25-moral-status-calibration-history.md`, unprioritised finding): a second item for the same blocked edit. On 2026-09-16, `positions/moral-status-calibration-history` deferred in prose only a line adding P-MS1 to P-SC3's cascade list in `positions/subject-census`, and it never landed through six later edits. When the length block is lifted, do both items in one pass under one dated Updated note.
 
-### P3: `topics/dualism-channel-width-axis` L135/L137 reads Tenet 2's minimality as a channel-width commitment ("the narrowness of the interface is what MQI is about"); tenets L69 defines it as empirical-constraint minimality
-- **Type**: refine-draft
-- **File**: obsidian/topics/dualism-channel-width-axis.md
-- **Status**: pending
-- **Source**: tenet-check 161 (2026-11-05 ~13:57Z, `reviews/tenet-check-2026-11-05.md`), Priority List item 1 (W1); the driver re-confirmed the OLD strings at count 1 at 13:57Z
-- **Generated**: 2026-11-05
-- **Review file**: reviews/tenet-check-2026-11-05.md
-- **Headroom**: 3,996/4,000, so only 3 words; the item nets +1, to 3,997. Optional secondary `concepts/interface-friction` is 2,569/3,500.
-- **Secondary**: obsidian/concepts/interface-friction.md (L114, optional rider: "The interface is narrow precisely because the tenet demands minimal intervention.", count 1)
-- **Coordination**: the open P3 on `concepts/selection-only-channel` L123 owns that page. Do not edit it here.
-- **Also found (deep review 2026-11-19 18:44Z, `reviews/deep-review-2026-11-19-interface-friction.md`)**: the interface-friction L114 rider is not isolated — the whole Minimal Quantum Interaction paragraph there ("*produces* friction", "more energy", "Friction is the price of minimality") reads minimality as channel width, against `tenets` L69 (minimality as a limit on what is detectable). Fixing only the rider sentence leaves the paragraph in conflict with L69; either take the paragraph (it is in Relation to Site Perspective: tenet-level wording, keep net ≈0) or leave the rider and report.
-- **Notes**: Apply the review's EXACT OLD->NEW strings for this item (section `## Priority List`), pulling them by script and confirming each OLD at str.count 1 before replacing. Read the item's Guards in full first. Standing guards: never concede epiphenomenalism; each tenet stays a commitment; P-AC1 does not move; no "This is not X. It is Y.", no "load-bearing". Item 1: (a) L135 "the narrowness of the interface is what MQI is about" → "…though its minimality bounds detectability rather than width"; (b) L135 "MQI says: locate the Map" → "the Map locates itself"; (c) L137 "(MQI)" → "(permitted, not required, by MQI)". Siblings already state it correctly: `memory-channel-interface-evidence` L146 ("its minimality bounds detectability, not channel width") and `responsibility-gradient-from-attentional-capacity` L158. Keep L139's three cautions. Re-measure: the page must stay < 4,000.
-  ai_system: append the executing fork's own model only if it is ABSENT anywhere in each file's string.
-
 ### P3: `concepts/substrate-independence` L188/L190 states AI-hardware causal closure without its condition, uses the retired "accidentally accurate" luck framing, and asserts that biological systems "have evolved to exploit quantum effects"
 - **Type**: refine-draft
 - **File**: obsidian/concepts/substrate-independence.md
@@ -10770,6 +10756,12 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2027-01-01: `topics/dualism-channel-width-axis` L135/L137 reads Tenet 2's minimality as a channel-width commitment ("the narrowness of the interface is what MQI is about"); tenets L69 defines it as empirical-constraint minimality
+- **Type**: refine-draft
+- **File**: obsidian/topics/dualism-channel-width-axis.md
+- **Notes**: Apply the review's EXACT OLD->NEW strings for this item (section `## Priority List`), pulling them by script and confirming each OLD at str.count 1 before replacing. Read the item's Guards in full first. Standing guards: never concede epiphenomenalism; each tenet stays a commitment; P-AC1 does not move; no "This is not X. It is Y.", no "load-bearing". Item 1: (a) L135 "the narrowness of the interface is what MQI is about" → "…though its minimality bounds detectability rather than width"; (b) L135 "MQI says: locate the Map" → "the Map locates itself"; (c) L137 "(MQI)" → "(permitted, not required, by MQI)". Siblings already state it correctly: `memory-channel-interface-evidence` L146 ("its minimality bounds detectability, not channel width") and `responsibility-gradient-from-attentional-capacity` L158. Keep L139's three cautions. Re-measure: the page must stay < 4,000.
+  ai_system: append the executing fork's own model only if it is ABSENT anywhere in each file's string.
 
 ### ✓ 2027-01-01: `topics/contemplative-pathology-and-interface-malfunction` gives no rate for meditation-related difficulties, rests on a sample recruited for them, and omits the named physicalist rival
 - **Type**: refine-draft

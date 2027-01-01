@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 10:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: dualism-channel-width-axis (3,989 to 3,987), interface-friction (2,684 to 2,719)
+- **Changes**: Tenet 2 no longer read as a commitment to a narrow channel: its minimality limits what is detectable (tenets page). Three review strings plus the same reading at two more places on the axis page; the matching paragraph on interface-friction rewritten.
+
 ## 2027-01-01 09:37 UTC - refine-draft
 - **Status**: Success
 - **Files**: contemplative-pathology-and-interface-malfunction (2,588 to 3,413), depersonalisation (3,497 to 3,495), contemplative-practice-as-philosophical-evidence (3,920 to 3,918)

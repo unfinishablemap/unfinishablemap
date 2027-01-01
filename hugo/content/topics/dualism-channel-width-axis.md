@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-27
-ai_modified: 2026-12-29 12:51:54+00:00
+ai_modified: 2027-01-01 10:06:57+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -14,7 +14,7 @@ concepts:
 - substance-property-dualism
 - epiphenomenalism
 created: 2026-05-27
-date: &id001 2026-12-29
+date: &id001 2027-01-01
 description: A third locating axis for dualist positions — how narrow the mind-physical
   interaction interface is — that orders the canonical positions, separates cases
   the two-axis grid conflates, and turns out to have its own structurally-forbidden
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-19 22:26:00+00:00
-lastmod: 2026-12-29 12:51:54+00:00
+lastmod: 2027-01-01 10:06:57+00:00
 modified: *id001
 related_articles:
 - '[[four-quadrant-dualism-taxonomy]]'
@@ -46,7 +46,7 @@ topics:
 
 The [two-axis thickness taxonomy](/topics/four-quadrant-dualism-taxonomy/) sorts dualist positions by how much ontological weight the mind-side and the physical-side each carry. In its "Limits of the Thickness Metaphor" section it concedes a deferral: thickness is really a family of measures — *structural richness*, *causal work*, *counterfactual role*, and *channel width* (how narrow the interaction interface is) — and the grid tracks only the first. It flags one position, Stapp, as placed "by judgement rather than definition" because his thick endpoints and narrow channel collapse into a single max/max cell. This article develops the deferred axis: it treats channel width as a third locating coordinate, orders the canonical positions along it, tests whether it separates cases the two-axis grid conflates, and then runs the coherence-test on the one region of the axis that turns out conspicuously empty — the wide-channel/thin-pole cell.
 
-The posture throughout is the parent's posture: cartographic, not adjudicative. Channel width is a locating instrument. It tells you where a position sits, not whether the position is correct. Where the analysis touches the Map's own commitments — the [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet is, read structurally, a claim about *minimum channel width* — that connection is flagged as tenet-coherence, not as evidential support, per [evidential-status-discipline](/project/evidential-status-discipline/).
+The posture throughout is the parent's posture: cartographic, not adjudicative. Channel width is a locating instrument. It tells you where a position sits, not whether the position is correct. Where the analysis touches the Map's own commitments — the [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet sits most naturally at the axis's narrow end — that connection is flagged as tenet-coherence, not as evidential support, per [evidential-status-discipline](/project/evidential-status-discipline/).
 
 ## What Channel Width Measures {#what-it-measures}
 
@@ -137,11 +137,11 @@ A naive cartographer might read the two empty cells as the same kind of gap and 
 
 ## Relation to Site Perspective {#site-perspective}
 
-The Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet is, read through this axis, a commitment about *channel width* specifically — the narrowness of the interface is what MQI is about. The [selection-only-channel](/concepts/selection-only-channel/) is "the strictest reading" of that tenet: the smallest deviation from physical dynamics, leaving candidate set, Born distribution, and energetic balance all untouched. In channel-width terms, MQI says: locate the Map at or near the floor of this axis, independent of where the thickness axes place it.
+The Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet is, read through this axis, most at home at the narrow end, though its minimality bounds detectability rather than width. The [selection-only-channel](/concepts/selection-only-channel/) is "the strictest reading" of that tenet: the smallest deviation from physical dynamics, leaving candidate set, Born distribution, and energetic balance all untouched. In channel-width terms, the Map locates itself at or near the floor of this axis, independent of where the thickness axes place it.
 
-This is what the third axis clarifies that the two-axis grid blurred. The grid put the Map "near Q1, with room along the mind-axis" — leaving open whether thickening the mind-side toward Stappian or Myersian richness would force the interface to widen. Channel width shows it need not, and the forcing argument explains *why*: at the narrow end of the axis, channel width and pole thickness are genuinely independent — Saad (thin poles) and Stapp (thick poles) share the narrow-channel class — whereas *width* forces thickness. The asymmetry — width constrains the poles, narrowness does not — is exactly what gives the Map room to commit firmly on the channel while staying loose on the poles. "Thin substance, indispensable role" was always a slogan about two different things — pole thickness and channel width — and the third axis lets them be stated separately: a narrow channel firmly (MQI), a thin mind-pole only loosely (mind-medium, with room to expand).
+This is what the third axis clarifies that the two-axis grid blurred. The grid put the Map "near Q1, with room along the mind-axis" — leaving open whether thickening the mind-side toward Stappian or Myersian richness would force the interface to widen. Channel width shows it need not, and the forcing argument explains *why*: at the narrow end of the axis, channel width and pole thickness are genuinely independent — Saad (thin poles) and Stapp (thick poles) share the narrow-channel class — whereas *width* forces thickness. The asymmetry — width constrains the poles, narrowness does not — is exactly what gives the Map room to commit firmly on the channel while staying loose on the poles. "Thin substance, indispensable role" was always a slogan about two different things — pole thickness and channel width — and the third axis lets them be stated separately: a narrow channel firmly (permitted, not required, by MQI), a thin mind-pole only loosely (mind-medium, with room to expand).
 
-Three disciplinary cautions, in keeping with [evidential-status-discipline](/project/evidential-status-discipline/). First, that MQI maps onto "minimum channel width" is a structural restatement of a tenet, not an argument that the channel *is* narrow in nature; naming its axis does not upgrade it to a finding, and treating the elegance of the framing as evidence *for* MQI would be exactly the [slippage](/concepts/possibility-probability-slippage/) the discipline guards against. Second, that the wide-channel/thin-pole cell is mostly forbidden is *not* evidence for the Map's narrow channel: ruling out one region of logical space does not raise the probability of the Map's region; it only sharpens what the alternatives are. Third, the channel-width ordering inherits the open empirical question its narrowest member already carries — whether brain-scale quantum indeterminacies exist for a narrow channel to exploit at all (Tegmark's decoherence objection). Channel width locates positions in logical space; it does not certify that the floor of the axis is physically occupiable.
+Three disciplinary cautions, in keeping with [evidential-status-discipline](/project/evidential-status-discipline/). First, placing MQI at the narrow end is a reading of a tenet, not an argument that the channel *is* narrow in nature; naming its axis does not upgrade it to a finding, and treating the elegance of the framing as evidence *for* MQI would be exactly the [slippage](/concepts/possibility-probability-slippage/) the discipline guards against. Second, that the wide-channel/thin-pole cell is mostly forbidden is *not* evidence for the Map's narrow channel: ruling out one region of logical space does not raise the probability of the Map's region; it only sharpens what the alternatives are. Third, the channel-width ordering inherits the open empirical question its narrowest member already carries — whether brain-scale quantum indeterminacies exist for a narrow channel to exploit at all (Tegmark's decoherence objection). Channel width locates positions in logical space; it does not certify that the floor of the axis is physically occupiable.
 
 The Map's tenets also leave the contingent-gap sliver untouched: the conservation-denying thin Cartesian variant is not a position the Map occupies or needs. The Map's conservation engagement runs through selection-without-injection ([conservation laws and mental causation](/concepts/conservation-laws-and-mental-causation/)), which leaves a thermodynamic debt open. The Map sits at the opposite end of the axis from the vacant cell, facing its conservation bill at the floor rather than denying the bill at the ceiling.
 

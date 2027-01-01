@@ -2,9 +2,9 @@
 title: "Interface Friction"
 description: "Interface friction is the resistance consciousness encounters when acting through the brain. Bandwidth limits, decoherence, and coupling imprecision all constrain the mind-brain channel."
 created: 2026-02-15
-modified: 2026-02-15
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-11-19T18:48:30+00:00
+ai_modified: 2027-01-01T10:06:57+00:00
 draft: false
 last_deep_review: 2026-11-19T18:48:30+00:00
 topics:
@@ -32,7 +32,7 @@ related_articles:
   - "[[philosophy-of-habit-under-dualism]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-02-15
 last_curated:
 ---
@@ -111,7 +111,7 @@ The filter model also makes a prediction: reduced neural constraint should produ
 
 **[[tenets#^dualism|Dualism]]**: Interface friction presupposes dualism. If consciousness and brain are identical, there is no interface and therefore no friction—only internal processing constraints. Friction as a concept requires two distinct domains with an imperfect channel between them.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The minimality of the interaction *produces* friction. A larger interaction—more energy, broader scope, finer grain—would reduce friction but violate the constraint. The interface is narrow precisely because the tenet demands minimal intervention. Friction is the price of minimality.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The tenet limits what the interaction may do to the empirical record: no detectable energy injection, no detectable departure from Born statistics, no violation of conservation laws. It sets no bandwidth, so friction does not follow from it. The two fit together all the same. An influence confined to outcomes the physics leaves open has little to work with, and the frictions described above are one picture of what that would be like.
 
 **[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Friction operates in both directions. Consciousness-to-brain: the bandwidth limitation, decoherence pressure, and coupling imprecision described here. Brain-to-consciousness: the filter's constraint on what reaches awareness, the limitations of [[introspection]], the opacity of unconscious processing to conscious inspection. The [[causal-interface|causal interface void]]—our inability to observe how intention becomes action—may itself be a form of friction in the brain-to-consciousness direction.
 
