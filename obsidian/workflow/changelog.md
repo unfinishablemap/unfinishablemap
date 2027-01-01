@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T21:00:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 23:52 UTC - refine-draft
+- **Status**: Success
+- **Files**: testing-consciousness-collapse (3,996 to 3,994), comparing-quantum-consciousness-mechanisms (3,998 to 3,991), falsification-roadmap-for-the-interface-model (3,994 to 3,997)
+- **Changes**: Testing page brought up to the 2026 XENONnT exclusion of white-noise CSL at its original values; the highly implausible verdict attached to Orch OR on the simplest gravity model, as its authors wrote it; a failed rival no longer listed as support; an upper bound and a mass unit corrected. Comparing page no longer charges radiation nulls to Orch OR (P-Q5). Roadmap page: Zeno signature corrected.
+
 ## 2027-01-01 23:36 UTC - harvest-research-subjects
 - **Status**: Success
 - **Scanned**: optimistic-2027-01-01c-collapse-testing-wing

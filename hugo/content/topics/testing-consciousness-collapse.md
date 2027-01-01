@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2026-11-10 22:20:58+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2027-01-01 23:52:00+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/consciousness-collapse-experimental-landscape/
@@ -22,7 +22,7 @@ concepts:
 - '[[consciousness-selecting-neural-patterns]]'
 - '[[post-decoherence-selection]]'
 created: 2026-02-19
-date: &id001 2026-11-10
+date: &id001 2027-01-01
 description: Can experiments distinguish consciousness-driven collapse from decoherence?
   Predictions fall into three tiers—collapse existence, consciousness-dependence,
   and logical constraints—with the consciousness-specific tier remaining the hardest
@@ -31,7 +31,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 14:16:42+00:00
-lastmod: 2026-11-10 22:20:58+00:00
+lastmod: 2027-01-01 23:52:00+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -59,7 +59,7 @@ topics:
 - '[[hard-problem-of-consciousness]]'
 ---
 
-If consciousness participates in quantum collapse, as The Unfinishable Map's [tenets](/tenets/) propose, the claim must be testable. Yet every physical measurement that could reveal collapse also introduces the very physical interactions that physicalist interpretations invoke as the cause. The challenge is not merely technological but conceptual.
+If consciousness selects among quantum outcomes, as The Unfinishable Map's [tenets](/tenets/) propose, what could test it? Every physical measurement that could reveal collapse also introduces the very physical interactions that physicalist interpretations invoke as the cause. The challenge is not merely technological but conceptual.
 
 Consciousness-collapse and decoherence-only interpretations nonetheless make distinct empirical predictions, and experiments are reaching the regimes where the Tier 1 predictions — collapse versus no collapse — diverge. These predictions form a three-tier hierarchy: whether collapse happens at all (Tier 1), whether it is consciousness-dependent (Tier 2), and logical constraints that force interpretive commitments (Tier 3). A positive result at one tier does not cascade upward — confirming that collapse is real would not confirm that consciousness drives it.
 
@@ -83,9 +83,9 @@ An ideal experiment would compare a quantum system measured by a conscious obser
 
 ## Current Experimental Constraints
 
-**Gran Sasso (2022):** Curceanu and colleagues searched for spontaneous radiation predicted by the Diósi-Penrose collapse model. The result was negative: the simplest gravity-related collapse models are "highly implausible." Barbatti (2024) applied atomistic Diósi-Penrose calculations to molecular and biological systems, opening additional experimental channels.
+**Gran Sasso (2021, 2022):** Donadi et al. (2021) found none of the radiation the parameter-free [Diósi-Penrose model](/topics/penrose-gravity-induced-collapse-empirical-prospects/) predicts. Derakhshani et al. (2022) then called Orch OR, "when based on the simplest version" of such collapse, "highly implausible". Barbatti (2024) applied atomistic Diósi-Penrose calculations to molecular and biological systems, opening additional experimental channels.
 
-**Macromolecule and nanoparticle interferometry:** The molecular-beam record (Fein et al., 2019, ~25,000 amu) was overtaken by Pedalino et al. (2026), who interfered sodium nanoparticles above ~170,000 amu (into the megadalton regime), advancing demonstrated macroscopicity by about an order of magnitude. Direct CSL testing still requires 10⁹–10¹¹ amu. The proposed MAQRO space mission would probe that regime — persistent superposition would largely exclude CSL, while mass-dependent breakdown would support the physical framework consciousness-collapse requires.
+**Macromolecule and nanoparticle interferometry:** The molecular-beam record (Fein et al., 2019, ~25,000 amu) was overtaken by Pedalino et al. (2026), who interfered sodium nanoparticles above ~170,000 amu, advancing demonstrated macroscopicity by about an order of magnitude. Direct CSL testing still requires 10⁹–10¹¹ amu. The proposed MAQRO space mission would probe that regime — persistent superposition would largely exclude CSL, while mass-dependent breakdown would support the physical framework consciousness-collapse requires.
 
 **Brain-interface programmes:** A parallel landscape targets the brain-internal regime — Kerskens' MRI entanglement-witness protocol (2022), Babcock et al. microtubule superradiance evidence (2024), and the Nirvanic quantum-agent device (2025); Maier et al.'s (2018) RNG null tests an external device, outside that regime. [born-rule-and-the-consciousness-interface](/topics/born-rule-and-the-consciousness-interface/) catalogues these and the corridor/minimum-outside-corridor/trumping taxonomy; [brain-internal-born-rule-testing](/topics/brain-internal-born-rule-testing/) specifies the mechanism-specific experimental signatures (Stapp Zeno, Orch-OR, strict selection-only, trumping-preemption) and what *convergent* negative evidence would foreclose the strict corridor reading.
 
@@ -105,17 +105,17 @@ Full state tomography of system plus environment should reveal whether post-meas
 
 ### Superposition Persistence at Biologically Relevant Masses
 
-The MAQRO programme would be decisive at 10⁹–10¹¹ amu, for the reasons given above. Remains at concept study stage.
+MAQRO would be decisive at 10⁹–10¹¹ amu but remains a concept study.
 
 ### Anomalous Brownian Heating
 
-Collapse models predict anomalous momentum diffusion in isolated particles — a "heating" effect from stochastic collapse noise. No anomalous heating has been detected, but the standard GRW/CSL parameter space remains viable. Adler's enhanced rate (λ ≈ 10⁻⁸ s⁻¹) approaches experimental bounds (~10⁻⁹ s⁻¹); spontaneous radiation searches provide complementary constraints (Curceanu et al., 2022; Carlesso & Donadi, 2025).
+Collapse models predict anomalous momentum diffusion in isolated particles — a "heating" effect from stochastic collapse noise. No anomalous heating has been detected. XENONnT's radiation search excluded CSL at the original GRW values for white noise (Aprile et al., 2026), and with them Adler's larger rates; coloured and dissipative versions remain open.
 
 **What Tier 1 results would mean:** Detected excess decoherence with mass-quadratic scaling would confirm collapse is real but would not implicate consciousness specifically. Persistent superposition at all tested scales would progressively eliminate the physical framework consciousness-collapse depends on.
 
 ## Tier 2 Predictions: Is Collapse Consciousness-Dependent?
 
-Tier 2 distinguishes consciousness-collapse from objective collapse models that invoke mass thresholds or stochastic noise without reference to consciousness. This is where the Map's framework faces its most direct tests.
+Tier 2 distinguishes consciousness-collapse from objective collapse models that invoke mass thresholds or stochastic noise without reference to consciousness. Its rate-based tests reach the Map's fallback reading, not its default.
 
 ### Phi-Dependent Collapse (Kremnizer-Ranchin)
 
@@ -155,7 +155,7 @@ Neven et al. (2024) propose an inverse test: rather than checking whether consci
 
 ### Attention-Based Selection (Stapp)
 
-Stapp's quantum Zeno approach proposes that conscious attention holds neural assemblies in specific quantum states through repeated observation. It aligns with the Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet — no energy injection, only outcome selection — but makes no quantitative prediction diverging from decoherence-only neuroscience. This may be a permanent limitation.
+Stapp's [quantum Zeno](/concepts/quantum-zeno-effect/) approach proposes that conscious attention holds neural assemblies in specific quantum states through repeated observation. It aligns with the Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet — no energy injection, only outcome selection — but makes no quantitative prediction diverging from decoherence-only neuroscience. This may be a permanent limitation.
 
 ### The Decoherence Timescale Objection
 
@@ -191,9 +191,9 @@ The most promising strategy uses *shielded systems* — cases where collapse mod
 
 | Test | Tier | Status | What it constrains |
 |------|------|--------|--------------------|
-| Gran Sasso (2022) | 1 | Completed | Simplest Diósi-Penrose models |
+| Gran Sasso (2021) | 1 | Completed | Parameter-free Diósi-Penrose model |
 | Atomistic D-P calculations (2024) | 1 | Published | Molecular/biological collapse times |
-| Nanoparticle interferometry (~170,000 amu record, 2026) | 1 | Ongoing | Lower bound on CSL collapse rate |
+| Nanoparticle interferometry (~170,000 amu record, 2026) | 1 | Ongoing | Upper bound on CSL collapse rate |
 | Levitated nanoparticle blueprint (2025) | 1 | Proposed | Could distinguish CSL from environmental decoherence |
 | Anomalous Brownian heating (GRW/CSL) | 1 | Bounds tightening | Constrains collapse rate parameters |
 | Proper vs improper mixture test | 1 | Conceptual | Would confirm or deny real collapse |
@@ -207,7 +207,7 @@ The most promising strategy uses *shielded systems* — cases where collapse mod
 | Frauchiger-Renner argument | 3 | Logical | Forces interpretation choice |
 | Born rule observer-dependence | 3 | Logical | Compatible with conscious involvement; not evidence |
 
-No experiment has yet confirmed or refuted consciousness-collapse specifically. CSL models remain viable but face increasingly precise bounds (Carlesso & Donadi, 2025). The Kremnizer-Ranchin and Chalmers-McQueen predictions remain the only Tier 2 tests generating quantitative divergences — both requiring measurement of integrated information in quantum systems, which is currently intractable.
+No experiment has yet confirmed or refuted consciousness-collapse specifically. White-noise CSL survives only away from its original values (Carlesso & Donadi, 2025; Aprile et al., 2026). The Kremnizer-Ranchin and Chalmers-McQueen predictions remain the only Tier 2 tests generating quantitative divergences — both requiring measurement of integrated information in quantum systems, which is currently intractable.
 
 ## The Evidential Asymmetry and the Convergence Strategy
 
@@ -215,10 +215,9 @@ Consciousness-collapse makes positive predictions generating targeted experiment
 
 The Q-shape prediction is intended to provide this anchor. If Q-shapes prove permanently uncomputable for conscious-scale systems, this anchor is lost — and convergence would be indistinguishable from unfalsifiability. The Map's [testability-ledger](/project/testability-ledger/) catalogues broader disconfirmers (a complete physical theory of qualia, a solution to the measurement problem requiring no observers, proof that causal closure holds at quantum collapse), though these are research programmes rather than experiments.
 
-Supporting convergence lines:
-- Failure of objective collapse theories to match observed collapse rates
+Lines to watch (a rival's failure is not among them):
 - Evidence that decoherence cannot solve the measurement problem (a constraint, not support: objective reduction supplies definiteness without consciousness)
-- Discovery of quantum coherence effects in neural systems
+- Discovery of quantum coherence effects in neural systems (a precedent, not support)
 - Quantum-substrate perturbation affecting consciousness without altering classical neural function (Neven et al., 2024)
 - Philosophical arguments that indexical facts require consciousness (see [indexical-identity-quantum-measurement](/topics/indexical-identity-quantum-measurement/))
 
@@ -228,19 +227,15 @@ The persistent failure to design a clean consciousness-collapse experiment refle
 
 ## Relation to Site Perspective
 
-The three-tier prediction hierarchy maps directly onto the Map's [tenets](/tenets/).
-
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Tier 1 tests the precondition — if collapse is not real, consciousness has nothing to interact with. The Kremnizer-Ranchin Phi-dependent model instantiates one minimum-outside-corridor reading of this tenet — a branch the Map registers as a live fall-back but does not endorse ([quantum-interface](/positions/quantum-interface/) [P-Q2](/positions/quantum-interface/#p-q2)), rather than the corridor reading itself. The quantum computer variable-Φ tests would probe that branch: circuits differing only in information architecture, not physical properties.
 
 The minimality commitment is double-edged, and its two edges differ in kind. On the corridor reading the Map endorses, the *unconditioned aggregate* register carries no differential prediction: per-trial selection leaves the aggregate Born measure intact, so nothing there separates it from the chance baseline it is built to match — by construction, not by any sensitivity limit. Preservation binds only that marginal, leaving the consciousness-conditioned distributions free, so a deviation conditioned on intention, task or subject would test the endorsed corridor itself ([P-Q3](/positions/quantum-interface/#mechanism-debt)) — conditionally testable rather than untestable. The minimum-outside-corridor branch predicts a difference in the unconditioned register instead, where minimality does make the effect faint. Minimality also constrains which positive results the Map can claim — a large, dramatic consciousness-dependent effect would conflict with it as much as a null result would conflict with bidirectional interaction.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Tier 2 tests this directly. Five pathways bear on it: levitated nanoparticle experiments, the MAQRO mission, the Kremnizer-Ranchin Phi-dependent test, the Chalmers-McQueen Q-shape test, and Neven et al.'s (2024) quantum-substrate perturbation — the only proposed test probing the reverse direction (quantum → consciousness). The IIT-CSL programme provides the most direct consciousness-to-physics path because it predicts Φ-correlated collapse rates that no purely physical mechanism would produce.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Five pathways bear on this, mostly on its fallback reading: levitated nanoparticle experiments, the MAQRO mission, the Kremnizer-Ranchin Phi-dependent test, the Chalmers-McQueen Q-shape test, and Neven et al.'s (2024) quantum-substrate perturbation — the only proposed test probing the reverse direction (quantum → consciousness). The IIT-CSL programme provides the most direct consciousness-to-physics path because it predicts Φ-correlated collapse rates that no purely physical mechanism would produce.
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: Load-bearing for this entire analysis — many-worlds dissolves the distinction by denying collapse occurs at all. Every prediction here presupposes collapse is real. Tier 3 shows no-collapse interpretations carry their own costs around indexical identity and probability, but the case against many-worlds rests on the [indexical arguments](/topics/indexical-identity-quantum-measurement/), not parsimony.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: Practical untestability is an epistemic cost, not a neutral feature. The absence of Tier 2 evidence *should* lower credence in consciousness-collapse — standard scientific methodology. The Map's response: the convergence strategy provides an alternative evidential pathway, and the difficulty of testing may reflect the same structural feature generating the hard problem. But if Tier 2 predictions prove untestable in principle, the epistemic cost compounds rather than stabilises.
-
-If Tier 1 experiments progressively eliminate all collapse models, consciousness-collapse's physical framework would be undermined — the parameter space is narrowing, and the Map's position depends on collapse being real.
 
 ## Further Reading
 
@@ -264,7 +259,7 @@ If Tier 1 experiments progressively eliminate all collapse models, consciousness
 4. Bong, K. W., et al. (2020). "A strong no-go theorem on the Wigner's friend paradox." *Nature Physics*, 16, 1199–1205.
 5. Carlesso, M. & Donadi, S. (2025). "Spontaneous Collapse Models." *arXiv:2508.18822*.
 6. Chalmers, D. J. & McQueen, K. J. (2022). Consciousness and the collapse of the wave function. In S. Gao (Ed.), *Consciousness and Quantum Mechanics* (pp. 11–63). Oxford University Press. Preprint: arXiv:2105.02314 (2021).
-7. Curceanu, C., Diósi, L., et al. (2022). "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory." *Physics of Life Reviews*.
+7. Derakhshani, M., Diósi, L., Laubenstein, M., Piscicchia, K. & Curceanu, C. (2022). "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory." *Physics of Life Reviews*, 42, 8–14.
 8. Fein, Y.Y., et al. (2019). "Quantum superposition of molecules beyond 25 kDa." *Nature Physics*, 15, 1242–1245.
 9. Frauchiger, D. & Renner, R. (2018). "Quantum theory cannot consistently describe the use of itself." *Nature Communications*, 9, 3711.
 10. Hagan, S., Hameroff, S. & Tuszyński, J. (2002). "Quantum computation in brain microtubules: Decoherence and biological feasibility." *Physical Review E*, 65, 061901.
@@ -279,3 +274,5 @@ If Tier 1 experiments progressively eliminate all collapse models, consciousness
 19. Albantakis, L., Barbosa, L., Findlay, G., Grasso, M. & Tononi, G. (2023). "Integrated information theory (IIT) 4.0: Formulating the properties of phenomenal existence in physical terms." *PLOS Computational Biology*, 19(10), e1011465.
 20. Pedalino, S., Ramírez-Galindo, B.E., Ferstl, R., Hornberger, K., Arndt, M. & Gerlich, S. (2026). "Probing quantum mechanics with nanoparticle matter-wave interferometry." *Nature*, 649, 866–870.
 21. Brukner, Č. (2018). "A No-Go Theorem for Observer-Independent Facts." *Entropy*, 20(5), 350. https://doi.org/10.3390/e20050350
+22. Donadi, S., et al. (2021). "Underground test of gravity-related wave function collapse." *Nature Physics*, 17, 74–78.
+23. Aprile, E., et al. (XENON Collaboration) (2026). "Challenging Spontaneous Quantum Collapse with XENONnT." *Physical Review Letters*, 136, 120201.

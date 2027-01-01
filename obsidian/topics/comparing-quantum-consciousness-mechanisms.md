@@ -4,7 +4,7 @@ description: "Head-to-head evaluation of Orch OR, Stapp's Zeno model, Fisher's n
 created: 2026-02-09
 modified: 2027-01-01
 human_modified:
-ai_modified: 2027-01-01T23:06:57+00:00
+ai_modified: 2027-01-01T23:52:00+00:00
 last_deep_review: 2026-07-19T03:28:47+00:00
 draft: false
 topics:
@@ -73,7 +73,7 @@ Penrose and Hameroff propose that tubulin proteins in microtubules sustain quant
 
 **Empirical status: Growing but contested.** Circumstantial support from microtubule-stabilising epothilone B delaying [[anaesthesia-and-the-consciousness-interface|anaesthesia]] (Khan et al. 2024), room-temperature tryptophan superradiance (Babcock et al. 2024), a computationally predicted (613 ± 8) THz collective tubulin oscillation whose lowering by anaesthetics tracks clinical potency (Craddock et al. 2017, *Scientific Reports* — a molecular-docking / quantum-chemistry result reviewed in Wiest 2025), and integration with Friston's active inference framework (Wiest & Puniani 2025). The Craddock prediction is a computational signature awaiting direct experimental verification rather than an observation awaiting replication. These lines establish microtubule relevance to consciousness but do not confirm Orch OR specifically—and the Babcock superradiance in particular is a UV/optical effect (~10¹⁵ Hz), not the mechanical conformational-mode coherence (kHz–GHz) Orch OR's dynamics require, so it is suggestive precedent rather than a demonstration of the mechanism.
 
-**Falsifiability: Moderate.** Orch OR predicts measurable quantum coherence at specific timescales and gravitational collapse at specific mass thresholds. Germanium detector experiments (Donadi et al. 2021) have ruled out the simplest Diósi-Penrose model — the parameter space is shrinking. Emerging NV-centre diamond quantum sensors may enable direct in vivo measurement. See [[penrose-gravity-induced-collapse-empirical-prospects|Penrose Gravity-Induced Collapse and Empirical Prospects]] for the full experimental landscape.
+**Falsifiability: Moderate.** Orch OR predicts measurable quantum coherence at specific timescales and gravitational collapse at specific mass thresholds. Germanium detectors ruled out the parameter-free Diósi-Penrose model (Donadi et al. 2021), dynamics Orch OR never specified ([[positions/quantum-interface#^p-q5|P-Q5]]). Emerging NV-centre diamond quantum sensors may enable direct in vivo measurement. See [[penrose-gravity-induced-collapse-empirical-prospects|Penrose Gravity-Induced Collapse and Empirical Prospects]] for the full experimental landscape.
 
 ## Stapp's Quantum Zeno Model: Attention as Observation
 
@@ -131,7 +131,7 @@ The Map's relationship to Duch is *convergent-conclusion-opposite-reasoning*: bo
 |-----------|---------|------------|--------|----------------|
 | Decoherence vulnerability | High (moderate with QBIT) | Low (Stapp); contested | Very low | N/A |
 | Empirical evidence | Growing, contested | Indirect, consistent | Early stage | Physical part constrained |
-| Falsifiability | Moderate (shrinking space) | Moderate (accommodations classically explicable) | Good | Split (physics yes, consciousness no) |
+| Falsifiability | Moderate (coherence testable) | Moderate (accommodations classically explicable) | Good | Split (physics yes, consciousness no) |
 
 **Philosophical evaluation** (Map-specific):
 
@@ -146,7 +146,7 @@ The Map's relationship to Duch is *convergent-conclusion-opposite-reasoning*: bo
 
 **Phenomenology matters.** Stapp's model uniquely accommodates the effortful character of attention, the willed/automatic distinction, and the temporal grain of experience — though these features also have well-established classical neuroscience explanations. Other proposals explain *that* consciousness plays a causal role without explaining *why* it feels as it does. A complete theory must address both, but phenomenological accommodation carries less evidential weight than novel empirical predictions.
 
-**The falsifiability gap.** Current evidence does not adjudicate between these mechanisms; none generates predictions cleanly distinguishing it from classical neuroscience. Orch OR's shrinking parameter space is genuinely falsifiable; Fisher's lithium isotope and Posner predictions come closest to unique tests. The [[testing-consciousness-collapse|experimental landscape]] is narrowing, and divergent predictions between consciousness-collapse and decoherence are catalogued — though the consciousness-specific ones remain untested.
+**The falsifiability gap.** Current evidence does not adjudicate between these mechanisms; none generates predictions cleanly distinguishing it from classical neuroscience. Orch OR's microtubule-coherence claim is genuinely testable; Fisher's lithium isotope and Posner predictions come closest to unique tests. The [[testing-consciousness-collapse|experimental landscape]] is narrowing, and divergent predictions between consciousness-collapse and decoherence are catalogued — though the consciousness-specific ones remain untested.
 
 **No single mechanism currently addresses all criteria.** Each illuminates a different aspect: Stapp explains effort phenomenology; Orch OR connects consciousness to spacetime; Fisher targets biological quantum persistence; CSL hybrids solve the prebiotic problem. The [[falsification-roadmap-for-the-interface-model|falsification roadmap]] maps these experimental prospects onto the Map's five tenets, specifying what evidence would require abandoning each commitment.
 
@@ -160,7 +160,7 @@ The ordering follows from the [[#the-post-decoherence-gap|post-decoherence gap]]
 
 2. **Stapp's quantum Zeno model** and **CSL-IIT hybrids** (co-preferred fallbacks). CSL-IIT satisfies four outright (MQI only on its fallback reading, P-Q2); Stapp's model four. Neither claims to need sustained coherence, though Georgiev (2015) calls Stapp's projection in the decoherence basis redundant. They rank just below the post-decoherence framing because each carries an additional debt the bare post-decoherence move avoids: Stapp's literal-Zeno reading owes the Tenet 3 qualification and attention-rate-dependent signatures not yet exhibited brain-internally, and CSL-IIT's consciousness-modulation component is currently untestable.
 
-3. **Orch OR** (live but dispreferred). Penrose-Hameroff's gravitational collapse in microtubules is the most empirically active proposal — growing anaesthetic and superradiance evidence, a shrinking parameter space — but it sits uneasily with [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] and stakes everything on the contested decoherence-timescale dispute. It is dispreferred not because it is refuted but because it pays the highest tenet-fit cost; should its microtubule-coherence evidence consolidate, the ordering would update.
+3. **Orch OR** (live but dispreferred). Penrose-Hameroff's gravitational collapse in microtubules is the most empirically active proposal — growing anaesthetic and superradiance evidence — but it sits uneasily with [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] and stakes everything on the contested decoherence-timescale dispute. It is dispreferred not because it is refuted but because it pays the highest tenet-fit cost; should its microtubule-coherence evidence consolidate, the ordering would update.
 
 4. **Fisher's nuclear-spin hypothesis** (peripheral). Strong on decoherence resistance and falsifiability, but its minutes-to-hours timescale and undeveloped connection to dualism leave it explaining the wrong grain of experience for the Map's purposes.
 

@@ -2,9 +2,9 @@
 title: "Falsification Roadmap for the Interface Model"
 description: "What evidence would force the Map to abandon its tenets? A tenet-by-tenet falsification analysis that distinguishes honest interactionist dualism from unfalsifiable metaphysics."
 created: 2026-04-09
-modified: 2026-11-18
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-11-18T22:35:25+00:00
+ai_modified: 2027-01-01T23:52:00+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -40,7 +40,7 @@ related_articles:
   - "[[direction-dependent-discriminating-test-design]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-04-09
 last_curated:
 last_deep_review: 2026-07-19T11:58:00+00:00
@@ -80,7 +80,7 @@ A principled resolution of the [[knowledge-argument|knowledge argument]] (Mary's
 
 *Decisive for every reading, though not by any single experiment*: Proof that no quantum indeterminacy is ever amplified to a difference in neural outcomes—that classical noise fully accounts for all neural stochasticity. If the brain is effectively classical at every scale, no reading has anything left to bias. That is a claim about amplification chains rather than coherence lifetimes, and it is established cumulatively.
 
-*Mechanism-committed readings (Stapp/Zeno, Orch-OR, Chalmers-McQueen Φ-collapse, objective-collapse modulation)*: Falsification of each by its own predicted signature — attention-rate-dependent Born-deviation for Stapp's literal Zeno reading; MAQRO-class interferometry plus microtubule-coherence work for Orch-OR; Φ-dependent collapse-rate signatures for Chalmers-McQueen; collapse-conditional levitated-optomechanical signal for objective-collapse modulation. Convergent foreclosure across the cluster would retire the mechanism-committed readings.
+*Mechanism-committed readings (Stapp/Zeno, Orch-OR, Chalmers-McQueen Φ-collapse, objective-collapse modulation)*: Falsification of each by its own predicted signature — attention-rate-dependent persistence of attended states for Stapp's literal Zeno reading; MAQRO-class interferometry plus microtubule-coherence work for Orch-OR; Φ-dependent collapse-rate signatures for Chalmers-McQueen; collapse-conditional levitated-optomechanical signal for objective-collapse modulation. Convergent foreclosure across the cluster would retire the mechanism-committed readings.
 
 *Probability-bias reading*: A clean null on brain-internal selection signatures across conscious-attention versus unconscious-attention conditions in brain-coupled quantum protocols (Nirvanic-style architectures replicated and scaled) at precision below the empirical ceiling of ε ≈ 10⁻⁴ inherited from non-brain-scale RNG meta-analysis.
 

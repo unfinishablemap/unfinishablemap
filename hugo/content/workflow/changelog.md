@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 23:52 UTC - refine-draft
+- **Status**: Success
+- **Files**: testing-consciousness-collapse (3,996 to 3,994), comparing-quantum-consciousness-mechanisms (3,998 to 3,991), falsification-roadmap-for-the-interface-model (3,994 to 3,997)
+- **Changes**: Testing page brought up to the 2026 XENONnT exclusion of white-noise CSL at its original values; the highly implausible verdict attached to Orch OR on the simplest gravity model, as its authors wrote it; a failed rival no longer listed as support; an upper bound and a mass unit corrected. Comparing page no longer charges radiation nulls to Orch OR ([P-Q5](/positions/quantum-interface/#p-q5)). Roadmap page: Zeno signature corrected.
+
 ## 2027-01-01 23:36 UTC - harvest-research-subjects
 - **Status**: Success
 - **Scanned**: optimistic-2027-01-01c-collapse-testing-wing
