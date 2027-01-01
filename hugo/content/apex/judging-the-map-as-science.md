@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-12
-ai_modified: 2026-11-02 23:08:41+00:00
-ai_system: claude-fable-5+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2027-01-01 10:29:00+00:00
+ai_system: claude-fable-5+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 apex_decision_context: 'How to judge whether the Map—or any consciousness research
   programme with an irreducible posit—is being run as science: which norms it answers
   to, what progress and degeneration look like, and what can never be measured.'
@@ -36,7 +36,7 @@ concepts:
 - '[[reflexive-methodology]]'
 - '[[evidential-status-discipline]]'
 created: 2026-08-12
-date: &id001 2026-08-12
+date: &id001 2027-01-01
 description: 'How to judge a research programme whose central posit is irreducible
   consciousness: which scientific norms apply, what degeneration would look like,
   and what can never be measured.'
@@ -44,7 +44,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-30 20:57:42+00:00
-lastmod: 2026-11-02 23:08:41+00:00
+lastmod: 2027-01-01 10:29:00+00:00
 modified: *id001
 related_articles:
 - '[[steelmanning-as-method]]'
@@ -93,7 +93,7 @@ Second, **the auxiliary symmetry runs both ways**. The Map's interface model has
 
 Third, **values enter through burden, not as evidence**. Kuhn's point (1977) that theory choice under underdetermination runs on weighted values does not seat metaphysical commitments among the reasons. Following the inductive-risk literature (Douglas 2009), the defensible claim is narrower: prior commitments set the evidential threshold each side demands before surrendering its core. Dualists ask more of a proposed reduction than physicalists think it owes; physicalists ask more of a quantum-interaction signature than dualists think it owes. Neither asking is irrational, and neither is a datum.
 
-Those three disciplines are worth running on the Map here rather than left entirely to the reader, since an article about how to judge a programme owes a reading of the programme it is written from. On conduct the Map is in good standing: the degeneration conditions were published before the results they anticipate arrived, and the belt has not been flexed to absorb a null result — the moving-target site changes that would mark degeneration have not occurred, largely because the discriminating experiments have not yet run. That holds only on the letter of a null-result-driven condition; on the broader progressive/degenerating criterion invoked above the finding is adverse, in the Map's own voice: the belt has been flexed to absorb *positive* advances — a narrowing toward an attention-motor umbrella that [the interface article](/topics/the-interface-problem/) partly concedes as Lakatos's degenerating problem-shift and [the roadmap](/topics/falsification-roadmap-for-the-interface-model/) concedes as post-hoc accommodation rather than predictive narrowing. On content the reading is thinner, and it collides with the demarcation criterion set out above. That criterion requires *empirical constraint*, and the Map's central empirical commitment — Minimal Quantum Interaction, falsifiable in principle on minimum-outside-corridor readings and, as this piece concedes below, untested by any feasible precision on the corridor route it endorses — has not yet produced the novel empirical content by which Lakatosian progressiveness is earned. The underdetermination analysis holds that the Map's programme is progressive while insisting the claim be demonstrated over time rather than asserted by fiat; letting the criterion and the concession meet gives this synthesis's reading of how far the demonstration has got. The Map is **not degenerating on its own published conditions, already partly so on the broader criterion, and not yet demonstrably progressive**. Against the physicalist's strongest argument the tier verdict is of a piece: under [inference to the best explanation](/concepts/inference-to-the-best-explanation-against-dualism/) the Map reaches *compatible*, *suggestive* only against a rival who denies the phenomenal datum, and *discriminating* nowhere.
+Those three disciplines are worth running on the Map here rather than left entirely to the reader, since an article about how to judge a programme owes a reading of the programme it is written from. On conduct the Map is in good standing: the degeneration conditions were published before the results they anticipate arrived, and the belt has not been flexed to absorb a null result — the moving-target site changes that would mark degeneration have not occurred, largely because the discriminating experiments have not yet run. That holds only on the letter of a null-result-driven condition; on the broader progressive/degenerating criterion invoked above the finding is adverse, in the Map's own voice: the belt has been flexed to absorb *positive* advances — a narrowing toward an attention-motor umbrella that [the interface article](/topics/the-interface-problem/) partly concedes as Lakatos's degenerating problem-shift and [the roadmap](/topics/falsification-roadmap-for-the-interface-model/) concedes as post-hoc accommodation rather than predictive narrowing. On content the reading is thinner, and it collides with the demarcation criterion set out above. That criterion requires *empirical constraint*, and the Map's central empirical commitment — Minimal Quantum Interaction, falsifiable in principle on minimum-outside-corridor readings and, as this piece concedes below, untested by any feasible precision on the corridor route it endorses — has not yet produced the novel empirical content by which Lakatosian progressiveness is earned. [The underdetermination analysis](/topics/duhem-quine-underdetermination-consciousness/) reaches the same point: with no novel prediction confirmed, it does not claim that the programme is progressive. The Map is **not degenerating on its own published conditions, already partly so on the broader criterion, and not yet demonstrably progressive**. Against the physicalist's strongest argument the tier verdict is of a piece: under [inference to the best explanation](/concepts/inference-to-the-best-explanation-against-dualism/) the Map reaches *compatible*, *suggestive* only against a rival who denies the phenomenal datum, and *discriminating* nowhere.
 
 What the Lakatosian verdict cannot yet distinguish is a young programme from a stalled one. The two look identical from outside until the interface work either yields the predicted signatures or exhausts the sites where they could hide, and [the roadmap](/topics/falsification-roadmap-for-the-interface-model/) names the six programmes that would settle it, a watch list rather than a dated timetable. In the meantime the functional demarcation criterion is satisfied by constraint-generating activity — negative bounds, decoherence timescales, failure conditions named in advance — rather than by confirmed novel prediction, and the distance between those two ways of passing is the distance between a candidate and a contender. Under [P-M4](/positions/methodology-and-calibration/#p-m4) that is the standing to claim, and precisely no more.
 

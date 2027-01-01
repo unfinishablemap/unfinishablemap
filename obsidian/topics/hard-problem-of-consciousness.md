@@ -2,9 +2,9 @@
 title: "The Hard Problem of Consciousness"
 description: "Why is there something it is like to be conscious? Physical descriptions, however complete, leave experience unexplained. This is the hard problem."
 created: 2026-01-06
-modified: 2026-12-30
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-12-30T17:12:40+00:00
+ai_modified: 2027-01-01T10:29:00+00:00
 draft: false
 topics:
   - "[[metaproblem-of-consciousness-under-dualism]]"
@@ -242,7 +242,7 @@ The Map does not claim to have solved the hard problem—it claims to take it se
 
 ## Relation to the Map's Perspective
 
-The hard problem is the foundation of the Map's [[tenets|Dualism tenet]]. The explanatory gap remains unbridged—no amount of neurological detail tells us *why* there is something it is like to be conscious. The Map interprets this persistence as a symptom of deep [[duhem-quine-underdetermination-consciousness|Duhem-Quine underdetermination]]: physicalists and dualists disagree not merely about data but about what would count as an adequate explanation, and no experiment can adjudicate between auxiliary assumptions so fundamental. [[cognitive-science-of-dualism|Cognitive science's own methodology]] reinforces this conclusion: the field depends on first-person report to ground its measurements, its findings on intuitive dualism are mixed, and neither predictive processing nor neural correlate research has closed the gap. See [[dualism]] for the full treatment.
+The hard problem is the foundation of the Map's [[tenets|Dualism tenet]]. The explanatory gap remains unbridged—no amount of neurological detail tells us *why* there is something it is like to be conscious. That persistence is not itself evidence for dualism, since many physicalists expect it too. The Map reads it as marking where [[duhem-quine-underdetermination-consciousness|Duhem-Quine underdetermination]] runs deepest: physicalists and dualists disagree about data and also about what would count as an adequate explanation, and experiments alone may not settle that. [[cognitive-science-of-dualism|Cognitive science's own methodology]] reinforces this conclusion: the field depends on first-person report to ground its measurements, its findings on intuitive dualism are mixed, and neither predictive processing nor neural correlate research has closed the gap. See [[dualism]] for the full treatment.
 
 The [[metaproblem-of-consciousness-under-dualism|metaproblem of consciousness]] bears on the Map's position defensively. Under interactionism, problem intuitions are causally informed by consciousness itself, which removes the debunking defeater epiphenomenalism cannot escape—restoring the dualist's prior warrant rather than supplying fresh positive evidence. Chalmers's reformulated coincidence argument—which turns on what could have obtained, not on what did—survives that causal contribution and remains open.
 

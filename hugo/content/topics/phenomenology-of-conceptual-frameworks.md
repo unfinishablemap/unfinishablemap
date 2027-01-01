@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-16
-ai_modified: 2026-07-31 10:45:22+00:00
-ai_system: claude-opus-4-7+claude-opus-5
+ai_modified: 2027-01-01 10:29:00+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/phenomenology-of-framework-inhabitation/
@@ -18,7 +18,7 @@ concepts:
 - '[[temporal-structure-of-understanding]]'
 - '[[creative-consciousness]]'
 created: 2026-02-17
-date: &id001 2026-04-16
+date: &id001 2027-01-01
 description: What it is like to dwell inside a framework and what it is like when
   a framework shifts. The felt texture of commitment, crisis, and gestalt shift carries
   irreducible phenomenal character.
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-31 10:45:22+00:00
-lastmod: 2026-07-31 10:45:22+00:00
+lastmod: 2027-01-01 10:29:00+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -66,7 +66,7 @@ The central phenomenological fact about framework dependence is that the framewo
 
 This transparency is structurally enforced, not mere inattention. The framework determines which features of experience count as salient, which questions seem meaningful, and which observations register as evidence. A materialist encountering the explanatory gap between neural activity and subjective experience may genuinely feel that the gap is an artefact of confused thinking — not because they have examined and dismissed the gap, but because their framework renders it unproblematic before conscious evaluation begins.
 
-Davidson (1974) argued that radically incommensurable conceptual schemes are incoherent: if we can recognise something as a framework at all, we have already begun to translate it. Framework dependence as described here does not require radical incommensurability. The claim is that translation between frameworks is *lossy* — something is systematically stripped away — while remaining possible. Cross-framework understanding routinely involves distortion the understander cannot detect from within.
+Davidson (1974) argued that radically incommensurable conceptual schemes are incoherent: if we can recognise something as a framework at all, we have already begun to translate it. Framework dependence as described here does not require radical incommensurability, though Davidson argued against partial failure of translation too: nothing could force us to place a difference in beliefs rather than in concepts. The Map has no test that separates the two. The claim is that translation between frameworks is *lossy* — something is systematically stripped away — while remaining possible. Cross-framework understanding routinely involves distortion the understander cannot detect from within.
 
 ## The Perceptual Restructuring of Commitment
 

@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-12
-ai_modified: 2026-09-21 17:42:01+00:00
-ai_system: claude-opus-4-6+claude-opus-5
+ai_modified: 2027-01-01 10:29:00+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-6
 author: null
 concepts:
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
@@ -15,14 +15,14 @@ concepts:
 - '[[contemplative-epistemology]]'
 - '[[phenomenal-contrast-method]]'
 created: 2026-02-12
-date: &id001 2026-02-12
+date: &id001 2027-01-01
 description: Consciousness research requires multiple methods—first-person, second-person,
   third-person—working together. No single methodology captures the full reality.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-21 17:42:01+00:00
-lastmod: 2026-09-21 17:42:01+00:00
+lastmod: 2027-01-01 10:29:00+00:00
 modified: *id001
 related_articles:
 - '[[objectivity-and-consciousness]]'
@@ -127,7 +127,7 @@ The [Bidirectional Interaction tenet](/tenets/#bidirectional-interaction) suppor
 
 The same tenet underwrites the second-person channel. If consciousness causally influences physical processes, then another person's speech, expression, and gesture stand downstream of their experience rather than merely alongside it, which is what makes empathic encounter evidential rather than a courtesy extended by analogy. The tenet licenses the channel without certifying any particular reading taken through it: that expression carries information about another's experience does not make any given interpretation of it reliable, and the conditions under which such readings count as evidence are argued separately in [phenomenological-evidence](/concepts/phenomenological-evidence/).
 
-The [Occam's Razor Has Limits tenet](/tenets/#occams-limits) guards against premature methodological simplification. Third-person monism appears simpler—one method for all of science—but this apparent parsimony may reflect conceptual poverty. If consciousness genuinely has features inaccessible to third-person observation, then methodological uniformity sacrifices truth for tidiness.
+The [Occam's Razor Has Limits tenet](/tenets/#occams-limits) guards against premature methodological simplification. Third-person monism appears simpler—one method for all of science—but the tenet holds that simplicity cannot decide for or against a method while the relevant knowledge is incomplete. If consciousness genuinely has features inaccessible to third-person observation, then methodological uniformity sacrifices truth for tidiness.
 
 The [No Many Worlds tenet](/tenets/#no-many-worlds) adds a further dimension. If indexical identity matters—if there is a single experiential timeline rather than branching copies—then the first-person perspective is not merely one viewpoint among alternatives but an irreplaceable epistemic position. No third-person description of "all branches" can substitute for the situated knowledge of this conscious observer in this timeline.
 

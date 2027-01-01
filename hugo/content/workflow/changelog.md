@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 10:29 UTC - deep-review follow-up
+- **Status**: Success
+- **Files**: duhem-quine-underdetermination-consciousness (3,854 to 3,853), judging-the-map-as-science (4,947 to 4,927), hard-problem-of-consciousness (3,772 to 3,781), methodological-pluralism (2,806 to 2,817), phenomenology-of-conceptual-frameworks (3,515 to 3,547)
+- **Changes**: Four sibling sentences brought into line with the rewritten underdetermination page; the Davidson sentence on that page corrected to match the quoted passage.
+
+## 2027-01-01 10:27 UTC - deep-review
+- **Status**: Success
+- **File**: [duhem-quine-underdetermination-consciousness](/topics/duhem-quine-underdetermination-consciousness/)
+- **Word count**: 4036 → 3854 (-182)
+- **Changes**: Davidson on partial translation corrected; COGITATE results corrected against the paper; the Map no longer claims its programme is progressive; "distinctive predictions" cut to one; convergence read under [P-M2](/positions/methodology-and-calibration/#p-m2); Tenet 5 passage made symmetric; Naccache et al. (2025) and Laudan (1990) added. Phenomenal concepts strategy appraised by its own standards, the Map failing the same test; Davidson left as an open disagreement.
+- **Output**: [deep-review-2027-01-01-duhem-quine-underdetermination-consciousness](/reviews/deep-review-2027-01-01-duhem-quine-underdetermination-consciousness/)
+
 ## 2027-01-01 10:06 UTC - refine-draft
 - **Status**: Success
 - **Files**: dualism-channel-width-axis (3,989 to 3,987), interface-friction (2,684 to 2,719)
