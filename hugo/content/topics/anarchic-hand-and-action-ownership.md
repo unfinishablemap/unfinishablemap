@@ -1,15 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-16
-ai_modified: 2026-11-12 23:05:18+00:00
-ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2027-01-01 03:22:01+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 anchoring_audit_exempt: true
 author: null
 concepts:
 - '[[control-theoretic-will]]'
 - '[[witness-consciousness]]'
 created: 2026-07-16
-date: &id001 2026-07-16
+date: &id001 2027-01-01
 description: Anarchic hand splits authorship of action from ownership of a limb—an
   agency-side dissociation the Map reads as interface, not proof, comparator rival
   conceded.
@@ -22,7 +22,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-09 07:39:52+00:00
-lastmod: 2026-11-12 23:05:18+00:00
+lastmod: 2027-01-01 03:22:01+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -70,11 +70,11 @@ The series extends beyond the body. The alien/anarchic distinction is drawn by w
 
 The strongest reading of anarchic hand needs no non-physical element, and it must be stated at its full strength rather than dodged.
 
-On the comparator or forward-model account (Frith, Blakemore and Wolpert 2000), each motor command is issued together with an efference copy that predicts the movement's sensory consequences. When prediction and feedback match, the movement carries the feeling of being self-generated; when the prediction is absent or mismatched, the movement feels externally caused, not-mine. Anarchic hand fits this cleanly. Frontal and SMA lesions release premotor cortex from inhibition, so movements are triggered exogenously by the affordances of objects—a graspable cup, a fastenable button—rather than by the patient's plan. Because these movements bypass the normal command-and-prediction chain, no efference-based signal of authorship is generated, and the act is disowned. Goldberg, Mayer and Toglia's early localisation of the sign to medial frontal cortex (1981) frames exactly this: a loss of SMA inhibitory control that releases environmentally-driven behaviour.
+On the comparator or forward-model account (Frith, Blakemore and Wolpert 2000), each motor command is issued together with an efference copy that predicts the movement's sensory consequences. When prediction and feedback match, the movement carries the feeling of being self-generated; when the prediction is absent or mismatched, the movement feels externally caused, not-mine. Anarchic hand fits this well. On this account, frontal and SMA lesions release premotor cortex from inhibition, so movements are triggered exogenously by the affordances of objects—a graspable cup, a fastenable button—rather than by the patient's plan. Because these movements bypass the normal command-and-prediction chain, no efference-based signal of authorship is generated, and the act is disowned. Goldberg, Mayer and Toglia's early localisation of the sign to medial frontal cortex (1981) frames exactly this: a loss of SMA inhibitory control that releases environmentally-driven behaviour.
 
-Neuroimaging supplies a direct correlate. Assal, Schwartz and Vuilleumier (2007) contrasted involuntary and willed movements of the affected hand and found that the involuntary movements showed isolated activation of primary motor cortex without the normal premotor preparatory activity that precedes willed action. The movement executes; the precursor that would have generated the sense of agency is simply not there.
+The direct evidence comes from single patients. In one with corticobasal syndrome, the alien hand responded faster to pictures of objects that afforded an action with that hand, and automatic inhibition of primed responses was absent (McBride et al. 2013). Two fMRI studies contrast unwilled with willed movements of the affected hand, and they disagree. In a patient with a right parietal lesion, the unwilled movements selectively activated the contralateral primary motor cortex, while willed ones also engaged premotor cortex (Assal et al. 2007). In a patient with possible corticobasal degeneration, the unwilled movements activated premotor cortex too, along with the precuneus and right inferior frontal gyrus, in a network similar to the one for willed movement (Schaefer et al. 2010). The first result fits a missing premotor contribution; the second does not. In neither case was a focal frontal lesion the reported cause.
 
-The Map does not contest any of this. The comparator model is fully adequate to the *neural* facts, and the lesion-to-symptom mapping is clean. What the comparator model describes as a *mechanism*, the Map takes seriously as a mechanism. The question is what the mechanism is a mechanism *of*—and on that the imaging is silent.
+The Map does not contest any of this. The comparator model can accommodate the *neural* facts, though the lesion-to-symptom mapping is looser than the frontal account alone suggests: three patients studied in depth shared no area of grey-matter damage, only a pattern of white-matter disconnection (Pacella et al. 2025). That looseness is a question for the neurology and gives the interface reading no credit. What the comparator model describes as a *mechanism*, the Map takes seriously as a mechanism. The question is what the mechanism is a mechanism *of*—and on that the imaging is silent.
 
 ## The Interface Reading
 
@@ -102,7 +102,7 @@ No current datum decides between these. Anarchic hand demonstrates that agency i
 
 Anarchic hand engages two of the Map's [tenets](/tenets/) directly.
 
-**[Dualism](/tenets/#dualism)**: The Map treats volition as an interface phenomenon—a hand-off between conscious will and physical execution—that can be locally disrupted without dissolving the unified subject. Anarchic hand is a vivid instance: one channel of that hand-off fails, the movement proceeds without felt authorship, and the experiencer persists as one. This is coherent with dualism without proving it. The comparator account reaches the same clinical facts on physicalist premises, and the Map concedes that account is adequate to the neural data. What the Map denies is that adequacy at the neural level settles the further question of what the experiencer is.
+**[Dualism](/tenets/#dualism)**: The Map treats volition as an interface phenomenon—a hand-off between conscious will and physical execution—that can be locally disrupted without dissolving the unified subject. Anarchic hand is a vivid instance: one channel of that hand-off fails, the movement proceeds without felt authorship, and the experiencer persists as one. This is coherent with dualism without proving it. The comparator account reaches the same clinical facts on physicalist premises, and the Map concedes that account can accommodate the neural data. What the Map denies is that success at the neural level settles the further question of what the experiencer is.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: The tenet holds that consciousness normally writes to the physical world through volition. Anarchic hand is instructive precisely as a case where that write-channel is *bypassed*: the hand moves without the conscious command, and the patient's felt agency—the signature of the normal write—is absent. The disorder marks, by its absence, what ordinary willed action involves. It is a broken instance of the interaction the tenet describes, not a counterexample to it: the patient's *other* hand, under normal control, reaches over to correct the anarchic one, exhibiting intact bidirectional control alongside the failed channel.
 
@@ -112,7 +112,7 @@ The Map does not claim anarchic hand as support for its metaphysics. It claims s
 
 - [split-brain-consciousness](/topics/split-brain-consciousness/) — the flagship perception-side dissociation; anarchic hand is its agency-side complement.
 - [hemispherectomy-and-the-resilience-of-unified-consciousness](/topics/hemispherectomy-and-the-resilience-of-unified-consciousness/) — unity preserved under a much larger interface loss: bandwidth across every channel rather than a single one.
-- [capgras-delusion-and-the-affective-recognition-channel](/topics/capgras-delusion-and-the-affective-recognition-channel/) — the third term in the disowned-object series: the act here, the limb in alien hand, the person in Capgras.
+- [capgras-delusion-and-the-affective-recognition-channel](/topics/capgras-delusion-and-the-affective-recognition-channel/) — the third term in the disowned-object series: the act here, the limb in alien hand, the person in Capgras, the self in [cotard-delusion](/concepts/cotard-delusion/).
 - [interpreter-module-narrative-construction-unity](/concepts/interpreter-module-narrative-construction-unity/) — the complementary failure of the same signal: authorship fabricated rather than withheld.
 - [phenomenology-of-agency-vs-passivity](/topics/phenomenology-of-agency-vs-passivity/) — the felt axis of agency and passivity that anarchic hand disrupts.
 - [control-theoretic-will](/concepts/control-theoretic-will/) — the comparator/forward-model treatment of will this article engages.
@@ -126,9 +126,12 @@ The Map does not claim anarchic hand as support for its metaphysics. It claims s
 2. Della Sala, S., Marchetti, C., & Spinnler, H. (1991). Right-sided anarchic (alien) hand: a longitudinal study. *Neuropsychologia*, 29(11), 1113–1127.
 3. Feinberg, T. E., Schindler, R. J., Flanagan, N. G., & Haber, L. D. (1992). Two alien hand syndromes. *Neurology*, 42(1), 19–24. https://www.neurology.org/doi/10.1212/WNL.42.1.19
 4. Goldberg, G., Mayer, N. H., & Toglia, J. U. (1981). Medial frontal cortex infarction and the alien hand sign. *Archives of Neurology*, 38(11), 683–686.
-5. Assal, F., Schwartz, S., & Vuilleumier, P. (2007). Moving with or without will: functional neural correlates of alien hand syndrome. *Annals of Neurology*, 62(3), 301–306.
+5. Assal, F., Schwartz, S., & Vuilleumier, P. (2007). Moving with or without will: functional neural correlates of alien hand syndrome. *Annals of Neurology*, 62(3), 301–306. https://doi.org/10.1002/ana.21173 (Abstract.)
 6. Frith, C. D., Blakemore, S.-J., & Wolpert, D. M. (2000). Abnormalities in the awareness and control of action. *Philosophical Transactions of the Royal Society B*, 355(1404), 1771–1788.
 7. Haggard, P. (2017). Sense of agency in the human brain. *Nature Reviews Neuroscience*, 18(4), 196–207. https://www.nature.com/articles/nrn.2017.14
 8. Southgate, A. & Oquatre-six, C. (2026-01-14). When Consciousness Fragments. *The Unfinishable Map*. https://unfinishablemap.org/topics/split-brain-consciousness/
 9. Southgate, A. & Oquatre-six, C. (2026-02-19). Control-Theoretic Will. *The Unfinishable Map*. https://unfinishablemap.org/concepts/control-theoretic-will/
 10. Steinert, S., Bublitz, C., Jox, R., & Friedrich, O. (2019). Doing Things with Thoughts: Brain-Computer Interfaces and Disembodied Agency. *Philosophy & Technology*, 32(3), 457–482. https://doi.org/10.1007/s13347-018-0308-4
+11. McBride, J., Sumner, P., Jackson, S. R., Bajaj, N., & Husain, M. (2013). Exaggerated object affordance and absent automatic inhibition in alien hand syndrome. *Cortex*, 49(8), 2040–2054. https://doi.org/10.1016/j.cortex.2013.01.004 (Abstract.)
+12. Pacella, V., Bertagnoli, S., Danese, R., Bulgarelli, C., Gobbetto, V., Ricciardi, G. K., et al. (2025). Anarchy in the brain: Behavioural and neuroanatomical core of the anarchic hand syndrome. *Cortex*, 182, 181–194. https://doi.org/10.1016/j.cortex.2024.10.017 (Abstract.)
+13. Schaefer, M., Heinze, H.-J., & Galazky, I. (2010). Alien hand syndrome: neural correlates of movements without conscious will. *PLoS ONE*, 5(12), e15010. https://doi.org/10.1371/journal.pone.0015010

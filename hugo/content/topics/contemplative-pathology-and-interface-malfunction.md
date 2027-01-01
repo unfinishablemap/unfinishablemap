@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-23
-ai_modified: 2026-11-01 20:48:02+00:00
-ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2027-01-01 03:22:01+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[interface-friction]]'
@@ -13,14 +13,14 @@ concepts:
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 - '[[self-and-self-consciousness]]'
 created: 2026-02-23
-date: &id001 2026-02-23
+date: &id001 2027-01-01
 description: 'When meditation destabilizes the consciousness-brain interface: dark
   nights, dissociation, and what contemplative crises reveal about mind-body architecture.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-01 20:48:02+00:00
-lastmod: 2026-11-01 20:48:02+00:00
+lastmod: 2027-01-01 03:22:01+00:00
 modified: *id001
 related_articles:
 - '[[attention-and-the-consciousness-interface]]'
@@ -35,13 +35,13 @@ topics:
 - '[[anaesthesia-and-the-consciousness-interface]]'
 ---
 
-Contemplative practice is, at its core, a deliberate intervention in the consciousness-brain interface. Meditation restructures attention, alters default-mode network activity, and reconfigures the channels through which consciousness acts on and receives information from the brain. When this restructuring goes well, it produces the states that [contemplative traditions report as evidence for consciousness](/topics/contemplative-practice-as-philosophical-evidence/): heightened clarity, expanded awareness, the emergence of [witness-consciousness](/concepts/witness-consciousness/) as a stable phenomenological finding. When it goes wrong, it produces something else entirely — contemplative pathology, a class of disturbances that arise not from neural disease but from the interface itself being pushed beyond its operating parameters.
+Contemplative practice is, at its core, a deliberate intervention in the consciousness-brain interface. Meditation restructures attention, alters default-mode network activity, and reconfigures the channels through which consciousness acts on and receives information from the brain. When this restructuring goes well, it produces the states that [contemplative traditions report as evidence for consciousness](/topics/contemplative-practice-as-philosophical-evidence/): heightened clarity, expanded awareness, the emergence of [witness-consciousness](/concepts/witness-consciousness/) as a stable phenomenological finding. When it goes wrong, it produces something else entirely — contemplative pathology, a class of disturbances arising in the course of practice, which the Map reads as the interface being pushed beyond its operating parameters.
 
 ## The Dark Night and Related Phenomena
 
 The best-documented contemplative pathology is what Theravada Buddhism maps as the *dukkha nanas* — the "knowledges of suffering" — and what St John of the Cross (1585/1959) mapped as the "dark night of the soul" in Christian mysticism. Lindahl et al.'s 2017 mixed-methods study of meditation-related challenges drew on interviews with sixty practitioners from three Western Buddhist traditions (Theravada, Zen, and Tibetan) and built a taxonomy of 59 meditation-related experiences across seven domains, with valence ranging from very positive to very negative. The categories most relevant here include "fear, anxiety, panic or paranoia" (82% of practitioners, the most frequent in any domain), "depression, dysphoria, or grief" (57%), "changes in self-other or self-world boundaries" (53%), "loss of sense of ownership" (18%), "perceptual hypersensitivity" (28%), "distortions in time or space" (25%), "derealization" (7%), "involuntary movements" and "thermal changes" (37% each), and "change in executive functioning" (33%). The sample was deliberately recruited for challenging experiences, so these figures describe that sample rather than meditators in general.
 
-What distinguishes these from ordinary psychiatric symptoms is their context and trajectory. They emerge in the course of contemplative practice, most often on retreat (onset during retreat for 72% of Lindahl et al.'s practitioners, during daily practice for 28%). They often follow periods of significant meditative progress. And they map onto stages that contemplative traditions have catalogued for centuries.
+What distinguishes these from ordinary psychiatric symptoms is their context and trajectory. They emerge in the course of contemplative practice, most often on retreat (onset during retreat for 72% of Lindahl et al.'s practitioners, during daily practice for 28%). Prior vulnerability is part of the picture but not all of it: of those who answered, 32% reported a psychiatric history and 43% a trauma history, and the authors call their data "most suggestive of an interaction-based model", in which practice may produce challenging effects on its own while other factors shape their type, likelihood and duration. These experiences often follow periods of significant meditative progress. And they map onto stages that contemplative traditions have catalogued for centuries.
 
 An important caveat: the Theravada tradition does not regard the *dukkha nanas* as pathology. They are stages of *insight* — direct perceptual encounters with impermanence, suffering, and non-self. From within the tradition, the suffering they produce is the cost of seeing clearly, not a malfunction. The Unfinishable Map reframes these experiences within its own dualist architecture, but this reframing should not obscure the tradition's self-understanding. Britton (2019) argues that contemplative practice follows something like an inverted U-curve: beneficial in moderate doses but capable of producing genuine disturbance at higher ones, regardless of how the tradition interprets those disturbances.
 
@@ -51,11 +51,11 @@ The Theravada map is instructive. The *dukkha nanas* occur after a practitioner 
 
 The Unfinishable Map's dualist framework offers a distinctive account of these phenomena. If consciousness interfaces with the brain through specific channels — [attention as the primary mechanism](/concepts/attention-as-interface/), operating through [bandwidth-limited coupling](/concepts/interface-friction/) — then contemplative practice is a systematic attempt to modify these channels. The meditator trains sustained voluntary attention, learns to suppress default-mode processing, and eventually encounters the interface architecture itself.
 
-The pathology emerges when this modification destabilises the coupling rather than refining it. Consider the components that [anaesthesia research has identified as separable](/topics/anaesthesia-and-the-consciousness-interface/) within the interface: phenomenal presence, content access, temporal binding, and memory encoding. Contemplative crises involve selective disruption of these same components — but produced from the consciousness side rather than the pharmacological side.
+The pathology emerges when this modification destabilises the coupling rather than refining it. Consider the components that [anaesthesia research has identified as separable](/topics/anaesthesia-and-the-consciousness-interface/) within the interface: phenomenal presence, content access, temporal binding, and memory encoding. Contemplative crises involve selective disruption of these same components — but, on the Map's reading, produced from the consciousness side rather than the pharmacological side.
 
 **Temporal binding disruption** manifests as the perception of time fragmenting or stopping. Practitioners report experience breaking into disconnected moments without the normal sense of temporal flow. This parallels the temporal fragmentation that volatile anaesthetics produce, but the mechanism is reversed: rather than chemicals disrupting neural oscillatory coherence from outside, sustained meditative attention on moment-to-moment arising disrupts the temporal binding from within.
 
-**Content-access dissociation** appears as [depersonalisation and derealisation](/topics/clinical-dissociation-as-systematic-evidence/) — experience continues but feels unowned, unreal, or observed from a distance. The practitioner retains phenomenal presence but loses the normal sense that experience belongs to them. This resembles what ketamine produces pharmacologically: preserved phenomenal content without normal access channels.
+**Content-access dissociation** appears as [depersonalisation](/concepts/depersonalisation/) and [derealisation](/topics/clinical-dissociation-as-systematic-evidence/) — experience continues but feels unowned, unreal, or observed from a distance. The practitioner retains phenomenal presence but loses the normal sense that experience belongs to them. This resembles what ketamine produces pharmacologically: preserved phenomenal content without normal access channels.
 
 **Phenomenal flooding** occurs when ordinary perceptual filters weaken. Practitioners report overwhelming sensory vividness, synesthetic blending, or awareness of normally unconscious processes (heartbeat, digestion, muscular micro-adjustments). If the brain functions partly as a filter constraining consciousness — as the reducing-valve hypothesis (Huxley, 1954, developing Bergson's earlier formulation) suggests and as [multiple lines of evidence support](/concepts/altered-states-of-consciousness/) — then contemplative practice may loosen this filter faster than the system can accommodate.
 
@@ -67,9 +67,9 @@ Healthy contemplative development preserves the practitioner's capacity for [fle
 
 Contemplative pathology involves a loss of this flexibility. The interface gets stuck in a configuration that the practitioner cannot reverse. The witness position may become involuntary — chronic depersonalisation where experience is perpetually observed from a distance. The perceptual filters may remain loosened — uncontrollable sensory flooding or intrusive awareness of micro-processes. The temporal binding may stay disrupted — persistent fragmentation of the flow of experience into disconnected instants.
 
-This distinction maps onto what [phenomenological psychiatry identifies as ipseity disturbance](/topics/clinical-phenomenology-and-altered-experience/) — the disruption of the minimal, pre-reflective sense of selfhood. In schizophrenia, ipseity disturbance arises from neural dysfunction. In contemplative pathology, it arises from deliberate practice destabilising the same structures that generate ordinary self-experience. The phenomenology overlaps significantly: hyperreflexivity (painful awareness of normally transparent processes) and diminished self-affection (a weakened implicit sense that experience is mine), the two distortions at the core of Sass and Parnas's (2003) account, along with perplexity about previously automatic aspects of being. But the aetiology is fundamentally different — one is disease, the other is interface manipulation gone wrong.
+This distinction maps onto what [phenomenological psychiatry identifies as ipseity disturbance](/topics/clinical-phenomenology-and-altered-experience/) — the disruption of the minimal, pre-reflective sense of selfhood. In schizophrenia, ipseity disturbance arises from neural dysfunction. In contemplative pathology, it arises from deliberate practice destabilising the same structures that generate ordinary self-experience. The phenomenology overlaps significantly: hyperreflexivity (painful awareness of normally transparent processes) and diminished self-affection (a weakened implicit sense that experience is mine), the two distortions at the core of Sass and Parnas's (2003) account, along with perplexity about previously automatic aspects of being. The trigger differs, illness in one case and practice in the other, but the two can overlap, as the psychiatric histories in Lindahl et al.'s sample show.
 
-The convergence is instructive. Thomas Fuchs's (2005) embodiment polarity — schizophrenia as "disembodied mind" observing the body as alien object, depression as "corporealized" body overwhelming the subject — maps onto the interface model's distinction between disrupted access channels and disrupted filtering, though Fuchs himself rejects the Cartesian picture of a mind set apart from the body. That two entirely different causal pathways (neural disease and contemplative practice) produce overlapping phenomenological profiles at the interface level is what the Map's architecture would lead one to expect: if the interface is a genuine structural bottleneck rather than a metaphor, its failure modes are constrained by its architecture regardless of what produces the failure.
+The convergence is instructive. Thomas Fuchs's (2005) embodiment polarity — schizophrenia as "disembodied mind" observing the body as alien object, depression as "corporealized" body overwhelming the subject — maps onto the interface model's distinction between disrupted access channels and disrupted filtering, though Fuchs himself rejects the Cartesian picture of a mind set apart from the body. That two differently triggered pathways (neural disease and contemplative practice) produce overlapping phenomenological profiles at the interface level is what the Map's architecture would lead one to expect: if the interface is a genuine structural bottleneck rather than a metaphor, its failure modes are constrained by its architecture regardless of what produces the failure.
 
 ## What Contemplative Pathology Reveals
 

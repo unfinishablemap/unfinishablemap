@@ -1,11 +1,11 @@
 ---
 ai_contribution: 100
-ai_system: claude-opus-4-8
+ai_system: claude-opus-4-8+claude-opus-5-6
 concepts: []
 created: 2026-07-16
-date: '2026-07-16'
+date: '2027-01-01'
 draft: false
-lastmod: 2026-07-16 00:00:00+00:00
+lastmod: 2027-01-01 00:00:00+00:00
 related_articles: []
 title: Research Notes - Anarchic Hand and the Fragmentation of Action-Ownership
 ---
@@ -111,7 +111,7 @@ Their claim, per the source:
 ### Physicalist comparator/inhibition-failure reading (the honest default to concede)
 - **Proponents**: Goldberg; Frith/Blakemore/Wolpert; Feinberg (implicitly); Assal et al.
 - **Core claim**: Anarchic hand is a straightforward breakdown of motor control architecture. Frontal/SMA lesions release premotor cortex from inhibition, producing exogenously-triggered movements; the absence of the normal efference-copy/prediction chain means the movements carry no sense of agency. No non-physical element is needed.
-- **Key arguments**: Clean lesion-to-symptom localisation; fMRI (Assal) shows the missing premotor precursor directly; the comparator model predicts exactly this agency-loss when prediction is absent.
+- **Key arguments**: Clean lesion-to-symptom localisation; fMRI in one patient (Assal) is consistent with a missing premotor precursor [corrected 2027-01-01: the patient's lesion was right parietal, and Schaefer et al. 2010 found premotor activation in alien movements; "clean" localisation is disputed by Pacella et al. 2025]; the comparator model predicts exactly this agency-loss when prediction is absent.
 - **Relation to site tenets**: This is the strongest opposing account and must be conceded as fully adequate to the *neural* facts. It explains the mechanism without dualism.
 
 ### Interface/filter reading (the Map's angle — possibility, not proof)
@@ -150,7 +150,7 @@ Both readings predict the *same clinical picture*. The honest move is to name wh
 | 1992 | Feinberg et al. — "Two alien hand syndromes" | Frontal vs callosal subtypes; intermanual conflict localisation |
 | 1998 | Marchetti & Della Sala — "Disentangling the alien and anarchic hand" | The definitive anarchic-vs-alien terminological split |
 | 2000 | Frith, Blakemore & Wolpert — comparator model of action awareness | Mechanistic account of agency and its breakdowns |
-| 2007 | Assal, Schwartz & Vuilleumier — fMRI of alien vs willed movement | Neural evidence: alien movement lacks premotor precursor |
+| 2007 | Assal, Schwartz & Vuilleumier — fMRI of alien vs willed movement | One patient, right parietal lesion: selective contralateral M1 activation in alien movement (gloss corrected 2027-01-01) |
 | 2017 | Haggard — "Sense of agency in the human brain" | Consolidates agency/ownership distinction and measures |
 | 2025 | The Clinical Neuropsychologist — post-stroke ownership/agency review | Recent systematic synthesis (verify before quoting) |
 

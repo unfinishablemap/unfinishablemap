@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 03:22 UTC - refine-draft
+- **Status**: Success
+- **Files**: topics/anarchic-hand-and-action-ownership (2881 words), topics/contemplative-pathology-and-interface-malfunction (2588 words), research/anarchic-hand-and-action-ownership-2026-07-16 (2685 words)
+- **Changes**: Applied items 1 and 2 of reviews/optimistic-2027-01-01-self-and-reality-disorders-wing.md. Anarchic hand: Assal et al. 2007 described as one right-parietal patient; Schaefer 2010, McBride 2013 and Pacella 2025 added. Contemplative pathology: psychiatric and trauma histories from Lindahl et al. 2017 added; "not from neural disease" removed. Research note corrected.
+
 ## 2027-01-01 02:58 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: disorders of self and reality wing, seven pages: cotard-delusion, capgras-delusion-and-the-affective-recognition-channel, depersonalisation-nosology, dissociative-subtype-of-ptsd, peritraumatic-dissociation, anarchic-hand-and-action-ownership, contemplative-pathology-and-interface-malfunction
