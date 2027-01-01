@@ -2,9 +2,9 @@
 title: "The Phenomenology of Imagination"
 description: "Imagination's phenomenal character—voluntary, quasi-perceptual, self-aware as non-actual—is, on the Map's reading, irreducible to neural replay: consciousness structures rather than mirrors."
 created: 2026-02-15
-modified: 2026-02-18
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-11-05T18:23:41+00:00
+ai_modified: 2027-01-01T16:22:05+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -42,7 +42,7 @@ related_articles:
   - "[[imagery-void]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-02-15
 last_curated:
 last_deep_review: 2026-08-08T11:00:00+00:00
@@ -101,11 +101,11 @@ The affective side of this generativity has its own opacity. Imagined scenarios 
 
 ## Imaginative Resistance and Its Limits
 
-Not everything can be imagined with equal ease. Philosophers have noted *imaginative resistance* (Gendler, 2000)—difficulty imagining certain propositions as true even in fictional contexts. People readily imagine physically impossible scenarios (flying unaided) but resist imagining morally inverted worlds (where cruelty is virtuous). Logical contradictions prove harder still: try to vividly imagine a round square.
+Not everything can be imagined with equal ease. Readers follow a story into physical impossibility (flying unaided) but balk when it asks them to imagine that cruelty is virtuous. This is *imaginative resistance*, and its explanation is disputed (Tuna, 2024). Tamar Gendler (2000) diagnoses unwillingness: readers feel they are being asked to carry the deviant outlook into the actual world, and decline. The rival view is that they cannot imagine it. Gendler also argues that even conceptual impossibilities are imaginable, by attending to different parts of a story at different times. Whether contradictions resist in a comparable way is therefore contested, though a round square still seems hard to picture.
 
-These asymmetries in imaginative capacity reveal the structural constraints consciousness operates under. Physical impossibilities are readily imagined because imagination can recombine perceptual features freely. Moral inversions resist because evaluative phenomenology—the felt wrongness of cruelty—cannot be simply switched off by imaginative fiat. Logical contradictions fail, perhaps, because imagination—like perception—seems to operate within a coherence framework that consciousness cannot voluntarily override, though the boundary between failing to imagine a contradiction and merely failing to *notice* that one has not imagined it is not easy to draw from the inside.
+What these asymmetries show depends on the explanation. Physical impossibilities may come easily because imagination recombines perceptual features freely. For moral inversions this article favours the inability reading: the felt wrongness of cruelty does not seem to switch off on request. If that is right, the resistance marks a limit on what consciousness can do at will; if Gendler is right, it marks what readers care about. Contradictions may fail because imagination works within a coherence framework the will cannot override, though the boundary between failing to imagine a contradiction and merely failing to *notice* that one has not imagined it is not easy to draw from the inside.
 
-These constraints matter for understanding consciousness. A materialist can explain some of them—moral evaluations are neurally encoded, so the difficulty of imagining moral inversions may reflect deep patterns of neural connectivity. But this response arguably pushes the question back: *why* would neural encodings of moral truth resist voluntary override when neural encodings of physical law do not? The asymmetry seems to track the conceptual distinction between physical possibility and evaluative necessity rather than any obvious difference in neural implementation—though the materialist may reasonably reply that the relevant neural differences are simply not yet mapped. The principled structure of imaginative limits—conforming to conceptual and evaluative categories rather than to neural architecture alone—is at minimum a phenomenon that reductive accounts must explain rather than explain away.
+A materialist can explain moral resistance on either reading, since moral evaluations and the desires behind reluctance may both be neurally encoded. On the inability reading a question remains: *why* would neural encodings of moral conviction resist voluntary override when neural encodings of physical law do not? On the unwillingness reading it has a ready answer, because readers have a stake in morality that they do not have in gravity. So the challenge holds only if the inability reading does, and even then the materialist may reasonably reply that the relevant neural differences are not yet mapped. That resistance follows evaluative categories is something any account of imagination has to explain, and the Map has no detailed explanation of its own.
 
 Beyond its structural limits, imagination also confronts a deeper [[creative-aesthetic-void|generative mystery]]. When you imagine a purple elephant, *where does the image come from*? It is not retrieved from memory—you have never perceived a purple elephant. It is not computed from explicit rules—no algorithm you can introspect delivers quasi-perceptual experience. The process by which consciousness assembles novel experiential wholes from stored components is phenomenologically opaque: you experience the result without observing the construction. This mirrors the arrival-side opacity of the [[transit-void|thought stream]]—voluntary imagining and spontaneous thought alike deliver finished content to awareness while concealing the construction process itself. The pattern parallels the [[mysterianism|mysterian]] insight that consciousness may involve processes whose mechanisms lie beyond our cognitive grasp.
 
@@ -148,5 +148,6 @@ Imagination bears on several of the Map's [[tenets]] in distinctive ways.
 1. Kind, A. (2013). The Heterogeneity of the Imagination. *Erkenntnis*, 78(1), 141–159.
 1. Kosslyn, S.M. (1994). *Image and Brain: The Resolution of the Imagery Debate*. MIT Press.
 1. Radford, C. & Weston, M. (1975). How Can We Be Moved by the Fate of Anna Karenina? *Proceedings of the Aristotelian Society*, Supplementary Volumes, 49, 67–93.
+1. Tuna, E. H. (2024). Imaginative Resistance. *Stanford Encyclopedia of Philosophy* (revised 1 September 2024). https://plato.stanford.edu/entries/imaginative-resistance/
 1. Walton, K. (1990). *Mimesis as Make-Believe: On the Foundations of the Representational Arts*. Harvard University Press.
 1. Zeman, A. (2024). Aphantasia and hyperphantasia: exploring imagery vividness extremes. *Trends in Cognitive Sciences*, 28(5), 467–480.
