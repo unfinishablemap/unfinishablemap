@@ -385,9 +385,9 @@
   commissioned_at: '2027-01-01T02:08:33.145791+00:00'
   prompt_summary: Hostile referee audit of event-causal-libertarianism
   target_filename: outer-review-2027-01-01-chatgpt-6-3-astra-extra-high.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2027-01-01T04:22:55.642362+00:00'
   failure_reason: null
   prompt_text: 'Act as a hostile pre-publication referee for a leading philosophy
     of action journal and review one article: https://unfinishablemap.org/topics/event-causal-libertarianism/

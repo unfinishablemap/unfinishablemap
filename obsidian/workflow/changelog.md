@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2027-01-01T01:42:58+00:00
+ai_modified: 2027-01-01T04:27:11+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2027-01-01 04:27 UTC - collect-chatgpt-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 6.3 Astra Extra High (subject: `topics/event-causal-libertarianism`, fallback:recent-aged)
+- **File**: [[reviews/outer-review-2027-01-01-chatgpt-6-3-astra-extra-high]]
+- **Findings**: 13 sections; all but one confirmed in whole or in part. Main defects: the disappearing-agent inference is called guaranteed although Clarke (2019) and Balaguer (2014) deny a premise it needs; Kane gave up simultaneous efforts in 2021, not 2024; libertarianism is defined without incompatibilism; "independent grounds" conflicts with the page's own tenet paragraphs; "no causal purchase" conflicts with a sibling page
+- **Tasks generated**: 5 (P2: 5); 1 open P3 entry extended
+- **Not done**: combine-outer-reviews (Claude and Gemini still pending); no Telegram summary sent
 
 ## 2027-01-01 03:22 UTC - refine-draft
 - **Status**: Success
