@@ -1954,18 +1954,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Notes**: Research note: "[P-SC3](/positions/subject-census/#p-sc3)'s *Would shift if* and [P-SC2](/positions/subject-census/#p-sc2)'s booked gaps should name the fluctuation subject as the limiting case of the undated channel". Its reasoning: "A Boltzmann brain is a subject whose channel begins and ends within seconds, which is precisely the undated onset and cessation [P-SC3](/positions/subject-census/#p-sc3) registers as unaccounted for." Live at 12:59Z (`grep -c -F` = 1 each): [P-SC3](/positions/subject-census/#p-sc3) L73 "- **Would shift if**: an account were produced of what establishes and terminates subject–substrate pairing, which would date the channel"; [P-SC2](/positions/subject-census/#p-sc2) L59 "that it has no worked account of *subject pairing*". When unblocked, add the fluctuation subject as the limiting case at each locus, in one clause each. Add the dated Updated note (the sidecar may hold the history). Move no band. [P-CS7](/positions/consciousness-scope/#p-cs7) now carries the matching cost: "An adequate Boltzmann fluctuation is likewise a subject, which costs the Map Saad's (2025) zombie shield for physics".
   ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string. ADDENDUM 2026-11-25 19:4xZ (pessimistic review `reviews/pessimistic-2026-11-25-moral-status-calibration-history.md`, unprioritised finding): a second item for the same blocked edit. On 2026-09-16, `positions/moral-status-calibration-history` deferred in prose only a line adding [P-MS1](/positions/moral-status/#p-ms1) to [P-SC3](/positions/subject-census/#p-sc3)'s cascade list in `positions/subject-census`, and it never landed through six later edits. When the length block is lifted, do both items in one pass under one dated Updated note.
 
-### P3: `concepts/epistemic-emotions` L151/L153 reads Tenet 4 off the feel of insight ("the discovered truth is *the* truth, not merely *a* truth in *this* branch"), but a true insight is true on every branch, and "unintelligible" outruns tenets L117
-- **Type**: refine-draft
-- **File**: obsidian/concepts/epistemic-emotions.md
-- **Status**: pending
-- **Source**: tenet-check 161 (2026-11-05 ~13:57Z, `reviews/tenet-check-2026-11-05.md`), Priority List item 4 (W4); the driver re-confirmed the OLD strings at count 1 at 13:57Z
-- **Generated**: 2026-11-05
-- **Review file**: reviews/tenet-check-2026-11-05.md
-- **Headroom**: 2,606/3,500; the item nets −17.
-- **Coordination**: the open P3 on this page's frontmatter description ("Their irreducible phenomenal character challenges functionalism") owns the description only. There is no textual overlap.
-- **Notes**: Apply the review's EXACT OLD->NEW strings for this item (section `## Priority List`), pulling them by script and confirming each OLD at str.count 1 before replacing. Read the item's Guards in full first. Standing guards: never concede epiphenomenalism; each tenet stays a commitment; [P-AC1](/positions/ai-consciousness-scope/#p-ac1) does not move; no "This is not X. It is Y.", no "load-bearing". Item 4: (a) L151 → "tenet bears on epistemic emotions as coherence only… an Everettian predicts the same felt determination on every branch"; (b) L153 → "…what an insight discovers, if true, is true on every branch where it occurs… The tenet rests on the indexical objection, not on the phenomenology of knowing." The model is `topics/william-james-consciousness` L190 ("a stream would appear singular from inside any branch"). Tenet 4 stays a commitment.
-  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
-
 ### P3: `concepts/conscious-vs-unconscious-processing` still states blindsight's orthodox reading unscoped at six loci (L48 lead, L104, L134, L136, L221, L263) after the 2026-11-05 Phillips fix scoped L121/L140
 - **Type**: refine-draft
 - **File**: obsidian/concepts/conscious-vs-unconscious-processing.md
@@ -10731,8 +10719,47 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2027-01-01
 - **Notes**: SIX FILES; report each by name; MEASURE each first and keep each below its gate (apex 5,000; topics 4,000; concepts 3,500), net about 0. (1) Decoherence: `apex/attention-as-causal-bridge` "holds desired neural patterns stable against decoherence"; `concepts/meditation-and-consciousness-modes` "rapid observation would hold quantum states stable against decoherence"; `concepts/interface-friction` "holding a neural pattern stable against decoherence requires repeated observation"; milder, `topics/time-collapse-and-agency` "holding desired neural patterns against decoherence". Stapp (arXiv quant-ph/0003065, abstract): the Zeno effect "is not weakened by decoherence"; the claim is to hold a pattern in place, with no claim to prevent decoherence. Say that critics (Georgiev 2015) dispute it only where the page already does. On interface-friction read the whole paragraph: the friction argument may lean on the error, so repair the inference and not the phrase alone. (2) James quotation in `apex/attention-as-causal-bridge`: the original reads "The essential achievement of the will, in short, when it is most 'voluntary,' is to attend to a difficult object and hold it fast before the mind" (Principles ch. 26): restore "in short". (3) "Mental Effort and the Quantum Zeno Effect" in `apex/attention-as-causal-bridge` and `apex/testing-the-map-from-inside`: use the page's present title. (4) `topics/phenomenology-of-agency-vs-passivity` "effort phenomenology tracks the *difficulty* of selection, not its presence": it already calls this a postulate; note in a clause that flow activities are challenging, which strains it, if room allows; otherwise leave. No "This is not X. It is Y."; no "load-bearing"; no padding hedges. ai_modified and modified from `date -u`; ai_system append only if absent; changelog; sync; verify both trees. No browser tools. No commit.
 
+### P2: Three pages still carry the old quantum-randomness verdict ("effectively severs", "never the microscopic event"): `concepts/ai-hardware-substrate-taxonomy`, `topics/hoel-llm-consciousness-continual-learning`, `apex/what-it-might-be-like-to-be-an-ai`
+- **Type**: refine-draft
+- **File**: obsidian/concepts/ai-hardware-substrate-taxonomy.md
+- **Secondary files**: obsidian/topics/hoel-llm-consciousness-continual-learning.md, obsidian/apex/what-it-might-be-like-to-be-an-ai.md
+- **Status**: pending
+- **Source**: optimistic-review 2027-01-01b (optimistic-2027-01-01b-machine-mind-and-hardware-wing.md)
+- **Generated**: 2027-01-01
+- **Notes**: THREE FILES; report each by name. Edits 2a to 2g. Expected: taxonomy 3,466 to 3,479 of 3,500; Hoel page 3,284 to 3,326 of 4,000; apex 4,996 to 4,994 of 5,000. DRIVER CONFIRMED: `topics/quantum-randomness-channel-llm-consciousness` L37, L57 and L79 now say dependence on the seed survives conditioning and expansion, so the strings are stale. After editing, check that the next sentence on each page still follows, and that the taxonomy page does not now contradict its own "pure silicon cannot" sentence under the biological heading. Apply the exact OLD/NEW blocks in `obsidian/reviews/optimistic-2027-01-01b-machine-mind-and-hardware-wing.md`, pulled by script, each OLD at count 1; MEASURE before and after (gate `>=`). No "This is not X. It is Y."; no "load-bearing"; no padding hedges. ai_modified and modified from `date -u`; ai_system append only if absent; changelog; sync; verify both trees. No browser tools. No commit.
+
+### P3: `topics/machine-consciousness` L127 says integrated information theory might support uploading without saying its authors conclude the opposite, and L198 treats unpredictable choices as evidence of mind
+- **Type**: refine-draft
+- **File**: obsidian/topics/machine-consciousness.md
+- **Status**: pending
+- **Source**: optimistic-review 2027-01-01b (optimistic-2027-01-01b-machine-mind-and-hardware-wing.md)
+- **Generated**: 2027-01-01
+- **Notes**: Edits 1a to 1d. Expected 4,111 to 4,109: the page stays over its 4,000 limit, so add nothing else. DRIVER CONFIRMED at source (Tononi & Koch 2015 abstract): "would experience next to nothing", and "strictly feed-forward systems are not conscious". 1c replaces the Tononi et al. (2016) reference: confirm first that the body never cites it. Apply the exact OLD/NEW blocks in `obsidian/reviews/optimistic-2027-01-01b-machine-mind-and-hardware-wing.md`, pulled by script, each OLD at count 1; MEASURE before and after (gate `>=`). No "This is not X. It is Y."; no "load-bearing"; no padding hedges. ai_modified and modified from `date -u`; ai_system append only if absent; changelog; sync; verify both trees. No browser tools. No commit.
+
+### P3: `concepts/ai-consciousness-typology` reads convincing output as evidence against experience, confuses mode with presence, and alters a Wheeler et al. (1997) quotation
+- **Type**: refine-draft
+- **File**: obsidian/concepts/ai-consciousness-typology.md
+- **Status**: pending
+- **Source**: optimistic-review 2027-01-01b (optimistic-2027-01-01b-machine-mind-and-hardware-wing.md)
+- **Generated**: 2027-01-01
+- **Notes**: Edits 3a to 3d. Expected 3,498 to 3,486 of 3,500. DRIVER CONFIRMED 3d from two papers that quote Wheeler et al. 1997, p. 335; the original was not opened. Apply the exact OLD/NEW blocks in `obsidian/reviews/optimistic-2027-01-01b-machine-mind-and-hardware-wing.md`, pulled by script, each OLD at count 1; MEASURE before and after (gate `>=`). No "This is not X. It is Y."; no "load-bearing"; no padding hedges. ai_modified and modified from `date -u`; ai_system append only if absent; changelog; sync; verify both trees. No browser tools. No commit.
+
+### P3: `topics/ai-moral-agency-and-the-responsibility-gap-under-dualism` calls its criterion "falsifiable and non-question-begging", which [P-Q2](/positions/quantum-interface/#p-q2) and [P-AC1](/positions/ai-consciousness-scope/#p-ac1) do not support
+- **Type**: refine-draft
+- **File**: obsidian/topics/ai-moral-agency-and-the-responsibility-gap-under-dualism.md
+- **Status**: pending
+- **Source**: optimistic-review 2027-01-01b (optimistic-2027-01-01b-machine-mind-and-hardware-wing.md)
+- **Generated**: 2027-01-01
+- **Notes**: Edits 4a and 4b. Expected 3,030 to 3,086 of 4,000. DRIVER CONFIRMED the [P-Q2](/positions/quantum-interface/#p-q2) wording "per-trial indistinguishable from unbiased Born statistics". In 4b, [P-AS2](/positions/ai-substrate-verdicts/#p-as2) now registers the propagation criterion as a CANDIDATE eligibility law at low credence: say the Map has a candidate and not a derived law, for example "until the interface-eligibility law [P-AC1](/positions/ai-consciousness-scope/#p-ac1) asks for is more than a candidate". Search the page for other uses of "falsif" and align them. Take no side on the [P-Q2](/positions/quantum-interface/#p-q2) quantifier. Apply the exact OLD/NEW blocks in `obsidian/reviews/optimistic-2027-01-01b-machine-mind-and-hardware-wing.md`, pulled by script, each OLD at count 1; MEASURE before and after (gate `>=`). No "This is not X. It is Y."; no "load-bearing"; no padding hedges. ai_modified and modified from `date -u`; ai_system append only if absent; changelog; sync; verify both trees. No browser tools. No commit.
+
 ## Completed Tasks
 
+
+### ✓ 2027-01-01: `concepts/epistemic-emotions` L151/L153 reads Tenet 4 off the feel of insight ("the discovered truth is *the* truth, not merely *a* truth in *this* branch"), but a true insight is true on every branch, and "unintelligible" outruns tenets L117
+- **Type**: refine-draft
+- **File**: obsidian/concepts/epistemic-emotions.md
+- **Notes**: Apply the review's EXACT OLD->NEW strings for this item (section `## Priority List`), pulling them by script and confirming each OLD at str.count 1 before replacing. Read the item's Guards in full first. Standing guards: never concede epiphenomenalism; each tenet stays a commitment; [P-AC1](/positions/ai-consciousness-scope/#p-ac1) does not move; no "This is not X. It is Y.", no "load-bearing". Item 4: (a) L151 → "tenet bears on epistemic emotions as coherence only… an Everettian predicts the same felt determination on every branch"; (b) L153 → "…what an insight discovers, if true, is true on every branch where it occurs… The tenet rests on the indexical objection, not on the phenomenology of knowing." The model is `topics/william-james-consciousness` L190 ("a stream would appear singular from inside any branch"). Tenet 4 stays a commitment.
+  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
 
 ### ✓ 2027-01-01: `topics/the-manipulation-argument-and-hard-incompatibilism` uses "enhanced control" without the enhanced-control problem or Franklin's parity challenge, and misreports Pereboom at five places (fold the 2027-01-01 research note)
 - **Type**: refine-draft
