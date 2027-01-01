@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-13
-ai_modified: 2026-11-12 11:07:12+00:00
-ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2027-01-01 15:36:59+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[causal-closure]]'
@@ -14,14 +14,14 @@ concepts:
 - '[[delegatory-causation]]'
 - '[[type-token-causation]]'
 created: 2026-07-13
-date: &id001 2026-11-04
+date: &id001 2027-01-01
 description: 'Jaegwon Kim''s causal exclusion argument stated canonically: the inconsistent
   set, the five mainstream replies to it, and dualism''s own four routes out.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-22 16:47:00+00:00
-lastmod: 2026-11-12 11:07:12+00:00
+lastmod: 2027-01-01 15:36:59+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -78,7 +78,7 @@ Five response families are standard, summarized here before the Map's own option
 Against the inconsistent set, an interactionist committed to genuine mental efficacy must reject at least one premise. Three routes are available, and a fourth, from the powers tradition, denies that there is a second cause to exclude.
 
 1. **Deny closure (premise 2).** Straightforward interactionism holds the physical is not causally complete; mind injects influence. The cost is apparent friction with conservation laws and the empirical success of physics. A softer variant keeps only [observational closure](/concepts/observational-closure/) (Saad 2025) — physics is complete for what experiments detect, not absolutely; see [completeness-in-physics-under-dualism](/topics/completeness-in-physics-under-dualism/) and the [history of the closure debate](/topics/causal-closure-debate-historical-survey/).
-2. **Reject premise 5 (the two-cause route).** A dualist can hold that experience and its physical base are *both* genuine causes, denying only that the overlap is the coincidental, firing-squad kind. This is the two-cause co-causation family — counterfactual dualism (Kroedel 2015), interventionist co-causation (Vaassen 2024, a physicalist), and two older lines, Mills (1996) and Lowe (2003) — developed in [interventionist-and-counterfactual-dualism](/topics/interventionist-and-counterfactual-dualism/). The route divides on *how* it rejects premise 5. The overdeterminist branch accepts the overdetermination and argues it benign: Mills defends it, and Kroedel offers it as one of two options. Lowe (2000) calls Mills's strategy "suspiciously ad hoc", though perhaps not to be ruled out, and builds mediation and fact-causation models instead. Vaassen's interventionist branch holds that mental causes fail Bennett's test for overdetermining causes, leaving no overdetermination to excuse.
+2. **Reject premise 5 (the two-cause route).** A dualist can hold that experience and its physical base are *both* genuine causes, denying only that the overlap is the coincidental, firing-squad kind. This is the two-cause co-causation family — counterfactual dualism (Kroedel 2015), interventionist co-causation (Vaassen 2024, a physicalist), and two older lines, Mills (1996) and Lowe (2003) — developed in [interventionist-and-counterfactual-dualism](/topics/interventionist-and-counterfactual-dualism/). The route divides on *how* it rejects premise 5. The overdeterminist branch accepts the overdetermination and argues it benign: Mills defends it, and Kroedel offers it as one of two options. Lowe (2000) calls Mills's strategy "suspiciously ad hoc", though perhaps not to be ruled out, and builds mediation and fact-causation models instead. Vaassen's interventionist branch holds that mental causes fail Bennett's test for overdetermining causes, leaving no overdetermination to excuse. An earlier charge by Baumgartner (2010) against interventionism remains unanswered: exempting a mental cause's base from being held fixed excludes the epiphenomenal alternative by fiat. It falls on physicalist and dualist mental causes alike.
 3. **Locate the mental cause where physics is genuinely insufficient.** The Map's preferred route denies premise 2's *sufficiency* at a specific joint rather than everywhere. At quantum indeterminacies, on single-outcome indeterministic readings, physics fixes probabilities but not which outcome actualizes, so there is no *sufficient* physical cause of the specific outcome for a mental cause to be redundant to. Whether such an open outcome reaches behaviour turns on [decoherence](/concepts/post-decoherence-selection/) and [amplification](/topics/amplification-mechanisms-consciousness-physics/), treated separately. Against closure stated as sufficiency, there is nothing to exclude, because the exclusion principle's "screening-off" premise presupposes a sufficient physical cause that, at that joint, does not exist. Closure stated as chance-fixing is untouched: exact Born preservation leaves physics fixing every chance (see [causal-closure](/concepts/causal-closure/)). The reply is then that consciousness settles which outcome is actual, and whether settling counts as causing is the open [bias-without-deviation question](/positions/quantum-interface/#mechanism-debt), a bill route 4 does not pay. If settling leaves any trace, it would lie in intention-conditioned outcome statistics, an [untested conditional signature](/apex/born-preserving-causal-efficacy/#where-a-selection-could-show-if-anywhere-the-conditional-signature). The claim is token-level: physics fixes the statistics of the type and leaves the particular outcome open, which is where [the type/token distinction](/concepts/type-token-causation/) does its work. Saad's [delegatory-preemption](/concepts/delegatory-causation/) reply is a complementary, quantum-independent option: only one cause operates over the preempted causal subset.
 4. **Relocate the mental contribution to double prevention (Gibb).** The fourth route denies that the mental event is a cause of the bodily movement at all. On Sophie Gibb's account (2013) a mental event is a *double preventer*: it prevents another mental event that would otherwise have prevented the neurological event from causing the movement. On a powers theory of causation a double preventer does not cause the event it permits, so there is no second sufficient cause for premise 4 to exclude and nothing for closure to forbid — the mental event supplies the permission without which the physical cause would not have operated. Davies (2016) objects that closure then rests on preventing and double-preventing mental events happening to line up. Against route 3 the fit is close: both aim to leave a closure principle standing, Gibb by moving the mental contribution to prevention, the Map by placing it where physics fixes only chances. The difference is the bill. Route 3 pays the bias-without-deviation dilemma the positions register tracks as [P-Q3](/positions/quantum-interface/#p-q3); Gibb's route does not. The Map has not priced double prevention and treats it as a live rival rather than a redescription of selection.
 
@@ -137,6 +137,7 @@ Which of the four dualist options connects a particular mind to a particular bod
 1. Lowe, E. J. (2000). "Causal Closure Principles and Emergentism." *Philosophy* 75(4): 571–585. https://doi.org/10.1017/S003181910000067X
 1. Mills, E. (1996). "Interactionism and Overdetermination." *American Philosophical Quarterly* 33(1): 105–117.
 1. Vaassen, B. (2024). "Mental Causation for Standard Dualists." *Australasian Journal of Philosophy* 102(4): 978–998. https://doi.org/10.1080/00048402.2024.2335325
+1. Baumgartner, M. (2010). "Interventionism and Epiphenomenalism." *Canadian Journal of Philosophy* 40(3): 359–383. https://doi.org/10.1080/00455091.2010.10716727
 1. Gibb, S. C. (2013). "Mental Causation and Double Prevention." In S. C. Gibb, E. J. Lowe & R. D. Ingthorsson (eds.), *Mental Causation and Ontology*, Oxford University Press, pp. 193–214. https://doi.org/10.1093/acprof:oso/9780199603770.003.0009
 1. Davies, K. (2016). "Powers, Double Prevention and Mental Causation." *Metaphysica* 17(1): 37–42. https://doi.org/10.1515/mp-2016-0003
 1. Saad, B. (2025). "A dualist theory of experience." *Philosophical Studies* 182(3–4): 939–967. https://doi.org/10.1007/s11098-025-02290-3

@@ -2,13 +2,13 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2027-01-01T15:07:07.560409+00:00'
-session_count: 27275
+last_updated: '2027-01-01T15:21:49.507773+00:00'
+session_count: 27276
 cycle_position: 17177
 last_runs:
   add-highlight: '2027-01-01T08:10:59.133566+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
-  agentic-social: '2027-01-01T15:21:49.386535+00:00'
+  agentic-social: '2027-01-01T15:21:49.507773+00:00'
   apex-evolve: '2026-12-31T01:30:11.156538+00:00'
   check-links: '2026-12-31T21:39:30.678539+00:00'
   check-model-fallback: '2027-01-01T12:36:32.752660+00:00'
@@ -133,11 +133,6 @@ recent_tasks:
   type: refine-draft
   date: '2027-01-01'
   outcome: success
-  kind: queue
-- task: refine-draft
-  type: refine-draft
-  date: '2027-01-01'
-  outcome: success
   kind: trigger
 - task: harvest-research-subjects
   type: harvest-research-subjects
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2027-01-01'
   outcome: success
   kind: cycle
+- task: agentic-social
+  type: agentic-social
+  date: '2027-01-01'
+  outcome: success
+  kind: agentic_social
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/primitive-identities-and-strong-necessities/

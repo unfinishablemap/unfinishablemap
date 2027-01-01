@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-30
-ai_modified: 2026-12-31 09:06:47+00:00
+ai_modified: 2027-01-01 15:36:59+00:00
 ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -36,14 +36,14 @@ concepts:
 - '[[trumping-preemption]]'
 - '[[selection-only-mind-influence]]'
 created: 2026-01-15
-date: &id001 2026-12-31
+date: &id001 2027-01-01
 description: How mental states cause physical effects despite Kim's exclusion argument.
   Downward causation acts at quantum indeterminacies collapse readings leave open.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 16:37:29+00:00
-lastmod: 2026-12-31 09:06:47+00:00
+lastmod: 2027-01-01 15:36:59+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -95,7 +95,7 @@ Kim holds systematic overdetermination untenable—two independent causal chains
 
 ### Interventionism and Inheritance
 
-James Woodward's interventionist theory vindicates mental causation by replacing the "building block" model with counterfactual dependencies, though it must answer whether we can intervene on mental properties while holding physical realisers fixed. Alternatively, mental properties might "inherit" causal powers through constitution or grounding—defusing exclusion but risking reduction under another description.
+Woodward's interventionist theory vindicates mental causation by replacing the "building block" model with counterfactual dependencies, though it must answer [Baumgartner's challenge](/topics/interventionist-and-counterfactual-dualism/): can we intervene on mental properties while holding physical realisers fixed? Alternatively, mental properties might "inherit" causal powers through constitution or grounding—defusing exclusion but risking reduction under another description.
 
 ### Strong Emergence
 

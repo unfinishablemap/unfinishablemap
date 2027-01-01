@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 15:36 UTC - refine-draft
+- **Status**: Success
+- **Files**: trumping-preemption (3,390 to 3,426), causal-exclusion-argument (3,189 to 3,236), mental-causation-and-downward-causation (3,551 to 3,551)
+- **Changes**: Named the second Baumgartner (2010) charge against interventionist mental causation on three sibling pages; two references added.
+
 ## 2027-01-01 15:06 UTC - coalesce
 - **Status**: Success (no merge)
 - **Result**: 36 changed pages compared with all 863 live pages (30,402 pairs). No pair fits within a word limit; among the closest pairs by subject the smallest cut needed would be 1,278 words.

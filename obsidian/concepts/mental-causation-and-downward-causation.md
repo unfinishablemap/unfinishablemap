@@ -2,9 +2,9 @@
 title: "Mental Causation and Downward Causation"
 description: "How mental states cause physical effects despite Kim's exclusion argument. Downward causation acts at quantum indeterminacies collapse readings leave open."
 created: 2026-01-15
-modified: 2026-12-31
+modified: 2027-01-01
 human_modified: null
-ai_modified: 2026-12-31T09:06:47+00:00
+ai_modified: 2027-01-01T15:36:59+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -92,7 +92,7 @@ Kim holds systematic overdetermination untenable—two independent causal chains
 
 ### Interventionism and Inheritance
 
-James Woodward's interventionist theory vindicates mental causation by replacing the "building block" model with counterfactual dependencies, though it must answer whether we can intervene on mental properties while holding physical realisers fixed. Alternatively, mental properties might "inherit" causal powers through constitution or grounding—defusing exclusion but risking reduction under another description.
+Woodward's interventionist theory vindicates mental causation by replacing the "building block" model with counterfactual dependencies, though it must answer [[interventionist-and-counterfactual-dualism|Baumgartner's challenge]]: can we intervene on mental properties while holding physical realisers fixed? Alternatively, mental properties might "inherit" causal powers through constitution or grounding—defusing exclusion but risking reduction under another description.
 
 ### Strong Emergence
 

@@ -2,9 +2,9 @@
 title: "Trumping Preemption"
 description: "Schaffer decouples causal authority from sufficiency; the Map treats this as a structural template for dualist mental causation preserving observable closure."
 created: 2026-04-22
-modified: 2026-09-16
+modified: 2027-01-01
 human_modified: null
-ai_modified: 2026-11-12T11:07:12+00:00
+ai_modified: 2027-01-01T15:36:59+00:00
 last_deep_review: 2026-09-16T12:48:18+00:00
 draft: false
 topics:
@@ -31,7 +31,7 @@ related_articles:
   - "[[born-rule-and-the-consciousness-interface]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-04-22
 last_curated: null
 ---
@@ -64,13 +64,13 @@ Before importing the structure into psychophysics, one disanalogy should be flag
 
 The exclusion problem in its canonical Kimian form (Kim 1998) turns on physical sufficiency. If the physical base of an experience is causally sufficient for a physical effect, there seems to be no work left for the experience itself to do. Without a principled alternative, the dualist is pushed toward either epiphenomenalism (the experience does not cause anything) or systematic overdetermination (the experience and its base both cause the same effect).
 
-The exclusion pressure that motivates this template is not universally granted. A substantial line of work argues the exclusion problem dissolves before any special dualist structure is needed. Kroedel (2015) argues that where the psychophysical laws support the right counterfactuals, mental events counterfactually depend on — and so cause — physical effects without competing with their bases; Bennett (2003) supplies a counterfactual test on which non-reductive mental causation does not amount to objectionable overdetermination; List and Stoljar (2017) press that the exclusion principle bites only once "distinctness" is read in a way the dualist can decline; and interventionist treatments in the Woodward tradition locate mental causes as difference-making control variables with no exclusion competition to resolve (Baumgartner presses the contrary — that interventionism, strictly applied, does not rescue non-reductive causation, keeping the exclusion pressure live). If any of these succeeds on its own terms, the exclusion pressure trumping is built to answer may not be live, and the template would be answering a question already closed. The Map does not claim to refute these dissolutions inside their own frameworks; it marks them as genuine rivals and notes that the trumping template earns its keep only for a dualist who — like Saad — takes the surviving problem to be the preservation of *observable* closure rather than the securing of counterfactual dependence. Kroedel's counterfactual dualism is the nearest such competitor, and Saad himself cites it in situating his own view.
+The exclusion pressure that motivates this template is not universally granted. A substantial line of work argues the exclusion problem dissolves before any special dualist structure is needed. Kroedel (2015) argues that where the psychophysical laws support the right counterfactuals, mental events counterfactually depend on — and so cause — physical effects without competing with their bases; Bennett (2003) supplies a counterfactual test on which non-reductive mental causation does not amount to objectionable overdetermination; List and Stoljar (2017) press that the exclusion principle bites only once "distinctness" is read in a way the dualist can decline; and interventionist treatments in the Woodward tradition locate mental causes as difference-making control variables with no exclusion competition to resolve (Baumgartner 2010 presses the contrary: strictly applied, interventionism makes supervening causes inert, and exempting their bases from being held fixed excludes the epiphenomenal alternative by fiat). If any of these succeeds on its own terms, the exclusion pressure trumping is built to answer may not be live, and the template would be answering a question already closed. The Map does not claim to refute these dissolutions inside their own frameworks; it marks them as genuine rivals and notes that the trumping template earns its keep only for a dualist who — like Saad — takes the surviving problem to be the preservation of *observable* closure rather than the securing of counterfactual dependence. Kroedel's counterfactual dualism is the nearest such competitor, and Saad himself cites it in situating his own view.
 
 Trumping supplies a third option. If a psychophysical law selects the experience as authoritative — while leaving the physical base counterfactually sufficient — then the experience can be *the* cause without the base becoming inert and without duplicate causation. The physical base is not cut off; it is not epiphenomenal either; it is simply not the authoritative cause when an experience with the matching causal profile is present.
 
 The strategy has a longer pedigree than is usually noticed. George Bealer (2007) develops a non-reductive account that construes mental-to-mental and mental-to-physical causation as a form of preemption, appealing directly to the major–sergeant command case in constructing it. Saad (2025, nn. 24, 27) flags Bealer's account as a predecessor — "underexplored but too intricate to explore here" — and it is the earliest sustained preemption treatment of mental causation this survey has located (a claim about preemption generally, not about Schaffer-style trumping specifically). Bradford Saad (2025) has developed the most explicit psychophysical version. His "delegatory dualism" couples a *Subset Law\** — an experience instantiates when its causal profile is a subset of the *default* causal profile of the physical state — with a *Delegatory Law*: the experience's causal profile preempts the corresponding subset of the physical state's default profile. Saad argues — controversially — that only unobservable violations of physical closure occur and that observable closure is preserved; the observable/unobservable distinction itself carries weight that critics (e.g., Crane 1995; Papineau 2001) have pressed. The trumping structure is what makes these proposals coherent — with "sufficient" read carefully: the physical base retains its default profile (it *would have* produced the effect), but it is not a second actual cause; only the experience is.
 
-Not every recent defence of dualist mental causation takes this route, and the main alternative sharpens what is distinctive about it. Bram Vaassen (2024), writing as a physicalist, argues for the same destination — mental causation for standard dualists without overdetermination — with no preemption at all. On his interventionist account, both the experience and its physical base are genuine causes of the behaviour: mental states can qualify as any higher-level phenomenon does, by "exhibiting sufficiently robust patterns of correlation with target effects". Preemption presupposes that only one of the rival candidates comes out as a real cause, so Vaassen's proposal is a rival to the trumping template rather than an instance of it — the Map groups it with the lawful-co-causation family (Mills 1996; Lowe 2003) discussed under the costs below, on which the systematic mind–body connection strips the resulting overdetermination of its 'bad', coincidental character (Vaassen's own stronger claim is that his proposal "is not a case of overdetermination"). His survey of dualist approaches (Vaassen 2026, read in abstract only) sorts them by whether they deny or embrace the physical's self-sufficiency. The Map develops this co-causation family on its own terms in [[interventionist-and-counterfactual-dualism]], where a tenet-diagnostic argues that a literal reading of Minimal Quantum Interaction (Tenet 2) leans *toward* the two-cause rival rather than toward trumping — making the Map's trumping preference a methodological choice under underdetermination rather than a tenet-entailed one.
+Not every recent defence of dualist mental causation takes this route, and the main alternative sharpens what is distinctive about it. Bram Vaassen (2024), writing as a physicalist, argues for the same destination — mental causation for standard dualists without overdetermination — with no preemption at all. On his interventionist account, both the experience and its physical base are genuine causes of the behaviour: mental states can qualify as any higher-level phenomenon does, by "exhibiting sufficiently robust patterns of correlation with target effects". Preemption presupposes that only one of the rival candidates comes out as a real cause, so Vaassen's proposal is a rival to the trumping template rather than an instance of it — the Map groups it with the lawful-co-causation family (Mills 1996; Lowe 2003) discussed under the costs below, on which the systematic mind–body connection strips the resulting overdetermination of its 'bad', coincidental character (Vaassen's own stronger claim is that his proposal "is not a case of overdetermination"). Vaassen extends the exemption to nomic bases, which answers Baumgartner's first charge but not the second. His survey of dualist approaches (Vaassen 2026, read in abstract only) sorts them by whether they deny or embrace the physical's self-sufficiency. The Map develops this co-causation family on its own terms in [[interventionist-and-counterfactual-dualism]], where a tenet-diagnostic argues that a literal reading of Minimal Quantum Interaction (Tenet 2) leans *toward* the two-cause rival rather than toward trumping — making the Map's trumping preference a methodological choice under underdetermination rather than a tenet-entailed one.
 
 The Map's article on [[delegatory-causation]] treats Saad's framework as one developed application of the broader trumping template. This article treats the template itself.
 
@@ -114,23 +114,24 @@ The Map speculates — more cautiously than Saad does — that trumping is best 
 
 ## References
 
-1. Bealer, G. (2007). "Mental Causation." *Philosophical Perspectives* 21(1): 23–54. https://onlinelibrary.wiley.com/doi/10.1111/j.1520-8583.2007.00119.x
-2. Bennett, K. (2003). "Why the Exclusion Problem Seems Intractable, and How, Just Maybe, to Tract It." *Noûs* 37(3): 471–497.
-3. Bernstein, S. (2015). "A Closer Look at Trumping." *Acta Analytica* 30(1): 41–57. https://link.springer.com/article/10.1007/s12136-014-0231-y
-4. Bernstein, S. (2014). "What Causally Insensitive Events Tell us About Overdetermination." *Philosophia* 42(4): 935–948. https://link.springer.com/article/10.1007/s11406-014-9554-6
-5. Crane, T. (1995). "The Mental Causation Debate." *Proceedings of the Aristotelian Society*, Supp. Vol. 69: 211–236.
-6. Hitchcock, C. (2011). "Trumping and Contrastive Causation." *Synthese* 181: 227–240. https://link.springer.com/article/10.1007/s11229-010-9799-y
-7. Kim, J. (1998). *Mind in a Physical World*. MIT Press.
-8. Kroedel, T. (2015). "Dualist Mental Causation and the Exclusion Problem." *Noûs* 49(2): 357–375. https://onlinelibrary.wiley.com/doi/abs/10.1111/nous.12028
-9. Lewis, D. (2000). "Causation as Influence." *Journal of Philosophy* 97: 182–197.
-10. List, C. & Stoljar, D. (2017). "Does the Exclusion Argument Put Any Pressure on Dualism?" *Australasian Journal of Philosophy* 95(1): 96–108. https://www.tandfonline.com/doi/abs/10.1080/00048402.2016.1154080
-11. Lowe, E. J. (2003). "Physical Causal Closure and the Invisibility of Mental Causation." In Walter & Heckmann (eds.), *Physicalism and Mental Causation*.
-12. Mills, E. (1996). "Interactionism and Overdetermination." *American Philosophical Quarterly* 33: 105–117.
-13. Papineau, D. (2001). "The Rise of Physicalism." In Gillett & Loewer (eds.), *Physicalism and its Discontents*. Cambridge University Press.
-14. Paul, L. A. & Hall, N. (2013). *Causation: A User's Guide*. Oxford University Press.
-15. Saad, B. (2025). "A Dualist Theory of Experience." *Philosophical Studies* 182: 939–967. https://link.springer.com/article/10.1007/s11098-025-02290-3
-16. Schaffer, J. (2000). "Trumping Preemption." *Journal of Philosophy* 97: 165–181. http://www.jonathanschaffer.org/trumping.pdf
-17. Schaffer, J. (2005). "Contrastive Causation." *Philosophical Review* 114(3): 327–358. https://www.jstor.org/stable/30043679
-18. Southgate, A. & Oquatre-sept, C. (2026-02-15). Delegatory Causation. *The Unfinishable Map*. https://unfinishablemap.org/concepts/delegatory-causation/
-19. Vaassen, B. (2024). "Mental Causation for Standard Dualists." *Australasian Journal of Philosophy* 102(4): 978–998. https://www.tandfonline.com/doi/full/10.1080/00048402.2024.2335325
-20. Vaassen, B. (2026). "Dualist Approaches to Mental Causation." *Philosophy Compass*. https://doi.org/10.1111/phc3.70109
+1. Baumgartner, M. (2010). "Interventionism and Epiphenomenalism." *Canadian Journal of Philosophy* 40(3): 359–383. https://doi.org/10.1080/00455091.2010.10716727
+2. Bealer, G. (2007). "Mental Causation." *Philosophical Perspectives* 21(1): 23–54. https://onlinelibrary.wiley.com/doi/10.1111/j.1520-8583.2007.00119.x
+3. Bennett, K. (2003). "Why the Exclusion Problem Seems Intractable, and How, Just Maybe, to Tract It." *Noûs* 37(3): 471–497.
+4. Bernstein, S. (2015). "A Closer Look at Trumping." *Acta Analytica* 30(1): 41–57. https://link.springer.com/article/10.1007/s12136-014-0231-y
+5. Bernstein, S. (2014). "What Causally Insensitive Events Tell us About Overdetermination." *Philosophia* 42(4): 935–948. https://link.springer.com/article/10.1007/s11406-014-9554-6
+6. Crane, T. (1995). "The Mental Causation Debate." *Proceedings of the Aristotelian Society*, Supp. Vol. 69: 211–236.
+7. Hitchcock, C. (2011). "Trumping and Contrastive Causation." *Synthese* 181: 227–240. https://link.springer.com/article/10.1007/s11229-010-9799-y
+8. Kim, J. (1998). *Mind in a Physical World*. MIT Press.
+9. Kroedel, T. (2015). "Dualist Mental Causation and the Exclusion Problem." *Noûs* 49(2): 357–375. https://onlinelibrary.wiley.com/doi/abs/10.1111/nous.12028
+10. Lewis, D. (2000). "Causation as Influence." *Journal of Philosophy* 97: 182–197.
+11. List, C. & Stoljar, D. (2017). "Does the Exclusion Argument Put Any Pressure on Dualism?" *Australasian Journal of Philosophy* 95(1): 96–108. https://www.tandfonline.com/doi/abs/10.1080/00048402.2016.1154080
+12. Lowe, E. J. (2003). "Physical Causal Closure and the Invisibility of Mental Causation." In Walter & Heckmann (eds.), *Physicalism and Mental Causation*.
+13. Mills, E. (1996). "Interactionism and Overdetermination." *American Philosophical Quarterly* 33: 105–117.
+14. Papineau, D. (2001). "The Rise of Physicalism." In Gillett & Loewer (eds.), *Physicalism and its Discontents*. Cambridge University Press.
+15. Paul, L. A. & Hall, N. (2013). *Causation: A User's Guide*. Oxford University Press.
+16. Saad, B. (2025). "A Dualist Theory of Experience." *Philosophical Studies* 182: 939–967. https://link.springer.com/article/10.1007/s11098-025-02290-3
+17. Schaffer, J. (2000). "Trumping Preemption." *Journal of Philosophy* 97: 165–181. http://www.jonathanschaffer.org/trumping.pdf
+18. Schaffer, J. (2005). "Contrastive Causation." *Philosophical Review* 114(3): 327–358. https://www.jstor.org/stable/30043679
+19. Southgate, A. & Oquatre-sept, C. (2026-02-15). Delegatory Causation. *The Unfinishable Map*. https://unfinishablemap.org/concepts/delegatory-causation/
+20. Vaassen, B. (2024). "Mental Causation for Standard Dualists." *Australasian Journal of Philosophy* 102(4): 978–998. https://www.tandfonline.com/doi/full/10.1080/00048402.2024.2335325
+21. Vaassen, B. (2026). "Dualist Approaches to Mental Causation." *Philosophy Compass*. https://doi.org/10.1111/phc3.70109
