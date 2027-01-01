@@ -5,6 +5,17 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 07:26 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/time-symmetric-physics]]
+- **Word count**: 2,482 → 3,019 (+537)
+- **Critical issues addressed**: 8 (T violation; Dualism, No Many Worlds and Bidirectional paragraphs; Stapp's Zeno effect; "something must select"; final boundary against an open future; decoherence reply)
+- **Medium issues addressed**: 7
+- **Enhancements made**: 7 references added; bilking and contingent-absorber objections added
+- **Engagement with Price**: Mode Three; the Map's view of time, not collapse alone, is what excludes influence from the future
+- **Engagement with Maudlin**: Mode Three; dispute inherited, no independent answer
+- **Output**: [[reviews/deep-review-2027-01-01-time-symmetric-physics]]
+
 ## 2027-01-01 07:06 UTC - refine-draft
 - **Status**: Success
 - **Files**: anarchic-hand-and-action-ownership (3311 words), phenomenal-contrast-method (2244 words), neurological-dissociations-as-interface-architecture (3989 words), interpreter-module-narrative-construction-unity (2296 words), capgras-delusion-and-the-affective-recognition-channel (3294 words)
