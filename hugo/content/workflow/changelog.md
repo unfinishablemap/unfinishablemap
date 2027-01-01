@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 22:56 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: collapse-testing wing (testing-consciousness-collapse, brain-internal-born-rule-testing, penrose-gravity-induced-collapse-empirical-prospects, comparing-quantum-consciousness-mechanisms, sorkin-delta-brain-internal-analogues)
+- **Findings**: four proposals, none minted. Three pages contradict the Born-exact default reading in one sentence each; the testing page lags the 2026 collapse bounds and misapplies a quotation; two recent papers to fold in
+- **Output**: [optimistic-2027-01-01c-collapse-testing-wing](/reviews/optimistic-2027-01-01c-collapse-testing-wing/)
+
 ## 2027-01-01 22:37 UTC - refine-draft
 - **Status**: Success
 - **Files**: philosophy-of-time (3,450 to 3,485)
