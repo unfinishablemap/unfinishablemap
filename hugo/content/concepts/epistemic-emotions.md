@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-21
-ai_modified: 2026-12-31 13:36:38+00:00
+ai_modified: 2027-01-01 13:21:48+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -16,7 +16,7 @@ concepts:
 - '[[emotion-and-dualism]]'
 - '[[philosophical-zombies]]'
 created: 2026-01-21
-date: &id001 2026-12-31
+date: &id001 2027-01-01
 description: Curiosity, doubt, certainty and insight are feelings directed at knowledge
   itself. They guide inquiry, and their apparent felt character presses a challenge
   to functionalism that has to be argued for.
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-20 06:29:33+00:00
-lastmod: 2026-12-31 13:36:38+00:00
+lastmod: 2027-01-01 13:21:48+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -154,9 +154,9 @@ The [Occam's Razor Has Limits](/tenets/#occams-limits) tenet applies to epistemi
 
 ### No Many Worlds
 
-The [No Many Worlds](/tenets/#no-many-worlds) tenet connects to epistemic emotions through the indexical structure of knowing. When doubt resolves into certainty, you don't experience accessing one among infinitely many equally real knowledge-states. The phenomenology is of *this* determination mattering.
+The [No Many Worlds](/tenets/#no-many-worlds) tenet bears on epistemic emotions as coherence only. When doubt resolves into certainty the phenomenology is of *this* determination mattering, but an Everettian predicts the same felt determination on every branch.
 
-The "aha" moment exemplifies this: the phenomenal character involves genuine discovery—something was unknown, now it is known, and this transition is real. In Many-Worlds, the transition occurs in some branches while alternative insights occur in others; no insight is privileged. Yet the phenomenology of insight involves precisely this privilege—the discovered truth is *the* truth, not merely *a* truth in *this* branch. The tenet claims MWI makes such indexical facts unintelligible.
+The "aha" moment shows the limit. Its phenomenal character involves genuine discovery—something was unknown, now it is known—yet a mathematical insight, if true, is true on every branch, and an insight into some local fact feels just as much like discovery on whichever branch it occurs, so the feel of discovery cannot tell one world from many. The tenet rests on the indexical objection, not on the phenomenology of knowing.
 
 ## What Would Challenge This View?
 

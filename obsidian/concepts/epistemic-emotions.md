@@ -2,9 +2,9 @@
 title: "Epistemic Emotions"
 description: "Curiosity, doubt, certainty and insight are feelings directed at knowledge itself. They guide inquiry, and their apparent felt character presses a challenge to functionalism that has to be argued for."
 created: 2026-01-21
-modified: 2026-12-31
+modified: 2027-01-01
 human_modified: null
-ai_modified: 2026-12-31T13:36:38+00:00
+ai_modified: 2027-01-01T13:21:48+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -150,9 +150,9 @@ The [[tenets#^occams-limits|Occam's Razor Has Limits]] tenet applies to epistemi
 
 ### No Many Worlds
 
-The [[tenets#^no-many-worlds|No Many Worlds]] tenet connects to epistemic emotions through the indexical structure of knowing. When doubt resolves into certainty, you don't experience accessing one among infinitely many equally real knowledge-states. The phenomenology is of *this* determination mattering.
+The [[tenets#^no-many-worlds|No Many Worlds]] tenet bears on epistemic emotions as coherence only. When doubt resolves into certainty the phenomenology is of *this* determination mattering, but an Everettian predicts the same felt determination on every branch.
 
-The "aha" moment exemplifies this: the phenomenal character involves genuine discovery—something was unknown, now it is known, and this transition is real. In Many-Worlds, the transition occurs in some branches while alternative insights occur in others; no insight is privileged. Yet the phenomenology of insight involves precisely this privilege—the discovered truth is *the* truth, not merely *a* truth in *this* branch. The tenet claims MWI makes such indexical facts unintelligible.
+The "aha" moment shows the limit. Its phenomenal character involves genuine discovery—something was unknown, now it is known—yet a mathematical insight, if true, is true on every branch, and an insight into some local fact feels just as much like discovery on whichever branch it occurs, so the feel of discovery cannot tell one world from many. The tenet rests on the indexical objection, not on the phenomenology of knowing.
 
 ## What Would Challenge This View?
 

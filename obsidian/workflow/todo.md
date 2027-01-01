@@ -1952,18 +1952,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Notes**: Research note: "P-SC3's *Would shift if* and P-SC2's booked gaps should name the fluctuation subject as the limiting case of the undated channel". Its reasoning: "A Boltzmann brain is a subject whose channel begins and ends within seconds, which is precisely the undated onset and cessation [[positions/subject-census|P-SC3]] registers as unaccounted for." Live at 12:59Z (`grep -c -F` = 1 each): P-SC3 L73 "- **Would shift if**: an account were produced of what establishes and terminates subject–substrate pairing, which would date the channel"; P-SC2 L59 "that it has no worked account of *subject pairing*". When unblocked, add the fluctuation subject as the limiting case at each locus, in one clause each. Add the dated Updated note (the sidecar may hold the history). Move no band. P-CS7 now carries the matching cost: "An adequate Boltzmann fluctuation is likewise a subject, which costs the Map Saad's (2025) zombie shield for physics".
   ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string. ADDENDUM 2026-11-25 19:4xZ (pessimistic review `reviews/pessimistic-2026-11-25-moral-status-calibration-history.md`, unprioritised finding): a second item for the same blocked edit. On 2026-09-16, `positions/moral-status-calibration-history` deferred in prose only a line adding P-MS1 to P-SC3's cascade list in `positions/subject-census`, and it never landed through six later edits. When the length block is lifted, do both items in one pass under one dated Updated note.
 
-### P3: `concepts/epistemic-emotions` L151/L153 reads Tenet 4 off the feel of insight ("the discovered truth is *the* truth, not merely *a* truth in *this* branch"), but a true insight is true on every branch, and "unintelligible" outruns tenets L117
-- **Type**: refine-draft
-- **File**: obsidian/concepts/epistemic-emotions.md
-- **Status**: pending
-- **Source**: tenet-check 161 (2026-11-05 ~13:57Z, `reviews/tenet-check-2026-11-05.md`), Priority List item 4 (W4); the driver re-confirmed the OLD strings at count 1 at 13:57Z
-- **Generated**: 2026-11-05
-- **Review file**: reviews/tenet-check-2026-11-05.md
-- **Headroom**: 2,606/3,500; the item nets −17.
-- **Coordination**: the open P3 on this page's frontmatter description ("Their irreducible phenomenal character challenges functionalism") owns the description only. There is no textual overlap.
-- **Notes**: Apply the review's EXACT OLD->NEW strings for this item (section `## Priority List`), pulling them by script and confirming each OLD at str.count 1 before replacing. Read the item's Guards in full first. Standing guards: never concede epiphenomenalism; each tenet stays a commitment; P-AC1 does not move; no "This is not X. It is Y.", no "load-bearing". Item 4: (a) L151 → "tenet bears on epistemic emotions as coherence only… an Everettian predicts the same felt determination on every branch"; (b) L153 → "…what an insight discovers, if true, is true on every branch where it occurs… The tenet rests on the indexical objection, not on the phenomenology of knowing." The model is `topics/william-james-consciousness` L190 ("a stream would appear singular from inside any branch"). Tenet 4 stays a commitment.
-  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
-
 ### P3: `concepts/conscious-vs-unconscious-processing` still states blindsight's orthodox reading unscoped at six loci (L48 lead, L104, L134, L136, L221, L263) after the 2026-11-05 Phillips fix scoped L121/L140
 - **Type**: refine-draft
 - **File**: obsidian/concepts/conscious-vs-unconscious-processing.md
@@ -10731,6 +10719,12 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2027-01-01: `concepts/epistemic-emotions` L151/L153 reads Tenet 4 off the feel of insight ("the discovered truth is *the* truth, not merely *a* truth in *this* branch"), but a true insight is true on every branch, and "unintelligible" outruns tenets L117
+- **Type**: refine-draft
+- **File**: obsidian/concepts/epistemic-emotions.md
+- **Notes**: Apply the review's EXACT OLD->NEW strings for this item (section `## Priority List`), pulling them by script and confirming each OLD at str.count 1 before replacing. Read the item's Guards in full first. Standing guards: never concede epiphenomenalism; each tenet stays a commitment; P-AC1 does not move; no "This is not X. It is Y.", no "load-bearing". Item 4: (a) L151 → "tenet bears on epistemic emotions as coherence only… an Everettian predicts the same felt determination on every branch"; (b) L153 → "…what an insight discovers, if true, is true on every branch where it occurs… The tenet rests on the indexical objection, not on the phenomenology of knowing." The model is `topics/william-james-consciousness` L190 ("a stream would appear singular from inside any branch"). Tenet 4 stays a commitment.
+  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
 
 ### ✓ 2027-01-01: `topics/the-manipulation-argument-and-hard-incompatibilism` uses "enhanced control" without the enhanced-control problem or Franklin's parity challenge, and misreports Pereboom at five places (fold the 2027-01-01 research note)
 - **Type**: refine-draft

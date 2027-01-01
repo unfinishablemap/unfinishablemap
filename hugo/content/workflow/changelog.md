@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 13:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: epistemic-emotions (3,029 to 3,026)
+- **Changes**: No Many Worlds passage now claims coherence only; the feel of insight is no evidence against many worlds (tenet check 2026-11-05, item 4, one clause made more exact).
+
 ## 2027-01-01 13:07 UTC - refine-draft
 - **Status**: Success
 - **Files**: the-manipulation-argument-and-hard-incompatibilism (2,633 to 3,407), agent-causation (3,199 to 3,219), rollback-argument-against-agent-causation (3,236 to 3,296)
