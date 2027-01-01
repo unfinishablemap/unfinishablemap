@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-20
-ai_modified: 2027-01-01 02:22:03+00:00
+ai_modified: 2027-01-01 21:37:18+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
@@ -22,7 +22,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-06 02:08:58+00:00
-lastmod: 2027-01-01 02:22:03+00:00
+lastmod: 2027-01-01 21:37:18+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -210,7 +210,7 @@ Two structural responses follow. *First*, the Map and Duch *converge* against Pe
 - [testing-consciousness-collapse](/topics/testing-consciousness-collapse/) — Designing experiments to test consciousness-collapse hypotheses
 - [post-decoherence-selection-programme](/apex/post-decoherence-selection-programme/) — The Map's central path for Tenet 2, which this cluster supplements rather than loads
 - [causal-closure](/concepts/causal-closure/) — Why causal closure is not absolute at quantum indeterminacies
-- [evolutionary-case-for-quantum-neural-effects](/topics/evolutionary-case-for-quantum-neural-effects/) — Why evolutionary logic makes quantum neural effects a realistic possibility
+- [evolutionary-case-for-quantum-neural-effects](/topics/evolutionary-case-for-quantum-neural-effects/) — Why evolutionary logic leaves quantum neural effects an open possibility
 
 ## References
 

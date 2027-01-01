@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T21:00:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 21:37 UTC - refine-draft
+- **Status**: Success
+- **Files**: evolutionary-case-for-quantum-neural-effects (3,923 to 3,956), quantum-biology-and-neural-consciousness (4,364 to 4,364), psychophysical-laws-bridging-mind-and-matter (3,578 to 3,577), substance-property-dualism (3,463 to 3,463)
+- **Changes**: Evolution page: selectability constraint stated; superposition, magnetic sensing and retina claims corrected; Luo et al. 2025 redescribed from its full text; decoherence dispute separated from post-decoherence selection; averaging and reliability objection added; an untestable prediction cut; graded an open possibility. Two headings and one link gloss on sibling pages graded to match.
+
 ## 2027-01-01 21:22 UTC - refine-draft
 - **Status**: Success
 - **Files**: stochastic-emergence-as-quantum-interface-evidence (3,256 to 3,416)

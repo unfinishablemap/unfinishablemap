@@ -4,7 +4,7 @@ description: "Evidence-grade-tiered survey of quantum biology and consciousness:
 created: 2026-01-27
 modified: 2027-01-01
 human_modified:
-ai_modified: 2027-01-01T02:22:03+00:00
+ai_modified: 2027-01-01T21:37:18+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -207,7 +207,7 @@ Two structural responses follow. *First*, the Map and Duch *converge* against Pe
 - [[testing-consciousness-collapse]] — Designing experiments to test consciousness-collapse hypotheses
 - [[apex/post-decoherence-selection-programme]] — The Map's central path for Tenet 2, which this cluster supplements rather than loads
 - [[causal-closure]] — Why causal closure is not absolute at quantum indeterminacies
-- [[evolutionary-case-for-quantum-neural-effects]] — Why evolutionary logic makes quantum neural effects a realistic possibility
+- [[evolutionary-case-for-quantum-neural-effects]] — Why evolutionary logic leaves quantum neural effects an open possibility
 
 ## References
 
