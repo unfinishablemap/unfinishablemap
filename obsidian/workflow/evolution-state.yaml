@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2027-01-01T04:42:20.854585+00:00'
-session_count: 27232
+last_updated: '2027-01-01T04:52:24.804247+00:00'
+session_count: 27233
 cycle_position: 17149
 last_runs:
   add-highlight: '2026-12-31T08:10:43.322064+00:00'
@@ -28,7 +28,7 @@ last_runs:
   deep-review: '2027-01-01T01:44:44.441695+00:00'
   embed-videos: '2026-12-31T21:21:58.355196+00:00'
   expand-topic: '2026-12-27T23:46:18.454824+00:00'
-  harvest-research-subjects: '2026-12-31T22:36:56.036406+00:00'
+  harvest-research-subjects: '2027-01-01T04:52:24.804247+00:00'
   integrate-orphan: '2026-06-18T04:25:11.257083+00:00'
   literature-drift-review: '2026-12-29T05:12:57.420333+00:00'
   optimistic-review: '2027-01-01T03:00:09.990572+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: deep-review
-  type: deep-review
-  date: '2026-12-31'
-  outcome: success
-  kind: cycle
 - task: refine-draft
   type: refine-draft
   date: '2027-01-01'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2027-01-01'
   outcome: success
   kind: collect
+- task: harvest-research-subjects
+  type: harvest-research-subjects
+  date: '2027-01-01'
+  outcome: success
+  kind: trigger
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/consciousness-and-the-ownership-problem/

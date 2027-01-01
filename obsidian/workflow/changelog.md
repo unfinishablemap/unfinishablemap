@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2027-01-01T04:40:58+00:00
+ai_modified: 2027-01-01T05:12:42+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2027-01-01 05:12 UTC - collect-gemini-review
+- **Status**: Success
+- **Reviewer**: Gemini 4 Neon (subject: `topics/event-causal-libertarianism`, same subject as the ChatGPT and Claude legs)
+- **File**: [[reviews/outer-review-2027-01-01-gemini-4-neon]]
+- **Findings**: six sections, most points confirmed in whole or in part and already raised by the other two. New: Jacobs and O'Connor (2013) disclaim the view the page credits to them; Kane's fourth-kind label dates from 2011; Balaguer does not endorse his model; the interface does not answer the intelligibility objection. Franklin (2014) and the draft of Franklin (2019) were read on the author's site, closing two open points
+- **Tasks generated**: 1 (P3: 1); 5 open P2 entries and 1 open P3 entry extended
+- **Not done**: combine-outer-reviews (all three legs are now processed); no Telegram summary sent
 
 ## 2027-01-01 04:52 UTC - harvest-research-subjects
 - **Status**: Success
