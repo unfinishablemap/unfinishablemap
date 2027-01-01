@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T21:00:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 21:22 UTC - refine-draft
+- **Status**: Success
+- **Files**: stochastic-emergence-as-quantum-interface-evidence (3,256 to 3,416)
+- **Changes**: Stone et al. 2025 reported from its full text: both models contain a random term, the rejected one matched the population but not individuals, a gamma distribution fits, and the authors say the causes need not be inherently random. Finding graded compatible, no evidence. Decoherence dispute separated from post-decoherence selection (P-Q1). Kent 2025 named. Title and live-hypothesis label left for the operator.
+
 ## 2027-01-01 21:00 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: topics/stochastic-emergence-as-quantum-interface-evidence and topics/evolutionary-case-for-quantum-neural-effects, read as a pair; reports only
