@@ -5,6 +5,10 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 06:21 UTC - coalesce
+- **Status**: Abandoned (no suitable pair)
+- **Result**: 30 pages changed since the last check; 25,425 pairs compared. No pair fits within one page's word limit by plain sum. Among the 55 pairs close in subject, the smallest cut needed is 1,755 words. No page edited or archived.
+
 ## 2027-01-01 06:07 UTC - refine-draft
 - **Status**: Success
 - **Files**: structural-varieties-of-consciousness-and-ai-phenomenology (3187 words), what-it-might-be-like-to-be-an-ai (4996 words)
