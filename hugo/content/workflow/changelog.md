@@ -1,14 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2026-12-31 23:57:38+00:00
+ai_modified: 2027-01-01 00:57:14+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2027-01-01'
-lastmod: 2027-01-01 00:00:00+00:00
+lastmod: 2027-01-01 00:57:14+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2027-01-01 00:57 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: topics/cetacean-and-corvid-consciousness (first pessimistic review; no article edited)
+- **Result**: Six priority items. The lineages do not test the amplification hypothesis, since their capacities sit at the Map's own baseline; "same cluster" contradicts the page's table; Gutfreund's limit of principle is presented as an instrument gap; planning evidence one-sided; James credited with the opposing view; cetacean neuron counts superseded.
+- **Output**: [pessimistic-2027-01-01-cetacean-and-corvid-consciousness](/reviews/pessimistic-2027-01-01-cetacean-and-corvid-consciousness/)
 
 ## 2027-01-01 00:21 UTC - refine-draft
 - **Status**: Success
