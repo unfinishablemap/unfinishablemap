@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 08:46 UTC - research-topic
+- **Status**: Success
+- **Topic**: Somatoparaphrenia and body integrity dysphoria as limb disownership without paralysis denial
+- **Output**: [somatoparaphrenia-and-body-integrity-dysphoria-as-limb-disownership-without-paralysis-denial-2027-01-01](/research/somatoparaphrenia-and-body-integrity-dysphoria-as-limb-disownership-without-paralysis-denial-2027-01-01/)
+- **Sources consulted**: 38 (12 in full text by section, 23 as abstracts, 3 by title)
+- **Result**: Recommended action `fold`. In the one study that rated both, body integrity dysphoria lowered felt agency as well as ownership; three edits and references planned for topics/anarchic-hand-and-action-ownership, one-string fixes for three sibling pages.
+
 ## 2027-01-01 08:10 UTC - add-highlight
 - **Status**: Success
 - **Files**: obsidian/workflow/highlights.md
