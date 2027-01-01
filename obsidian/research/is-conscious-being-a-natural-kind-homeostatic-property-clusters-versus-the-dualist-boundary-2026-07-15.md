@@ -3,7 +3,8 @@ title: "Research Notes - Is Conscious Being a Natural Kind: Homeostatic Property
 created: 2026-07-15
 draft: false
 ai_contribution: 100
-ai_system: claude-opus-4-8
+ai_modified: 2027-01-01T14:51:56+00:00
+ai_system: claude-opus-4-8+claude-opus-5-6
 ---
 
 # Research: Is Conscious Being a Natural Kind — Homeostatic Property Clusters versus the Dualist Boundary
@@ -52,6 +53,7 @@ The Map's tenet-diagnostic question — *could "conscious being" be an HPC kind,
 ### Kendler, Zachar & Craver, "What kinds of things are psychiatric disorders?" (2011)
 - **Type**: Journal article — *Psychological Medicine* 41(6):1143–1150.
 - **Key points**: Adapt Boyd's HPC to psychiatry but **rename it "mechanistic property cluster" (MPC)** — dropping "homeostatic" because it wrongly implied physiological equilibrium; MPCs are sustained by heterogeneous, variable causal mechanisms. Conclude that MPC "offers the most promising answer to the question of what kinds of things psychiatric disorders are," while cautioning it may be "too early" to force classification into HPC kinds.
+- **Corrected 2027-01-01**: the quotation above is not in the abstract, which reads "The MPC view is the best current answer to 'What kinds of things are psychiatric disorders?'" The full text was not available, so three things remain unverified: the stated reason for the new name (that "homeostatic" wrongly implied physiological equilibrium), the "too early" caution, and whether the quoted wording appears in the body. The abstract does not use the word "homeostatic". Do not quote or repeat any of the three without opening the paper.
 - **Tenet alignment**: Illustrates the HPC template applied to a *mental* domain — the direct precedent for asking the same of "conscious being." Mental kinds treated as cluster-y, vague, mechanism-sustained.
 
 ### Slater, "Natural Kindness" (2015)
@@ -77,6 +79,7 @@ The Map's tenet-diagnostic question — *could "conscious being" be an HPC kind,
 ### Antony, "Vagueness and the Metaphysics of Consciousness" (2006)
 - **Type**: Journal article — *Philosophical Studies* 128(3):515–538 (DOI 10.1007/s11098-004-7488-8).
 - **Key points**: Names the **"intuition of sharpness"**: many find CONSCIOUS STATE / CONSCIOUS CREATURE to be **sharp, admitting no borderline cases**. Argues that IF the concept is sharp and correct, then common versions of **identity theory, functionalism, AND dualism** are false, because each would make consciousness supervene on a vague physical base. (See also Antony, "Are Our Concepts CONSCIOUS STATE and CONSCIOUS CREATURE Vague?")
+- **Corrected 2027-01-01**: the phrase "intuition of sharpness" was not found in any source for Antony (2006) that could be opened, so do not quote it as Antony's. The same applies wherever this note uses it. The pairing of CONSCIOUS STATE with CONSCIOUS CREATURE is the title of a later paper: Antony, M. V. (2008), "Are Our Concepts CONSCIOUS STATE and CONSCIOUS CREATURE Vague?", *Erkenntnis*, https://doi.org/10.1007/s10670-007-9061-2 (online 2007). The 2006 abstract concerns CONSCIOUS STATE only.
 - **CALIBRATION FLAG**: Antony lists *dualism* among the theories threatened by sharpness. The Map cannot glibly say "sharpness → dualism." The Map's line must be narrower: *substance/interactionist dualism with a discrete (quantum-interface) locus of interaction* can ground a sharp joint in a way property-supervenience theories cannot. Cite Antony as the source of the sharpness argument, and treat his "dualism too is threatened" claim as an objection the Map must answer, not evidence for the Map.
 
 ### Simon, "Vagueness and Zombies: Why 'Phenomenally Conscious' Has No Borderline Cases" (2017)
@@ -176,6 +179,7 @@ When writing, follow `obsidian/project/writing-style.md`: front-load the HPC vs 
 - Boyd, R. (1991). Realism, Anti-Foundationalism and the Enthusiasm for Natural Kinds. *Philosophical Studies* 61(1–2): 127–148. https://link.springer.com/article/10.1007/BF00385837
 - Boyd, R. (1999). Homeostasis, Species, and Higher Taxa. In R. A. Wilson (ed.), *Species: New Interdisciplinary Essays*, pp. 141–185. Cambridge, MA: MIT Press. https://direct.mit.edu/books/edited-volume/4278/
 - Kendler, K. S., Zachar, P. & Craver, C. (2011). What Kinds of Things Are Psychiatric Disorders? *Psychological Medicine* 41(6): 1143–1150. https://pmc.ncbi.nlm.nih.gov/articles/PMC4592643/
+  - **Corrected 2027-01-01**: that link opens a different article, Zachar (2015), "Psychiatric disorders: natural kinds made by the world or practical kinds made by us?" The DOI of the 2011 paper is https://doi.org/10.1017/S0033291710001844.
 - Khalidi, M. A. (2013). *Natural Categories and Human Kinds: Classification in the Natural and Social Sciences*. Cambridge University Press. https://www.cambridge.org/core/books/natural-categories-and-human-kinds/9DE5F1708E0CC9C285ACEFF1DCFA049A
 - Papineau, D. (2002). *Thinking about Consciousness*. Oxford University Press. (See Antony, "Papineau on the Vagueness of Phenomenal Concepts.")
 - Shea, N. (2012). Methodological Encounters with the Phenomenal Kind. *Philosophy and Phenomenological Research* 84(2): 307–344. https://pmc.ncbi.nlm.nih.gov/articles/PMC3361722/

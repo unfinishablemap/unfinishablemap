@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 14:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: research/is-conscious-being-a-natural-kind-homeostatic-property-clusters-versus-the-dualist-boundary-2026-07-15
+- **Changes**: Three dated corrections (Kendler et al. 2011 quotation and link; Antony 2006 phrase and concept pairing). Original text kept.
+
 ## 2027-01-01 14:42 UTC - deep-review
 - **Status**: Success
 - **File**: [authority-of-form](/apex/authority-of-form/)

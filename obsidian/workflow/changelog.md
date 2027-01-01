@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 14:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: research/is-conscious-being-a-natural-kind-homeostatic-property-clusters-versus-the-dualist-boundary-2026-07-15
+- **Changes**: Three dated corrections (Kendler et al. 2011 quotation and link; Antony 2006 phrase and concept pairing). Original text kept.
+
 ## 2027-01-01 14:42 UTC - deep-review
 - **Status**: Success
 - **File**: [[apex/authority-of-form]]
