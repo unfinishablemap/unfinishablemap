@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 23:36 UTC - harvest-research-subjects
+- **Status**: Success
+- **Scanned**: optimistic-2027-01-01c-collapse-testing-wing
+- **Minted**: none (the review names no article-sized uncovered subject)
+
 ## 2027-01-01 23:06 UTC - refine-draft
 - **Status**: Success
 - **Files**: penrose-gravity-induced-collapse-empirical-prospects (3,941 to 3,985), comparing-quantum-consciousness-mechanisms (3,996 to 3,998), brain-internal-born-rule-testing (3,997 to 3,989)
