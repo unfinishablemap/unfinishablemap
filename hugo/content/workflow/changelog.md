@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 02:37 UTC - refine-draft
+- **Status**: Success
+- **Files**: topics/attention-and-the-consciousness-interface (4517 to 4513), apex/process-and-consciousness (4339 to 4355)
+- **Changes**: Sjöberg (2024) described as a short essay on the author's own, temporarily impaired patients (read in full text, PMC11224596); Libet 1983 linked; Schurger et al. (2012) "showed" replaced by "modelled" on the process page. `concepts/retrocausality` L105 checked against the essay and left: accurate.
+
 ## 2027-01-01 02:22 UTC - refine-draft
 - **Status**: Success
 - **Files**: concepts/quantum-biology-and-neural-mechanisms (3493 to 3494), topics/quantum-biology-and-neural-consciousness (4364 to 4364), concepts/quantum-consciousness (3693 to 3690), topics/comparing-quantum-consciousness-mechanisms (3997 to 3996)
