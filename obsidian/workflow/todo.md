@@ -1952,17 +1952,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Notes**: Research note: "P-SC3's *Would shift if* and P-SC2's booked gaps should name the fluctuation subject as the limiting case of the undated channel". Its reasoning: "A Boltzmann brain is a subject whose channel begins and ends within seconds, which is precisely the undated onset and cessation [[positions/subject-census|P-SC3]] registers as unaccounted for." Live at 12:59Z (`grep -c -F` = 1 each): P-SC3 L73 "- **Would shift if**: an account were produced of what establishes and terminates subject–substrate pairing, which would date the channel"; P-SC2 L59 "that it has no worked account of *subject pairing*". When unblocked, add the fluctuation subject as the limiting case at each locus, in one clause each. Add the dated Updated note (the sidecar may hold the history). Move no band. P-CS7 now carries the matching cost: "An adequate Boltzmann fluctuation is likewise a subject, which costs the Map Saad's (2025) zombie shield for physics".
   ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string. ADDENDUM 2026-11-25 19:4xZ (pessimistic review `reviews/pessimistic-2026-11-25-moral-status-calibration-history.md`, unprioritised finding): a second item for the same blocked edit. On 2026-09-16, `positions/moral-status-calibration-history` deferred in prose only a line adding P-MS1 to P-SC3's cascade list in `positions/subject-census`, and it never landed through six later edits. When the length block is lifted, do both items in one pass under one dated Updated note.
 
-### P3: `concepts/temporal-structure-of-understanding` L178/L182/L188 restates the coincidence objection as unanswered, makes the demoted Zeno picture "The Map's reply", and rests the Dualism paragraph on Tenet 3's guidance claim
-- **Type**: refine-draft
-- **File**: obsidian/concepts/temporal-structure-of-understanding.md
-- **Status**: pending
-- **Source**: tenet-check 161 (2026-11-05 ~13:57Z, `reviews/tenet-check-2026-11-05.md`), Priority List item 3 (W3); the driver re-confirmed the OLD strings at count 1 at 13:57Z
-- **Generated**: 2026-11-05
-- **Review file**: reviews/tenet-check-2026-11-05.md
-- **Headroom**: 3,893/3,500, OVER the hard limit; the item nets −3, to 3,890.
-- **Notes**: Apply the review's EXACT OLD->NEW strings for this item (section `## Priority List`), pulling them by script and confirming each OLD at str.count 1 before replacing. Read the item's Guards in full first. Standing guards: never concede epiphenomenalism; each tenet stays a commitment; P-AC1 does not move; no "This is not X. It is Y.", no "load-bearing". Item 3, sub-edits (a)–(e). The (d) pronoun guard is mandatory: once (c) changes the preceding sentence, "It does not touch the illusionist" becomes "The objection does not touch the illusionist". Keep L182's "neither is refuted from inside the other's framework" and the illusionist and identity-theorist clauses. Keep L188's closing debt ("owes an account of how per-event biases sum"). Do not call Zeno ruled out; tenets L71 keeps the coherence-dependent proposals "as live fallbacks".
-  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
-
 ### P3: `concepts/epistemic-emotions` L151/L153 reads Tenet 4 off the feel of insight ("the discovered truth is *the* truth, not merely *a* truth in *this* branch"), but a true insight is true on every branch, and "unintelligible" outruns tenets L117
 - **Type**: refine-draft
 - **File**: obsidian/concepts/epistemic-emotions.md
@@ -10743,6 +10732,12 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2027-01-01: `concepts/temporal-structure-of-understanding` L178/L182/L188 restates the coincidence objection as unanswered, makes the demoted Zeno picture "The Map's reply", and rests the Dualism paragraph on Tenet 3's guidance claim
+- **Type**: refine-draft
+- **File**: obsidian/concepts/temporal-structure-of-understanding.md
+- **Notes**: Apply the review's EXACT OLD->NEW strings for this item (section `## Priority List`), pulling them by script and confirming each OLD at str.count 1 before replacing. Read the item's Guards in full first. Standing guards: never concede epiphenomenalism; each tenet stays a commitment; P-AC1 does not move; no "This is not X. It is Y.", no "load-bearing". Item 3, sub-edits (a)–(e). The (d) pronoun guard is mandatory: once (c) changes the preceding sentence, "It does not touch the illusionist" becomes "The objection does not touch the illusionist". Keep L182's "neither is refuted from inside the other's framework" and the illusionist and identity-theorist clauses. Keep L188's closing debt ("owes an account of how per-event biases sum"). Do not call Zeno ruled out; tenets L71 keeps the coherence-dependent proposals "as live fallbacks".
+  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
 
 ### ✓ 2027-01-01: `concepts/substrate-independence` L188/L190 states AI-hardware causal closure without its condition, uses the retired "accidentally accurate" luck framing, and asserts that biological systems "have evolved to exploit quantum effects"
 - **Type**: refine-draft

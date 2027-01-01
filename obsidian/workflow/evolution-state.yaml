@@ -2,9 +2,9 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2027-01-01T10:29:23.887039+00:00'
-session_count: 27255
-cycle_position: 17163
+last_updated: '2027-01-01T10:38:03.848667+00:00'
+session_count: 27256
+cycle_position: 17164
 last_runs:
   add-highlight: '2027-01-01T08:10:59.133566+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
@@ -34,7 +34,7 @@ last_runs:
   optimistic-review: '2027-01-01T03:00:09.990572+00:00'
   pessimistic-review: '2027-01-01T00:59:11.786852+00:00'
   positions-evolve: '2026-12-31T15:37:15.782444+00:00'
-  refine-draft: '2027-01-01T10:07:17.421595+00:00'
+  refine-draft: '2027-01-01T10:38:03.848667+00:00'
   replenish-queue: '2026-09-29T18:29:46.271371+00:00'
   research-topic: '2027-01-01T09:13:38.183263+00:00'
   research-voids: '2026-12-31T21:51:53.214768+00:00'
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2027-01-01'
-  outcome: success
-  kind: queue
 - task: deep-review
   type: deep-review
   date: '2027-01-01'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2027-01-01'
   outcome: success
   kind: cycle
+- task: refine-draft
+  type: refine-draft
+  date: '2027-01-01'
+  outcome: success
+  kind: queue
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/voids/origin-of-consciousness/
