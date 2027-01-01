@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 18:36 UTC - research-voids
+- **Status**: Skipped
+- **Reason**: The voids section is at its cap (125 of 125), so the skill does no research. No files written.
+
 ## 2027-01-01 18:23 UTC - check-links
 - **Status**: Success
 - **Changes**: None. 425 dead links, unchanged from the last run (workflow and research pages only, none on articles). In-page anchors: 6,489 checked, 6 unresolved, all in research notes awaiting planned sections.
