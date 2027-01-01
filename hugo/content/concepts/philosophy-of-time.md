@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2027-01-01 07:37:46+00:00
+ai_modified: 2027-01-01 22:37:12+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -23,7 +23,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-05 20:02:24+00:00
-lastmod: 2027-01-01 07:37:46+00:00
+lastmod: 2027-01-01 22:37:12+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -106,7 +106,7 @@ Einstein's 1905 theory eliminates absolute simultaneity. Whether two events are 
 
 But interpretations differ:
 - **Minkowski spacetime**: The 4D block is fundamental. Time is a dimension like space.
-- **Presentist responses**: There may be a privileged frame (though physics doesn't reveal it). Or relativistic "present" is an extended hyperplane, not a point.
+- **Presentist responses**: There may be a privileged frame (though physics doesn't reveal it); Zimmerman (2011) explores the options. Or relativistic "present" is an extended hyperplane, not a point.
 - **Growing block responses**: Growth occurs along a privileged foliation, even if physics doesn't uniquely identify it.
 
 ### Quantum Mechanics
@@ -139,7 +139,7 @@ This dissolves apparent conflicts:
 
 ## The Decoherence Challenge
 
-Any framework connecting consciousness to quantum collapse—and thereby to temporal structure—must address the [decoherence](/concepts/decoherence/) objection. Quantum superpositions decohere in warm biological systems within femtoseconds, far too fast for neural processes operating at millisecond timescales.
+Any framework connecting consciousness to quantum collapse—and thereby to temporal structure—must address the [decoherence](/concepts/decoherence/) objection. Tegmark (2000) estimated that superpositions in the brain decohere within about 10⁻²⁰ to 10⁻¹³ seconds, far faster than neural processes, which take milliseconds.
 
 Three responses preserve the framework:
 
@@ -177,7 +177,7 @@ Alfred North Whitehead's process philosophy offers a complementary framework for
 
 Whatever the correct metaphysics, temporal *experience* has distinctive features:
 
-**The specious present**: [Experienced time](/concepts/temporal-consciousness/) has duration—roughly 100-750ms. We don't experience durationless instants but extended "now" within which succession is unified (James, Husserl).
+**The specious present**: [Experienced time](/concepts/temporal-consciousness/) has duration, with estimates running from about 300 milliseconds to two or three seconds (Dainton 2023). We don't experience durationless instants but extended "now" within which succession is unified (James, Husserl).
 
 **The sense of flow**: Time seems to pass. The present feels special—vivid, here, now. Past and future feel different in kind.
 
@@ -199,7 +199,7 @@ Meditation traditions offer empirical data on temporal phenomenology that bears 
 
 **The specious present in jhāna.** Concentrative absorption states show systematic variation in temporal phenomenology. First jhāna includes normal temporal flow; higher jhānas report increasingly "timeless" quality without loss of awareness. If the specious present reflects collapse-constitutive activity, and concentration progressively reduces active selection, the phenomenological sequence fits the framework.
 
-**Temporal microstructure.** Trained [introspectors](/concepts/introspection/) report sub-second phenomenological distinctions, the grain [neurophenomenology](/concepts/neurophenomenology-and-contemplative-neuroscience/) tries to match against neural dynamics. If consciousness-involving collapse creates experienced temporal structure, trained attention should reveal this granularity. Fox et al. (2012) found that introspective accuracy about bodily sensitivity rises logarithmically with meditation experience, a curve they liken to skill learning, which bears on trusting trained reports, not on whether temporal continuity is built from discrete events.
+**Temporal microstructure.** Trained [introspectors](/concepts/introspection/) report sub-second phenomenological distinctions, the grain [neurophenomenology](/concepts/neurophenomenology-and-contemplative-neuroscience/) tries to match against neural dynamics (Varela 1999). If consciousness-involving collapse creates experienced temporal structure, trained attention should reveal this granularity. Fox et al. (2012) found that introspective accuracy about bodily sensitivity rises logarithmically with meditation experience, a curve they liken to skill learning, which bears on trusting trained reports, not on whether temporal continuity is built from discrete events.
 
 ## What Would Challenge This View?
 
@@ -227,7 +227,7 @@ Philosophy of time connects to all five tenets:
 
 **[No Many Worlds](/tenets/#no-many-worlds)**: The framework requires real collapse. MWI denies collapse; all branches exist. Without real collapse, no selection, no irreversibility, no consciousness-constituted time. The connection to [haecceity](/concepts/haecceity/) is essential: if all outcomes occur, there's no fact about which outcome *this* consciousness selected. Indexical identity—being *this* observer rather than a branch-copy—requires definite facts about what happened. The felt flow of time, with possibilities narrowing to actualities, is predicted on every branch too, so it cannot decide against MWI; what branching removes is the global exclusion of the unchosen, a [posit the Map adopts](/tenets/background-commitments/), and with it consciousness's constitutive role.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The metaphysics is complex. But temporal experience is complex—and the arrow of time is among physics' deepest unsolved puzzles. Simpler metaphysics (pure B-theory eternalism, eliminativism about flow) achieve parsimony by denying phenomena rather than explaining them. Claims that decoherence "solves" the measurement problem or thermodynamics "explains" all arrows rely on simplifying assumptions that may be wrong. We may lack the concepts to judge simplicity correctly here. The framework's complexity may reflect reality's structure rather than theoretical excess.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)**: The metaphysics is complex. But temporal experience is complex—and the arrow of time is among physics' deepest unsolved puzzles. B-theory eternalism is simpler, and it denies objective becoming, not experience. This tenet counts such simplicity as weak evidence. We may lack the concepts to judge simplicity correctly here. That binds the Map equally: discounting simplicity gives no positive reason for its own view.
 
 ## Further Reading
 
@@ -243,6 +243,7 @@ Philosophy of time connects to all five tenets:
 - [witness-consciousness](/concepts/witness-consciousness/) — Non-participatory awareness in contemplative practice
 - [haecceity](/concepts/haecceity/) — Indexical identity and why *this* consciousness matters
 - [neurophenomenology](/concepts/neurophenomenology-and-contemplative-neuroscience/) — Integrating first-person observation with neuroscience
+- "Time", *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/time/
 
 ## References
 
@@ -256,11 +257,10 @@ Philosophy of time connects to all five tenets:
 1. Tallis, R. (2024). Tallis in Wonderland: The Illusion of Illusionism. *Philosophy Now*, 161, 58-59. https://philosophynow.org/issues/161/The_Illusion_of_Illusionism
 1. Stapp, H. P. (2011). *Mindful Universe: Quantum Mechanics and the Participating Observer*. Springer.
 1. Fox, K.C.R. et al. (2012). Meditation experience predicts introspective accuracy. *PLOS One*, 7(9), e45370.
-1. Varela, F.J. (1999). The Specious Present: A Neurophenomenology of Time Consciousness.
+1. Varela, F.J. (1999). The Specious Present: A Neurophenomenology of Time Consciousness. In J. Petitot et al. (Eds.), *Naturalizing Phenomenology*, 266-314. Stanford University Press.
 1. Gauger, E. M., Rieper, E., Morton, J. J. L., Benjamin, S. C., & Vedral, V. (2011). Sustained quantum coherence and entanglement in the avian compass. *Physical Review Letters*, 106(4), 040503. https://doi.org/10.1103/PhysRevLett.106.040503
 1. Kobylkov, D., Wynn, J., Winklhofer, M., Chetverikova, R., Xu, J., Hiscock, H., Hore, P. J., & Mouritsen, H. (2019). Electromagnetic 0.1–100 kHz noise does not disrupt orientation in a night-migrating songbird implying a spin coherence lifetime of less than 10 µs. *Journal of the Royal Society Interface*, 16(161), 20190716. https://doi.org/10.1098/rsif.2019.0716
 1. Lees, J. P. et al. (BaBar Collaboration) (2012). Observation of time-reversal violation in the B⁰ meson system. *Physical Review Letters*, 109(21), 211801.
 1. Tomaz, A.A., Mattos, R.S. & Barbatti, M. (2025). The quantum measurement problem: a review of recent trends. *Philosophical Magazine*, 1-38. DOI: 10.1080/14786435.2025.2601922. arXiv:2502.19278.
-1. Stanford Encyclopedia of Philosophy. "Time." https://plato.stanford.edu/entries/time/
-1. Stanford Encyclopedia of Philosophy. "Temporal Consciousness." https://plato.stanford.edu/entries/consciousness-temporal/
-1. Internet Encyclopedia of Philosophy. "Eternalism." https://iep.utm.edu/eternalism/
+1. Dainton, B. (2023). Temporal Consciousness. *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/consciousness-temporal/
+1. Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E*, 61, 4194-4206.

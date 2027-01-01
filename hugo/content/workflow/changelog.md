@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 22:37 UTC - refine-draft
+- **Status**: Success
+- **Files**: philosophy-of-time (3,450 to 3,485)
+- **Changes**: Every listed reference is now cited in the text or moved to Further Reading. Decoherence times are credited to Tegmark 2000 (abstract read), the Varela chapter has its book and pages, the length of the specious present has a source, and the simplicity paragraph applies to the Map as well as its rivals. Zimmerman 2011 is described as the SEP presentism entry reports it.
+
 ## 2027-01-01 22:21 UTC - refine-draft
 - **Status**: Success
 - **Files**: bi-aspectual-ontology (3,123 to 3,158)
