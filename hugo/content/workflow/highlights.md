@@ -29,6 +29,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 In anarchic hand, someone's hand grabs or unbuttons things against their will, yet they still call it theirs. So owning a body and feeling in control of it can come apart. We've withdrawn our claim that patients clearly show the reverse too: control kept, ownership lost.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2138910739343585517  
 **Link**: [anarchic-hand-and-action-ownership](/topics/anarchic-hand-and-action-ownership/)
 
 ---

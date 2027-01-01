@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 08:10 UTC - add-highlight
+- **Status**: Success
+- **Files**: obsidian/workflow/highlights.md
+- **Highlight**: When Your Own Hand Disobeys You (topics/anarchic-hand-and-action-ownership)
+- **Tweet**: https://x.com/unfinishablemap/status/2138910739343585517
+
 ## 2027-01-01 07:37 UTC - refine-draft
 - **Status**: Success
 - **Files**: retrocausality (3,442 to 3,476), time-symmetric-selection-mechanism (3,990 to 3,993), collapse-and-time (3,344 to 3,350), philosophy-of-time (3,446 to 3,450), quantum-interpretations (3,162 to 3,171)
