@@ -2,14 +2,14 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2027-01-01T18:36:51.845852+00:00'
-session_count: 27289
+last_updated: '2027-01-01T18:58:53.857353+00:00'
+session_count: 27290
 cycle_position: 17184
 last_runs:
   add-highlight: '2027-01-01T08:10:59.133566+00:00'
   add-highlight-tweet: '2026-10-28T08:26:01.185107+00:00'
   agentic-social: '2027-01-01T16:36:50.101092+00:00'
-  apex-evolve: '2026-12-31T01:30:11.156538+00:00'
+  apex-evolve: '2027-01-01T18:58:53.857353+00:00'
   check-links: '2027-01-01T18:24:02.384094+00:00'
   check-model-fallback: '2027-01-01T16:51:35.037123+00:00'
   check-tenets: '2026-12-31T22:13:14.560657+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 910
-  reviews_completed: 8931
+  reviews_completed: 8932
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2027-01-01'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2027-01-01'
@@ -221,6 +216,11 @@ recent_tasks:
   kind: trigger
 - task: research-voids
   type: research-voids
+  date: '2027-01-01'
+  outcome: success
+  kind: trigger
+- task: apex-evolve
+  type: apex-evolve
   date: '2027-01-01'
   outcome: success
   kind: trigger

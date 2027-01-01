@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 19:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: dualism-as-ai-risk-mitigation (3,881 to 3,995)
+- **Changes**: Concedes that unmodellable humans give an AI a reason to contain them, and that the remaining limit weakens as containment tightens; the old claim that the shield does not dissolve is withdrawn. Says the argument is silent about the models caught misbehaving. Maxmin named; identification reply added.
+
 ## 2027-01-01 18:56 UTC - apex-evolve
 - **Status**: Complete
 - **Article**: [[apex/phenomenal-variation-within-a-species]]
