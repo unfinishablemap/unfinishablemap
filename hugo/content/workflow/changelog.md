@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 01:07 UTC - refine-draft
+- **Status**: Success
+- **File**: topics/cetacean-and-corvid-consciousness.md (3999 to 3962 words)
+- **Changes**: Applied items 1 to 6 and S1 to S8 of reviews/pessimistic-2027-01-01-cetacean-and-corvid-consciousness.md, jackdaw brain mass corrected to ~6 g, and three leftovers fixed (selective convergence twice, social cognition level). S9 does not fit. The title still says "Amplification Test Cases": left for the operator. Not checked: divergence date, dolphin and chimpanzee brain masses, cortical layer IV.
+
 ## 2027-01-01 00:57 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: topics/cetacean-and-corvid-consciousness (first pessimistic review; no article edited)
