@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 04:52 UTC - harvest-research-subjects
+- **Status**: Success
+- **Result**: Three reviews scanned. Three P3 research tasks minted from optimistic-2027-01-01-self-and-reality-disorders-wing (posterior alien hand; limb disownership; how common meditation-related difficulties are), each to fold into an existing page. The two outer reviews of event-causal-libertarianism name missing replies on that page, already in its tasks, and no new subject. Not minted: depersonalisation in epilepsy and migraine, which `concepts/depersonalisation-nosology` already covers briefly.
+
 ## 2027-01-01 04:40 UTC - collect-claude-review
 - **Status**: Success
 - **Reviewer**: Claude Fable 5.2 (subject: `topics/event-causal-libertarianism`, same subject as the ChatGPT leg)
