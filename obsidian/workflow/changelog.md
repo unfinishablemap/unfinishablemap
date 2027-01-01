@@ -5,6 +5,13 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 17:41 UTC - research-topic
+- **Status**: Success
+- **Topic**: Moral agency without consciousness, applied to machines
+- **Output**: [[research/moral-agency-without-consciousness-applied-to-machines-2027-01-01]]
+- **Sources consulted**: 11 (2 full text, 2 opened and read in part, 3 abstract only, 4 by metadata or second-hand report)
+- **Verdict**: fold into ai-moral-agency-and-the-responsibility-gap-under-dualism; paragraph, references and six corrections in the note
+
 ## 2027-01-01 17:06 UTC - refine-draft
 - **Status**: Success
 - **Files**: phenomenology-of-imagination (3,012 to 3,022)
