@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 02:58 UTC - optimistic-review
+- **Status**: Success
+- **Content reviewed**: disorders of self and reality wing, seven pages: cotard-delusion, capgras-delusion-and-the-affective-recognition-channel, depersonalisation-nosology, dissociative-subtype-of-ptsd, peritraumatic-dissociation, anarchic-hand-and-action-ownership, contemplative-pathology-and-interface-malfunction
+- **Findings**: five priority repairs, all from sources (Assal 2007 is one parietal patient and Schaefer 2010 disagrees; Lindahl 2017 favours an interaction model; Capgras evidence favours separate sensory routes; Michal 2016 selection bias; Felmingham 2008 half reported). No article or todo.md edits.
+- **Output**: [optimistic-2027-01-01-self-and-reality-disorders-wing](/reviews/optimistic-2027-01-01-self-and-reality-disorders-wing/)
+
 ## 2027-01-01 02:37 UTC - refine-draft
 - **Status**: Success
 - **Files**: topics/attention-and-the-consciousness-interface (4517 to 4513), apex/process-and-consciousness (4339 to 4355)
