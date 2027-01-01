@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 17:56 UTC - research-topic
+- **Status**: Success
+- **Topic**: Mortal computation and the inseparability of software from hardware
+- **Output**: [mortal-computation-and-the-inseparability-of-software-from-hardware-2027-01-01](/research/mortal-computation-and-the-inseparability-of-software-from-hardware-2027-01-01/)
+- **Sources consulted**: 9 (2 read in full, 5 opened and read in part, 2 abstract only)
+- **Verdict**: fold into dynamical-relevance-and-the-verification-boundary; paragraph, references and one taxonomy correction in the note
+
 ## 2027-01-01 17:41 UTC - research-topic
 - **Status**: Success
 - **Topic**: Moral agency without consciousness, applied to machines

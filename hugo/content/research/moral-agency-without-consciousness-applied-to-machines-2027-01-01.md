@@ -33,7 +33,7 @@ topics: []
 
 ## Executive Summary
 
-The direct rival to the host page is List (2021), who extends the corporate argument to machines and says explicitly that consciousness is not needed for fitness to be held responsible. Semler (2024) argues the same for the capacities behind moral agency. Floridi and Sanders (2004) are often listed as rivals but are not rivals about blame: their moral agent is a source of good or evil, and they grant that blaming an artificial agent would be out of place.
+The direct rival to the host page is List (2021), who extends the corporate argument to machines and leaves consciousness out of the conditions for fitness to be held responsible. Semler (2024) argues the same for the capacities behind moral agency. Floridi and Sanders (2004) are often listed as rivals but are not rivals about blame: their moral agent is a source of good or evil, and they grant that blaming an artificial agent would be out of place.
 
 The Map's reply to corporations carries over only in part. Its objection (no conscious selector is required by these accounts) applies to machines unchanged. Its account of where blame goes does not, because a firm has conscious members who make its decisions and an AI system has none. If everyone who built and used a system acted properly, the Map must say that nobody deserves blame for the harm. The host currently denies this cost in several sentences.
 

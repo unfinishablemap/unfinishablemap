@@ -5,6 +5,13 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 17:56 UTC - research-topic
+- **Status**: Success
+- **Topic**: Mortal computation and the inseparability of software from hardware
+- **Output**: [[research/mortal-computation-and-the-inseparability-of-software-from-hardware-2027-01-01]]
+- **Sources consulted**: 9 (2 read in full, 5 opened and read in part, 2 abstract only)
+- **Verdict**: fold into dynamical-relevance-and-the-verification-boundary; paragraph, references and one taxonomy correction in the note
+
 ## 2027-01-01 17:41 UTC - research-topic
 - **Status**: Success
 - **Topic**: Moral agency without consciousness, applied to machines
