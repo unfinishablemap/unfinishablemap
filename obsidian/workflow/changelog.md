@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 06:07 UTC - refine-draft
+- **Status**: Success
+- **Files**: structural-varieties-of-consciousness-and-ai-phenomenology (3187 words), what-it-might-be-like-to-be-an-ai (4996 words)
+- **Changes**: Birch's shoggoth hypothesis reported as Birch states it (a persisting subject behind the characters, one per implementation); the centreless variant is kept as a separate idea, and the determinate-subject posit now bears on that variant only. Flicker dated 2025 and tied to single tokens. Schwitzgebel's ten features are "possibly essential". No Many Worlds marked not invoked; Occam paragraph made symmetric; mechanism claims stated as conjecture; the Witness model no longer called most plausible. "All three act before decoherence" removed (wrong for CSL). The "engineered to suppress" sentence is left to its own open task.
+
 ## 2027-01-01 05:56 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/types-of-consciousness]]
