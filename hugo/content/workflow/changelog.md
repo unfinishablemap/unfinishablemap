@@ -10,6 +10,13 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 09:11 UTC - research-topic
+- **Status**: Success
+- **Topic**: How common meditation-related difficulties are in population samples
+- **Output**: [how-common-meditation-related-difficulties-are-in-population-samples-2027-01-01](/research/how-common-meditation-related-difficulties-are-in-population-samples-2027-01-01/)
+- **Sources consulted**: 18 (14 in full text, mostly by section, or as a preprint; 4 as abstracts)
+- **Result**: Recommended action `fold`. About a third of US meditators report a difficult experience and about a tenth some impairment; controlled studies find no average excess of worsening. Rates section, Lindahl et al. (2020) and Deane et al. (2020) planned for topics/contemplative-pathology-and-interface-malfunction (2,588 to about 3,400); one-string fixes for three sibling pages.
+
 ## 2027-01-01 08:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: anarchic-hand-and-action-ownership (3,313 to 3,660), brain-computer-interfaces-and-the-interface-boundary (3,960 to 3,969), attention-schema-theory (3,469 to 3,469), immunity-to-error-through-misidentification (2,954 to 2,999)
