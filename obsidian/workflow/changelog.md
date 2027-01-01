@@ -5,6 +5,13 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 12:14 UTC - research-topic
+- **Status**: Success
+- **Topic**: The enhanced-control problem for libertarianism and the parity challenge
+- **Result**: Indeterminism adds no exercised control; the Map's answer to Franklin's parity challenge holds only for those who grant its view of authorship. Verdict fold into `topics/the-manipulation-argument-and-hard-incompatibilism` (2,633 to 3,403 on a scratch copy), with five wording corrections there and one sentence for `concepts/agent-causation`. No article edited.
+- **Output**: [[research/enhanced-control-problem-and-parity-challenge-2027-01-01]]
+- **Sources consulted**: 15 opened (4 in full, 11 in part); 7 more as abstracts only
+
 ## 2027-01-01 11:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: phenomenology-of-consciousness-doing-work (4,862 to 4,978)
