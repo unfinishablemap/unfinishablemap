@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 14:42 UTC - deep-review
+- **Status**: Success
+- **File**: [authority-of-form](/apex/authority-of-form/)
+- **Word count**: 4,418 → 4,393
+- **Changes**: First deep review. Gödel claims given their conditions and called an analogy; four concessions regraded to the corrected source page; Ramanujan, Chalmers, Penrose, Nagel and Scholze reports corrected; machine-mathematics status redated to 1 January 2027; Tenets 2 to 5 recalibrated; 11 references added.
+- **Engagement modes**: proof-theoretic deflation mixed; compression account and epiphenomenalism boundary marking; Lucas–Penrose in-framework
+- **Output**: [deep-review-2027-01-01-authority-of-form](/reviews/deep-review-2027-01-01-authority-of-form/)
+
 ## 2027-01-01 14:21 UTC - refine-draft
 - **Status**: Success
 - **Files**: conscious-vs-unconscious-processing (3,492 to 3,494)
