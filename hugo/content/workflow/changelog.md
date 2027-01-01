@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 19:56 UTC - deep-review
+- **Status**: Success
+- **File**: [purpose-and-alignment](/topics/purpose-and-alignment/)
+- **Word count**: 3,418 → 3,498
+- **Changes**: Constitution quotations replaced from the December 2026 version. Camus corrected. "Cannot produce alignment", the identical-profiles claim, the one-sided bet, the pain asymbolia inference and the many-worlds "loses its normative force" claim withdrawn. Value identity named as a premise. Threat-model paragraph aligned with dualism-as-ai-risk-mitigation. Tenet 2, 3 and 5 paragraphs regraded.
+- **Engagement**: illusionism mixed; epiphenomenalism boundary-marking; preferentism in-framework.
+- **Output**: [deep-review-2027-01-01-purpose-and-alignment](/reviews/deep-review-2027-01-01-purpose-and-alignment/)
+
 ## 2027-01-01 19:36 UTC - refine-draft
 - **Status**: Success
 - **Files**: epistemology-of-limit-knowledge (2,239 to 2,296)

@@ -5,6 +5,14 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 19:56 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/purpose-and-alignment]]
+- **Word count**: 3,418 → 3,498
+- **Changes**: Constitution quotations replaced from the December 2026 version. Camus corrected. "Cannot produce alignment", the identical-profiles claim, the one-sided bet, the pain asymbolia inference and the many-worlds "loses its normative force" claim withdrawn. Value identity named as a premise. Threat-model paragraph aligned with dualism-as-ai-risk-mitigation. Tenet 2, 3 and 5 paragraphs regraded.
+- **Engagement**: illusionism mixed; epiphenomenalism boundary-marking; preferentism in-framework.
+- **Output**: [[reviews/deep-review-2027-01-01-purpose-and-alignment]]
+
 ## 2027-01-01 19:36 UTC - refine-draft
 - **Status**: Success
 - **Files**: epistemology-of-limit-knowledge (2,239 to 2,296)
