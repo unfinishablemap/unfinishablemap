@@ -10,6 +10,18 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 05:56 UTC - deep-review
+- **Status**: Success
+- **File**: [types-of-consciousness](/concepts/types-of-consciousness/)
+- **Word count**: 2,531 → 2787 (+256)
+- **Critical issues addressed**: 11 (an invented quotation under Birch 2025; the Shoggoth and Schwitzgebel claims reversed; two feature glosses; blindsight; AI verdicts against [P-AC1](/positions/ai-consciousness-scope/#p-ac1); privacy inference; Witness Model; lead; Tenets 4 and 5)
+- **Medium issues addressed**: 5
+- **Enhancements made**: 5 cross-links; 6 references added, 3 removed
+- **Engagement with higher-order theories**: Mode Two then Mode Three; the step to felt experience is unexplained, and the rest is a difference of starting points
+- **Engagement with Cohen and Dennett**: Mode Three; position reported
+- **Open tasks covered for this page**: L80 and [P-AC1](/positions/ai-consciousness-scope/#p-ac1); No Many Worlds paragraph; blindsight items 1 to 3; "unconscious processing" bandwidth phrase
+- **Output**: [deep-review-2027-01-01-types-of-consciousness](/reviews/deep-review-2027-01-01-types-of-consciousness/)
+
 ## 2027-01-01 05:43 UTC - refine-draft
 - **Status**: Success
 - **Files**: [event-causal-libertarianism](/topics/event-causal-libertarianism/), [rollback-argument-against-agent-causation](/concepts/rollback-argument-against-agent-causation/), [authorship-of-action-divergence](/topics/authorship-of-action-divergence/)

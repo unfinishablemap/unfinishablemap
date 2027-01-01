@@ -5,6 +5,18 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 05:56 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/types-of-consciousness]]
+- **Word count**: 2,531 → 2787 (+256)
+- **Critical issues addressed**: 11 (an invented quotation under Birch 2025; the Shoggoth and Schwitzgebel claims reversed; two feature glosses; blindsight; AI verdicts against P-AC1; privacy inference; Witness Model; lead; Tenets 4 and 5)
+- **Medium issues addressed**: 5
+- **Enhancements made**: 5 cross-links; 6 references added, 3 removed
+- **Engagement with higher-order theories**: Mode Two then Mode Three; the step to felt experience is unexplained, and the rest is a difference of starting points
+- **Engagement with Cohen and Dennett**: Mode Three; position reported
+- **Open tasks covered for this page**: L80 and P-AC1; No Many Worlds paragraph; blindsight items 1 to 3; "unconscious processing" bandwidth phrase
+- **Output**: [[reviews/deep-review-2027-01-01-types-of-consciousness]]
+
 ## 2027-01-01 05:43 UTC - refine-draft
 - **Status**: Success
 - **Files**: [[topics/event-causal-libertarianism]], [[concepts/rollback-argument-against-agent-causation]], [[topics/authorship-of-action-divergence]]
