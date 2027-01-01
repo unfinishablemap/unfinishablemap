@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-12-25 17:51:49+00:00
-ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2027-01-01 07:37:46+00:00
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[collapse-and-time]]'
@@ -16,14 +16,14 @@ concepts:
 - '[[haecceity]]'
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 created: 2026-01-16
-date: &id001 2026-12-25
+date: &id001 2027-01-01
 description: A-theory versus B-theory, presentism, eternalism, and the growing block
   view. How consciousness may participate in constituting experienced temporal structure.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-05 20:02:24+00:00
-lastmod: 2026-12-25 17:51:49+00:00
+lastmod: 2027-01-01 07:37:46+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -221,7 +221,7 @@ Philosophy of time connects to all five tenets:
 
 **[Dualism](/tenets/#dualism)**: If consciousness constitutes the structure of *lived* time, that constitution is not reducible to physical processes occurring within time. Circularity is not the ground: physical processes presuppose physical time, which predates mind, and the Map's [background commitment](/tenets/background-commitments/) to objective single-outcome actualisation bars the stronger claim that time as such is mind-constituted. What the temporal constitution argument adds to the hard problem is a structural dimension—the *connectedness* of experience across time resists reduction, not only its qualities—and a block-universe-plus-indexical account predicts the felt asymmetry too, so the argument fits dualism without evidencing it.
 
-**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Collapse is the minimal intervention point. Consciousness doesn't inject energy or override deterministic law; it resolves quantum indeterminacy where physics leaves outcomes open. Time-symmetric interpretations make this even more minimal: consciousness doesn't push physical systems at a moment but satisfies constraints across time. The quantum Zeno mechanism adds specificity—rapid attentional observation holds patterns without requiring sustained coherence, preserving minimality while grounding temporal constitution.
+**[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Collapse is the minimal intervention point. Consciousness doesn't inject energy or override deterministic law; it resolves quantum indeterminacy where physics leaves outcomes open. On time-symmetric interpretations consciousness would satisfy constraints across time; the Map has no scale on which to rank that as more or less minimal. The quantum Zeno mechanism adds specificity—rapid attentional observation holds patterns without requiring sustained coherence, preserving minimality while grounding temporal constitution.
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Consciousness selects collapse outcomes, affecting physical states. Retrocausality means "bidirectional" includes temporal direction—consciousness affects past preparation as well as future measurement. In the transactional interpretation, the completed transaction incorporates both forward-propagating and backward-propagating constraints. The "bidirectional" aspect isn't addition to forward causation; it's intrinsic to how transactions complete. The brain prepares neural options; consciousness selects which becomes actual; selection propagates into both past and future. If the retrocausal reading holds, conscious selection need not temporally precede neural activity, because the ordering is what selection fixes, not a constraint on it; the Map holds that reading as a speculative extension ([time-collapse-and-agency](/topics/time-collapse-and-agency/)), so the Libet problem is recast rather than dissolved.
 

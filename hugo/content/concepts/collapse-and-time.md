@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-30 18:52:08+00:00
+ai_modified: 2027-01-01 07:37:46+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
@@ -16,7 +16,7 @@ concepts:
 - '[[agent-causation]]'
 - '[[prebiotic-collapse]]'
 created: 2026-01-14
-date: &id001 2026-12-30
+date: &id001 2027-01-01
 description: Wavefunction collapse introduces temporal asymmetry. If consciousness
   participates in collapse, it may help constitute lived time's direction rather than
   merely experiencing it.
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 22:21:08+00:00
-lastmod: 2026-12-30 18:52:08+00:00
+lastmod: 2027-01-01 07:37:46+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -71,7 +71,7 @@ Several frameworks preserve fundamental [time-symmetry](/concepts/time-symmetric
 
 **[Cramer's transactional interpretation](/concepts/transactional-interpretation-of-quantum-mechanics/)** models quantum events as "handshakes" between forward- and backward-propagating waves. Kastner's possibilist extension (PTI) relocates these to a pre-spacetime realm—spacetime itself *emerges* from actualized transactions. If consciousness selects which transaction completes, PTI provides a natural ontological home: consciousness operates in the pre-spacetime realm, selecting which possibilities become actual spacetime events.
 
-**Aharonov's Two-State Vector Formalism** (TSVF) describes systems using both forward-evolving and backward-evolving states, making [retrocausality](/concepts/retrocausality/) mathematically explicit. Consciousness could function as the source of post-selection in neural systems—what provides the future boundary completing the two-state description. Crucially, Aharonov, Cohen, and Shushi (2016) showed that retrocausality is compatible with libertarian free will: quantum indeterminism masks future states from present access.
+**Aharonov's Two-State Vector Formalism** (TSVF) describes systems using both forward-evolving and backward-evolving states, a form that invites a [retrocausal](/concepts/retrocausality/) reading without requiring one. Consciousness could function as the source of post-selection in neural systems—what provides the future boundary completing the two-state description. Crucially, Aharonov, Cohen, and Shushi (2016) showed that retrocausality is compatible with libertarian free will: quantum indeterminism masks future states from present access.
 
 **Wharton's (2014) all-at-once framework** treats measurements as boundary constraints, as in classical action principles, with solutions emerging *en bloc*. Consciousness would function as a boundary condition rather than a force—an especially minimal form of interaction aligning with the Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet.
 

@@ -1,10 +1,10 @@
 ---
 title: "Retrocausality"
-description: "Backward causation in time-symmetric quantum mechanics. On retrocausal interpretations, the Libet problem dissolves: consciousness can select outcomes despite neural activity preceding awareness."
+description: "Backward causation in quantum mechanics: what time-symmetric physics does and does not show, and why the Map treats it as a fallback reply to the Libet timing problem."
 created: 2026-01-07
-modified: 2026-11-25
+modified: 2027-01-01
 human_modified: null
-ai_modified: 2026-12-28T20:52:08+00:00
+ai_modified: 2027-01-01T07:37:46+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -37,13 +37,13 @@ last_curated: null
 last_deep_review: 2026-07-15T09:01:21+00:00
 ---
 
-Retrocausality is the hypothesis that causation can operate backward in time—that future events can influence past ones. In the context of consciousness, retrocausality offers a potential resolution to the apparent problem of neural activity preceding conscious awareness: if consciousness can influence outcomes retrocausally, the temporal ordering of brain events poses no obstacle to genuine mental causation.
+Retrocausality is the hypothesis that causation can operate backward in time—that future events can influence past ones. In the context of consciousness, retrocausality offers a potential resolution to the apparent problem of neural activity preceding conscious awareness: if consciousness can influence outcomes retrocausally, the temporal ordering of brain events need pose no obstacle to genuine mental causation.
 
-This concept matters for The Unfinishable Map's framework because the [[tenets#^bidirectional-interaction|Bidirectional Interaction tenet]] holds that consciousness causally influences the physical world. Critics point to Libet-style experiments showing neural "readiness potentials" appearing hundreds of milliseconds before conscious awareness of deciding. If consciousness arrives after the neural activity, how can it be the cause? On retrocausal interpretations of quantum mechanics, this objection dissolves—though accepting such interpretations requires adopting a minority view in physics.
+This concept matters for The Unfinishable Map's framework because the [[tenets#^bidirectional-interaction|Bidirectional Interaction tenet]] holds that consciousness causally influences the physical world. Critics point to Libet-style experiments showing neural "readiness potentials" appearing hundreds of milliseconds before conscious awareness of deciding. If consciousness arrives after the neural activity, how can it be the cause? On retrocausal interpretations of quantum mechanics, this objection has a reply, though accepting one means adopting a minority view in physics. For the Map it is a fallback: the preferred route, [[forward-in-time-conscious-selection|selection after decoherence]] ([[positions/quantum-interface#^p-q1|P-Q1]]), runs forward in time.
 
 ## The Puzzle of Temporal Ordering
 
-[[libet-experiments|Benjamin Libet's experiments]] (1983) and subsequent studies by Soon et al. (2008) revealed that brain activity predictive of a decision can occur before a person becomes aware of deciding. The readiness potential appears ~350ms before conscious awareness; fMRI studies extended this to seconds. Importantly, Schurger et al. (2012) challenged the standard interpretation, arguing the readiness potential may be neural noise rather than decision preparation—but even if this critique succeeds, retrocausality offers a more fundamental resolution.
+[[libet-experiments|Benjamin Libet's experiments]] (1983) and subsequent studies by Soon et al. (2008) revealed that brain activity predictive of a decision can occur before a person becomes aware of deciding. The averaged readiness potential began ~350ms before the reported wish to move; fMRI studies extended this to seconds. Schurger et al. (2012) model the potential instead as neural noise drifting to a threshold. If that is right, there may be little timing problem left for retrocausality to solve.
 
 This poses an apparent problem: if the neural activity comes first, isn't consciousness merely informed of decisions already made? Doesn't this reduce consciousness to an epiphenomenon—a passenger rather than a driver?
 
@@ -53,7 +53,7 @@ The retrocausal response: temporal precedence does not establish causal priority
 
 Retrocausality has serious proponents in physics, and a formal motivation in time-symmetric dynamics.
 
-**Time-symmetric equations**: Quantum mechanics' fundamental equations work equally well forward or backward. The apparent "arrow of time" in measurement is an addition to the formalism. Huw Price (2012) argues that time-symmetry implies retrocausality only under certain assumptions about quantum ontology, which some interpretations reject. See [[time-symmetric-physics]] for how T-symmetry operates across physics domains, and [[collapse-and-time]] for how collapse introduces temporal asymmetry.
+**Time-symmetric equations**: Apart from certain weak-force processes, the equations of quantum physics work equally well forward or backward. The apparent "arrow of time" in measurement is an addition to the formalism. Huw Price (2012) argues that time-symmetry implies retrocausality only under certain assumptions about quantum ontology, which some interpretations reject. See [[time-symmetric-physics]] for how T-symmetry operates across physics domains, and [[collapse-and-time]] for how collapse introduces temporal asymmetry.
 
 **Wheeler's delayed-choice**: In Jacques et al. (2007), a random number generator chose whether to close a two-path interferometer only after the photon had entered it; the results matched standard quantum mechanics. Such tests rule out a photon adapting its wave or particle behaviour to the apparatus in advance (Ma, Kofler & Zeilinger 2016); that the later choice *determines* the earlier behaviour is one interpretation of the result, the retrocausal one. Vedovato et al. (2017) extended the test over thousands of kilometres via a satellite link. Wheeler extended the idea cosmologically in his [[wheelers-participatory-universe-and-it-from-bit|participatory universe]]—future observers retroactively selecting the entire cosmic history. See [[prebiotic-collapse#1. Wheeler's Participatory Universe]] for how this addresses the question of what collapsed wavefunctions before consciousness existed.
 
@@ -63,7 +63,7 @@ Tim Maudlin (1994; 3rd ed. 2011) mounted the most influential challenge. His "co
 
 Ruth Kastner's possibilist transactional interpretation (PTI) responds by relocating offer and confirmation waves to a pre-spacetime realm of possibilities rather than actual spacetime (Kastner 2012). On PTI, the contingent absorber setup cannot be constructed as described—macroscopic absorber positions are already determined by prior transactions. Kastner (2016) further argues that extending TI to the relativistic domain eliminates the Maudlin challenge entirely, since composite systems like atoms cannot serve as the slow-moving quantum objects Maudlin's setup requires. Peter Lewis (2013) contested the adequacy of these responses; Kastner (2014) replied. The debate has reached a stable impasse rather than resolution—typical of quantum interpretation disputes, where empirical tests cannot currently distinguish the candidates.
 
-The transactional interpretation thus remains contested but not refuted. The Map's use of TI as a framework for retrocausal consciousness should be understood accordingly: it is a coherent option, not an established fact.
+The transactional interpretation thus remains contested but not refuted. The Map's use of TI as a framework for retrocausal consciousness should be understood accordingly: it is a contested option, and the Map has no answer of its own to Maudlin.
 
 **Bell tests**: Retrocausal models offer an alternative to nonlocality for explaining entanglement correlations—later measurements retroactively influence earlier states, preserving locality at the cost of temporal direction.
 
@@ -74,47 +74,45 @@ The Map's [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] te
 1. **If** TI is correct, quantum events involve atemporal handshakes between offer and confirmation waves. The brain prepares multiple possible action patterns as a superposition.
 2. **If** consciousness operates at the level of these handshakes, it "selects" which pattern becomes actual—not by adding exotic causal powers, but by participating in a process TI says already exists.
 3. **If** the selection propagates retrocausally (as TI's time-symmetric structure implies), it determines which neural history becomes real.
-4. Under these conditions, the readiness potential is part of the selected package, not a prior cause.
+4. Under these conditions, the quantum event from which the readiness potential grows belongs to the selected package. Its [[time-symmetric-selection-mechanism|reach stops there]], short of the whole build-up.
 
-Each "if" is genuinely uncertain. The transactional interpretation is contested (see the Maudlin debate above). The claim that consciousness interfaces with quantum transactions is speculative. The conjunction—TI is correct *and* consciousness participates in handshakes *and* this dissolves the timing puzzle—remains an open question, not an established result.
+Each "if" is genuinely uncertain. The conjunction—TI is correct *and* consciousness participates in handshakes *and* this dissolves the timing puzzle—remains an open question, not an established result.
 
-Retrocausality is also not the only route to dissolving the Libet problem. The Schurger neural-noise reinterpretation and classical models of temporally extended decision-making offer resolutions that require less interpretational commitment. Retrocausality provides the most radical dissolution; the alternatives chip away at the premises.
-
-The [[quantum-indeterminacy-free-will|systematic treatment of quantum indeterminacy and free will]] develops this in detail.
+Retrocausality is also not the only route to dissolving the Libet problem. The Schurger neural-noise reinterpretation and classical models of temporally extended decision-making offer resolutions that require less interpretational commitment. They question the puzzle's premises; retrocausality grants them and revises the order of causation.
 
 ### The Atemporal Selection Model
 
-If the transactional interpretation is correct—including a satisfactory response to Maudlin's contingent absorber challenge—and if consciousness operates at the level of the quantum handshake, then asking "when does consciousness make the decision?" may be the wrong question. The decision isn't made *at* a time; it determines *which* times become real. This is [[atemporal-causation|atemporal causation]]—causation that operates outside temporal sequence entirely, determining which history becomes actual rather than flowing from earlier events to later ones. See [[collapse-and-time]] for the implications. Both premises are contested; the package is coherent but speculative.
+If the transactional interpretation is correct—including a satisfactory response to Maudlin's contingent absorber challenge—and if consciousness operates at the level of the quantum handshake, then asking "when does consciousness make the decision?" may be the wrong question. The decision isn't made *at* a time; it determines *which* times become real. This is [[atemporal-causation|atemporal causation]]—causation that operates outside temporal sequence entirely, determining which history becomes actual rather than flowing from earlier events to later ones. See [[collapse-and-time]] for the implications.
 
 ### Addressing Objections
 
 **Can we change history?** No—retrocausality doesn't imply altering established facts. The handshake creates a consistent transaction; the retrocausal influence is part of how the one real history came to be.
 
-**Isn't this unfalsifiable?** Copenhagen, Many-Worlds, and Bohmian mechanics make identical predictions for currently testable scenarios. (Objective-collapse families—GRW, CSL, Penrose—are the exception: they make predictions that differ from standard quantum mechanics and are the target of active experimental tests, which is consistent with the Map's own modified growing block invoking objective collapse.) Among the empirically equivalent interpretations, the question is which makes best sense of what we observe. This cuts both ways: retrocausality cannot be empirically established, but neither can it be empirically refuted by appealing to interpretations that deny it.
+**Isn't this unfalsifiable?** Copenhagen, Many-Worlds, and Bohmian mechanics make identical predictions for currently testable scenarios. (Objective-collapse families—GRW, CSL, Penrose—are the exception: they make predictions that differ from standard quantum mechanics and are the target of active experimental tests, which is consistent with the Map's own modified growing block invoking objective collapse.) Among the empirically equivalent interpretations, the question is which makes best sense of what we observe. That no experiment counts against retrocausality in particular is no credit to it: it borrows its predictions from standard quantum mechanics.
 
-**Why consciousness specifically?** The claim isn't that consciousness *adds* retrocausal powers but that physics already includes retrocausality, and consciousness operates at the level where this matters.
+**Why consciousness specifically?** On this proposal consciousness adds no retrocausal powers. If TI is right, physics already includes retrocausality, and consciousness would operate at the level where it matters.
 
 ## Connection to Quantum Consciousness Mechanisms
 
-Retrocausality complements [[forward-in-time-conscious-selection|non-retrocausal quantum consciousness mechanisms]] like Orch OR and Stapp's quantum Zeno. These explain *where* consciousness interfaces with quantum processes; retrocausality explains *how* the temporal ordering puzzle dissolves. Both benefit because consciousness need not "speed up" to precede neural preparation—the collapse and its preparation form an atemporal transaction.
+Retrocausality can be paired with mechanisms such as Orch OR and Stapp's quantum Zeno, which propose *where* consciousness meets quantum processes. The pairing has a cost. On Stapp's account the timing of the observations does the work, and each is answered by a collapse, so a transactional version would be a different theory, and none has been worked out (see [[time-symmetric-physics]]).
 
 ### Motor Selection: A Suggestive Parallel
 
 [[motor-selection|Motor control research]] offers a parallel. Motor commitment (~280ms before movement onset, in monkeys) and attentional deployment (hundreds of milliseconds after a cue in humans, with [[structure-of-attention|willed deployment lagging instructed]]) both fall in the hundreds-of-milliseconds range, but on different clocks, so they do not match; the frontal-theta contrast is also measured for attention only. The parallel is suggestive, not independent corroboration.
 
-The Libet challenge to motor control has also weakened: Sjöberg (2024) argued that neurosurgical resection of the supplementary motor area—where readiness potentials originate—does not permanently impair voluntary action, suggesting the readiness potential reflects preparation for execution rather than the decision itself.
+The Libet challenge to motor control has also weakened: Sjöberg (2024) reports that patients whose supplementary motor area (the usual source of the readiness potential) had been resected had temporary difficulty initiating movement, yet all described making "100% effort". Sjöberg concludes that executing decisions was impaired, not making them. That weakens an objection; it supports neither conscious causation nor retrocausality.
 
 ## The Decoherence Challenge
 
-How do retrocausal influences propagate through systems that have undergone [[decoherence]]? This is a serious open challenge that the Map takes seriously rather than dismissing. Three considerations bear on it:
+How do retrocausal influences propagate through systems that have undergone [[decoherence]]? This is a serious open challenge. Three considerations bear on it:
 
-(1) **The measurement problem persists after decoherence.** Decoherence selects preferred bases—which *kind* of outcome becomes possible—but does not explain why one particular outcome occurs rather than another. Something must select the actual outcome. Retrocausality offers a candidate for this selection that operates at the point of measurement, not during the coherence period. The transaction requires boundary conditions at both temporal ends, not sustained superposition.
+(1) **The measurement problem persists after decoherence.** Decoherence selects preferred bases—which *kind* of outcome becomes possible—but does not explain why one particular outcome occurs rather than another. It may be that nothing settles which. Retrocausality offers a candidate for what does, operating at the point of measurement, not during the coherence period. The transaction requires boundary conditions at both temporal ends, not sustained superposition.
 
 (2) **Decoherence timescales are empirically contested.** Tegmark (2000) calculated coherence times of 10⁻¹³ seconds for neural microtubules, but Hagan, Hameroff, and Tuszynski (2002) challenged his model parameters, obtaining estimates of 10⁻⁵ to 10⁻⁴ seconds—eight or more orders of magnitude longer. Hagan cannot be cited as a closed rebuttal, however: Reimers et al. (2009) and McKemmish et al. (2009) re-derived the recalibration and found its parameter assumptions either rely on dielectric properties of microtubules that are not empirically established or specify regimes microtubules do not occupy in living tissue. The dispute is live rather than settled, and no experiment has directly measured coherence times in living neural tissue. See [[decoherence|the decoherence article]] for full analysis of the Tegmark-Hameroff-Reimers-McKemmish debate and recent experimental developments.
 
 (3) **Biological quantum effects indicate that evolution can exploit coherence.** On the leading but unsettled model, [[radical-pair-magnetoreception|avian magnetoreception]] needs radical-pair spin coherence lasting microseconds in warm biological systems. The avian compass radical pair's spin-coherence lifetime has not been measured; broadband radiofrequency experiments on migratory birds suggest roughly 2–10 µs (Kobylkov et al. 2019), two to three orders of magnitude below the millisecond timescales of neural signalling, and the older "at least tens of microseconds" (Gauger et al. 2011) depends on a single-frequency result that has not replicated. If evolution can harness quantum effects for navigation, the categorical claim that warm biology excludes quantum effects is empirically false—though whether neural systems exploit similar mechanisms remains an open question.
 
-The transactional picture adds a subtlety: the handshake is atemporal. Decoherence establishes which basis states are available; retrocausality determines which becomes actual. But this framework depends on the transactional interpretation being correct, and the decoherence challenge applies to any quantum consciousness mechanism that retrocausality is paired with.
+The transactional picture adds a subtlety: the handshake is atemporal. Decoherence establishes which basis states are available; the completed transaction fixes which becomes actual. But this framework depends on the transactional interpretation being correct, and the decoherence challenge applies to any quantum consciousness mechanism that retrocausality is paired with.
 
 ## The Illusionist Challenge
 
@@ -122,9 +120,9 @@ The transactional picture adds a subtlety: the handshake is atemporal. Decoheren
 
 ## Contemplative Evidence
 
-[[witness-consciousness|Meditation traditions]] report experiences bearing on retrocausality. Advanced meditators describe awareness standing "outside" temporal flow, observing rather than being carried along. This is consonant with the atemporal selection model—the witness doesn't experience itself as "before" or "after" its objects—though the report is evidence about the report, not independent confirmation of the model's metaphysics.
+[[witness-consciousness|Meditation traditions]] report experiences sometimes set beside retrocausality. Advanced meditators describe awareness standing "outside" temporal flow, observing rather than being carried along. This is consonant with the atemporal selection model—the witness doesn't experience itself as "before" or "after" its objects—though the report is evidence about the report, not independent confirmation of the model's metaphysics.
 
-The phenomenology of decision also supports retrocausality: deliberation involves weighing options, then one option "crystallizing" into actuality. This crystallization feels like genuine selection, not passive observation. Retrocausality vindicates this—the selection *is* genuine, determining the entire transaction including its temporal preparation. The [[temporal-consciousness|temporal phenomenology of quantum selection]] develops this point, arguing that the felt openness of deliberation (protention) and the fixedness of what has been decided (retention) are the experiential signatures of uncollapsed and collapsed quantum states.
+The phenomenology of decision does not favour retrocausality. We weigh options until one "crystallizes", and the process feels directed at the future; nothing in it feels like influence on the past. The [[temporal-consciousness|temporal phenomenology of quantum selection]] makes a separate and speculative proposal, that the felt openness of deliberation (protention) and the fixedness of what has been decided (retention) are the experiential signatures of uncollapsed and collapsed quantum states.
 
 ## Time Ontology and Retrocausality
 
@@ -132,38 +130,35 @@ The transactional interpretation requires confirmation waves from the future—b
 
 The Map's [[time-collapse-and-agency|temporal framework]] proposes a **modified growing block**: retrocausality operates within time-symmetric physics *before* collapse establishes temporal direction. The "future" participating in transactions is the space of quantum possibilities, not ontologically existing future facts. Collapse—including consciousness-mediated selection—determines which possibilities become the single actual history.
 
+This has a price. If the future does not exist, [[collapse-and-time|nothing there can send an influence back]], so the Map cannot take a fixed final boundary literally. What remains is constraint by possible absorbers, on Kastner's contested account.
+
 ## Presentiment Research
 
 Separate from physics-based retrocausality, parapsychological "presentiment" research claims physiological responses precede randomly selected future stimuli. Meta-analyses report small effects, but skeptics cite replication failures, Bayesian reanalysis showing weak evidence, and biological implausibility. See [[presentiment-and-retrocausality]] for a detailed treatment distinguishing the two lines of inquiry.
 
-The Map grounds retrocausality in physics—the transactional interpretation, Wheeler's delayed-choice, time-symmetric equations—not parapsychology. The mechanism gap matters: neural quantum selection involves quantum events at synapses and ion channels, plausibly interfacing with measurement. Presentiment would require amplifying retrocausality to coordinated responses across millions of cells anticipating external events—a qualitatively larger gap. Even if presentiment were genuine, it concerns *unconscious* anticipation, not *conscious* selection. The Map acknowledges this research as contested while maintaining its physics-based commitments.
+The Map grounds retrocausality in physics—the transactional interpretation, Wheeler's delayed-choice, time-symmetric equations—not parapsychology. The mechanism gap matters: neural quantum selection involves quantum events at synapses and ion channels, plausibly interfacing with measurement. Presentiment would require amplifying retrocausality to coordinated responses across millions of cells anticipating external events—a qualitatively larger gap. Even if presentiment were genuine, it concerns *unconscious* anticipation, not *conscious* selection.
 
 ## What Would Challenge This View?
 
 The hypothesis would face serious challenge from: (1) experimental falsification distinguishing retrocausal from non-retrocausal interpretations; (2) success of the illusionist program explaining consciousness without genuine selection; (3) alternative Libet resolutions (like Schurger's neural noise interpretation) eliminating the timing puzzle; (4) discovery that consciousness operates entirely through classical computation; or (5) incoherence of the modified growing block time ontology.
 
-None of these currently succeeds, but they mark conditions under which the framework would fail.
+None of these is established, but they mark conditions under which the framework would fail.
 
 ## Relation to Site Perspective
 
 Retrocausality connects to all five tenets:
 
-**[[tenets#^dualism|Dualism]]**: If consciousness is irreducible to physical processes, its relationship to those processes requires explanation. Retrocausality shows how consciousness can causally influence neural activity even when that activity precedes conscious awareness in the linear temporal sequence. The dualist commitment that consciousness is something over and above the brain gains coherence when the temporal relationship between them is understood retrocausally.
+**[[tenets#^dualism|Dualism]]**: Retrocausality says nothing about whether consciousness is irreducible; the Map takes that from its tenet. On a retrocausal interpretation, an irreducible consciousness could influence neural activity that precedes awareness, which answers one objection to dualist interaction.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Retrocausality operates specifically at the quantum level—at measurement events where indeterminacy resolves into definite outcomes. The tenet's minimality is empirical constraint, not simplicity: no detectable energy injection, Born-statistics violation or conservation-law violation. Selecting a whole history, prior neural states included, is a large-scope reading, admissible only if it meets those constraints. Consciousness doesn't add exotic causal powers; on TI, it participates in quantum processes that already have retrocausal structure.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Retrocausality operates specifically at the quantum level—at measurement events where indeterminacy resolves into definite outcomes. The tenet's minimality is empirical constraint, not simplicity: no detectable energy injection, Born-statistics violation or conservation-law violation. Selecting a whole history, prior neural states included, is a large-scope reading, admissible only if it meets those constraints. On TI, consciousness would participate in quantum processes that already have retrocausal structure.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Retrocausality is most directly relevant here. The Libet experiments seemed to threaten bidirectional interaction by showing neural activity precedes conscious awareness. Retrocausality would dissolve this threat—if the retrocausal interpretation is correct. Consciousness can genuinely select outcomes even when its awareness appears "after" the neural preparation—because temporal precedence doesn't establish causal priority when effects can precede causes. The brain presents options—improper-mixture components awaiting actualisation, not already-definite alternatives; consciousness selects; the selection determines which neural history becomes actual, including the apparent "preparation."
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Retrocausality is most directly relevant here. The Libet experiments seemed to threaten bidirectional interaction by showing neural activity precedes conscious awareness. If a retrocausal interpretation is correct, consciousness could select outcomes even when awareness comes after the neural preparation. The brain presents options—improper-mixture components awaiting actualisation, not already-definite alternatives—and the selection helps determine which neural history becomes actual. The tenet's two directions are mind to matter and matter to mind, so retrocausality does not explain how a non-physical mind affects matter.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: Retrocausality supports single-outcome interpretations. The transactional interpretation produces one actual history, not branching worlds. The handshake between offer and confirmation waves determines which outcome becomes real; there are no equally real alternatives persisting in parallel. This connects to [[haecceity]]: the selected history is *this* history, with haecceitistic identity branch-egalitarian models cannot capture. You don't merely find yourself in one branch—you *are* one history, selected through the atemporal transaction. The point does not reach first-personally centred variants, which build the privileged present into the ontology; against those the Map's ground is the separate rejection of modal realism rather than the indexical objection ([[positions/individuation-and-subjecthood|P-I5]]).
+**[[tenets#^no-many-worlds|No Many Worlds]]**: Retrocausality as such does not decide this. The two-state vector formalism is neutral, and Aharonov and Vaidman (2007) say it "fits very well into the many-worlds interpretation". The transactional interpretation does suit the tenet: it produces one actual history, not branching worlds. The handshake between offer and confirmation waves determines which outcome becomes real; there are no equally real alternatives persisting in parallel. This connects to [[haecceity]]: the selected history is *this* history, with haecceitistic identity branch-egalitarian models cannot capture. You don't merely find yourself in one branch—you *are* one history, selected through the atemporal transaction. The point does not reach first-personally centred variants, which build the privileged present into the ontology; against those the Map's ground is the separate rejection of modal realism rather than the indexical objection ([[positions/individuation-and-subjecthood|P-I5]]).
 
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Retrocausality seems exotic from a classical perspective—backward causation offends common-sense intuitions about time. But quantum mechanics already challenged classical intuitions fundamentally. Time-symmetric physics is no more ontologically extravagant than time-asymmetric physics; it just seems unfamiliar. The appearance of simplicity that classical temporal ordering provides may reflect our cognitive limitations, not reality's structure. Occam's Razor cannot adjudicate between interpretations that make identical predictions; and the familiar might not be simpler, only more comfortable.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Retrocausality seems exotic from a classical perspective—backward causation offends common-sense intuitions about time. But intuition is a poor guide to quantum physics. Forward-only causation may look simpler because it is familiar, and retrocausality may look simpler because it adds no causal arrow to nearly symmetric laws. The tenet bars deciding by simplicity for either.
 
-This doesn't prove the tenets are correct. It shows that a coherent physical picture exists in which:
-- Consciousness causally influences the brain
-- Neural activity can precede conscious awareness
-- These two facts are fully compatible
-
-The Libet experiments don't refute conscious causation—provided one accepts an interpretation of physics that includes retrocausality. On standard interpretations that deny backward causation, the temporal ordering remains problematic. The Map's position is that retrocausal interpretations are sufficiently well-developed and physically motivated that the Libet objection is not decisive. Whether retrocausality is actually true remains an open question in physics; the point is that a coherent option exists under which conscious causation survives Libet intact.
+None of this supports the tenets. The Map holds that the Libet experiments do not refute conscious causation, and its main grounds need no retrocausality: it is doubtful that the readiness potential is a decision, and selection after decoherence runs forward in time. Retrocausality is a further reply, open to anyone who accepts a minority interpretation of physics and an answer to Maudlin. Whether it is true remains an open question.
 
 ## Further Reading
 
@@ -180,6 +175,7 @@ The Libet experiments don't refute conscious causation—provided one accepts an
 
 ## References
 
+1. Aharonov, Y., & Vaidman, L. (2007). The two-state vector formalism: An updated review. In J. G. Muga, R. Sala Mayato, & Í. L. Egusquiza (Eds.), *Time in Quantum Mechanics* (Lecture Notes in Physics 734, pp. 399-447). Springer. arXiv:quant-ph/0105101
 1. Cramer, J. G. (1986). The transactional interpretation of quantum mechanics. *Reviews of Modern Physics*, 58(3), 647.
 1. Gauger, E. M., Rieper, E., Morton, J. J. L., Benjamin, S. C., & Vedral, V. (2011). Sustained quantum coherence and entanglement in the avian compass. *Physical Review Letters*, 106(4), 040503. https://doi.org/10.1103/PhysRevLett.106.040503
 1. Hagan, S., Hameroff, S. R., & Tuszynski, J. A. (2002). Quantum computation in brain microtubules: Decoherence and biological feasibility. *Physical Review E*, 65(6), 061901.

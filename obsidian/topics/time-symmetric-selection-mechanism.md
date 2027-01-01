@@ -2,9 +2,9 @@
 title: "Time-Symmetric Selection Mechanism"
 description: "Consciousness selects quantum outcomes atemporally via transactional interpretation and TSVF. One candidate response to the Libet timing puzzle, locating selection outside temporal sequence."
 created: 2026-02-01
-modified: 2026-12-30
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-12-30T18:52:08+00:00
+ai_modified: 2027-01-01T07:37:46+00:00
 draft: false
 anchoring_audit_exempt: true  # 2026-09-28 verified false-high vs retrocausality: 0 strong-assertion hits (anchor has 3); calibrates STRUCTURALLY — Schurger deflation section ("must coexist with it rather than claim to have refuted it"), Maudlin/Kastner impasse, TSVF "the Map's addition to the formalism rather than a result the mathematics forces", Phenomenological Fit "illustrative, not discriminating", Empirical Access "None of these is a test" / "speculative, with empirical commitments not yet specified beyond Born preservation", Dualism paragraph "framework-boundary disagreement ... noted rather than settled", Transaction's Scope "the physics doesn't settle this". Lexical hedge-counter blind to all of it.
 topics:
@@ -77,7 +77,7 @@ The formalism stops short of retrocausality, and the distinction matters here. T
 
 Three claims are in play:
 
-1. Fundamental physics is time-symmetric—the apparent arrow emerges, doesn't govern
+1. Dynamical laws are (nearly) time-symmetric—the apparent arrow emerges, doesn't govern
 2. Measurement outcomes depend on future boundary conditions, not just past states
 3. "Collapse" is constraint satisfaction across time, not a moment when superposition ends
 
@@ -128,12 +128,12 @@ The atemporal model coheres with the phenomenology of decision. This fit is illu
 
 ## Integration with Quantum Zeno
 
-Henry Stapp's [[quantum-consciousness#Quantum Zeno Effect (Stapp)|quantum Zeno mechanism]] proposes that mental attention acts as repeated observation, holding neural patterns stable through the Zeno effect. The Zeno mechanism is compatible with both selection pathways:
+Henry Stapp's [[quantum-consciousness#Quantum Zeno Effect (Stapp)|quantum Zeno mechanism]] proposes that mental attention acts as repeated observation, holding neural patterns stable through the Zeno effect. The Zeno mechanism has been placed on both selection pathways:
 
 - On the **time-symmetric** pathway (this article): Zeno describes *how* consciousness interfaces with quantum processes at each observation event, while time-symmetry explains *when* this operates—atemporally, determining which patterns become actual across time.
 - On the **[[forward-in-time-conscious-selection|non-retrocausal]]** pathway: Zeno operates forward in time, with consciousness holding desired neural patterns through rapid observation at the moment of collapse. No backward causation is needed (see also [[consciousness-selecting-neural-patterns#Forward-in-Time vs. Retrocausal Selection|the selection-mechanism discussion]]).
 
-The Zeno mechanism itself is temporally neutral: what differs between the pathways is the temporal structure of the selection, not the observation interface.
+On Stapp's account the timing of observations does the work, so the time-symmetric pathway needs a different theory, and none has been worked out.
 
 ### The Decoherence Challenge
 

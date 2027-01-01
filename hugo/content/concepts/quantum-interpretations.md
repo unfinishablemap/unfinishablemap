@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-17
-ai_modified: 2026-12-30 17:13:09+00:00
+ai_modified: 2027-01-01 07:37:46+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -24,7 +24,7 @@ concepts:
 - '[[probability-problem-in-many-worlds]]'
 - '[[quantum-completeness]]'
 created: 2026-01-17
-date: &id001 2026-12-30
+date: &id001 2027-01-01
 description: Survey of quantum interpretations and their consciousness implications.
   Why the Map declines Many-Worlds and Bohmian mechanics, and keeps time-symmetric
   readings as a fallback.
@@ -32,7 +32,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 23:27:42+00:00
-lastmod: 2026-12-30 17:13:09+00:00
+lastmod: 2027-01-01 07:37:46+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -154,7 +154,7 @@ The Map's actual quarrel is narrower. Quasi-phenomenal reconstruction leaves the
 
 ## Process Philosophy Perspective
 
-Whitehead's "actual occasions"—events with physical poles (receiving data) and mental poles (contributing novelty)—map onto quantum events: the wave function encodes possibilities, collapse represents selection. The criterion is whether the mental pole does explanatory work. MWI eliminates it (no selection, only branching); Bohmian mechanics makes it epiphenomenal (positions predetermined); time-symmetric interpretations make it efficacious. Novelty requires selection and experience requires definiteness—conditions collapse interpretations satisfy and MWI and Bohmian mechanics each fail.
+Whitehead's "actual occasions"—events with physical poles (receiving data) and mental poles (contributing novelty)—map onto quantum events: the wave function encodes possibilities, collapse represents selection. The criterion is whether the mental pole does explanatory work. MWI eliminates it (no selection, only branching); Bohmian mechanics makes it epiphenomenal (positions predetermined); a transactional reading leaves it a possible role, though Cramer's interpretation gives it none. Novelty requires selection and experience requires definiteness—conditions collapse interpretations satisfy and MWI and Bohmian mechanics each fail.
 
 ## Contemplative Evidence
 

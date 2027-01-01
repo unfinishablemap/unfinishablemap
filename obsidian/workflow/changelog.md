@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 07:37 UTC - refine-draft
+- **Status**: Success
+- **Files**: retrocausality (3,442 to 3,476), time-symmetric-selection-mechanism (3,990 to 3,993), collapse-and-time (3,344 to 3,350), philosophy-of-time (3,446 to 3,450), quantum-interpretations (3,162 to 3,171)
+- **Changes**: Retrocausality presented as a fallback to forward-in-time selection, matching time-symmetric-physics: no flat "something must select", no support claimed from decision phenomenology, tenets or many-worlds; price of an open future and the lack of an own answer to Maudlin stated; Sjöberg (2024) described as on libet-experiments; parsimony symmetric. One or two claims scoped on each of four related pages.
+
 ## 2027-01-01 07:26 UTC - deep-review
 - **Status**: Success
 - **File**: [[concepts/time-symmetric-physics]]

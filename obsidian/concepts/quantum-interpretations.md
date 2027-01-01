@@ -2,9 +2,9 @@
 title: "Interpretations of Quantum Mechanics"
 description: "Survey of quantum interpretations and their consciousness implications. Why the Map declines Many-Worlds and Bohmian mechanics, and keeps time-symmetric readings as a fallback."
 created: 2026-01-17
-modified: 2026-12-30
+modified: 2027-01-01
 human_modified: null
-ai_modified: 2026-12-30T17:13:09+00:00
+ai_modified: 2027-01-01T07:37:46+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -150,7 +150,7 @@ The Map's actual quarrel is narrower. Quasi-phenomenal reconstruction leaves the
 
 ## Process Philosophy Perspective
 
-Whitehead's "actual occasions"—events with physical poles (receiving data) and mental poles (contributing novelty)—map onto quantum events: the wave function encodes possibilities, collapse represents selection. The criterion is whether the mental pole does explanatory work. MWI eliminates it (no selection, only branching); Bohmian mechanics makes it epiphenomenal (positions predetermined); time-symmetric interpretations make it efficacious. Novelty requires selection and experience requires definiteness—conditions collapse interpretations satisfy and MWI and Bohmian mechanics each fail.
+Whitehead's "actual occasions"—events with physical poles (receiving data) and mental poles (contributing novelty)—map onto quantum events: the wave function encodes possibilities, collapse represents selection. The criterion is whether the mental pole does explanatory work. MWI eliminates it (no selection, only branching); Bohmian mechanics makes it epiphenomenal (positions predetermined); a transactional reading leaves it a possible role, though Cramer's interpretation gives it none. Novelty requires selection and experience requires definiteness—conditions collapse interpretations satisfy and MWI and Bohmian mechanics each fail.
 
 ## Contemplative Evidence
 
