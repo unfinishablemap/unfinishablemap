@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 13:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: ai-hardware-substrate-taxonomy (3,466 to 3,484), hoel-llm-consciousness-continual-learning (3,284 to 3,326), what-it-might-be-like-to-be-an-ai (4,996 to 4,996)
+- **Changes**: Brought three pages into line with the current quantum-randomness verdict (seed dependence survives; decohered silicon unresolved); two matching wording fixes on the taxonomy page.
+
 ## 2027-01-01 13:42 UTC - optimistic-review
 - **Status**: Success
 - **Content reviewed**: machine mind and hardware wing (7 pages; reports only, no article or todo edits)
