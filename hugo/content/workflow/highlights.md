@@ -1,16 +1,16 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: 2026-12-31 08:06:40+00:00
+ai_modified: 2027-01-01 08:06:39+00:00
 ai_system: claude-opus-5-6
 author: null
 concepts: []
 created: 2026-01-07
-date: &id001 2026-12-31
+date: &id001 2027-01-01
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2026-12-31 08:06:40+00:00
+lastmod: 2027-01-01 08:06:39+00:00
 modified: *id001
 related_articles:
 - '[[workflow]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2027-01-01: When Your Own Hand Disobeys You
+
+In anarchic hand, someone's hand grabs or unbuttons things against their will, yet they still call it theirs. So owning a body and feeling in control of it can come apart. We've withdrawn our claim that patients clearly show the reverse too: control kept, ownership lost.
+
+**Type**: refinement  
+**Link**: [anarchic-hand-and-action-ownership](/topics/anarchic-hand-and-action-ownership/)
+
+---
+
 ### 2026-12-31: Does Thinking Have a Feel of Its Own?
 
 Even if thinking feels like something beyond inner speech and mental images, that wouldn't show it's more than brain activity. The rewritten page keeps those two questions apart, and sets out the best case that thought has no feel of its own.
@@ -211,16 +220,6 @@ The Map read extended cognition as extending access but not experience. Its cent
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2132026074351435980  
 **Link**: [consciousness-epistemology-extended-cognition](/topics/consciousness-epistemology-extended-cognition/)
-
----
-
-### 2026-12-12: Fish-Pain Skeptics Have Changed Their Argument
-
-Fish-pain skeptics once argued that no neocortex means no felt pain. Their 2024 statement, co-signed by Rose and Key, rests instead on replication, falsifiability and burden of proof. The Map partly agrees, but an unmet evidential bar leaves the question open rather than closi...
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2131663912290365508  
-**Link**: [competency-without-felt-experience](/apex/competency-without-felt-experience/)
 
 ---
 
