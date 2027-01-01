@@ -2,9 +2,9 @@
 title: "Contemplative Practice as Philosophical Evidence"
 description: "Cross-traditional contemplative evidence presses reductive materialism, adds a cost to epiphenomenalism, and offers qualified support for dualism over non-reductive physicalism."
 created: 2026-01-27
-modified: 2026-03-09
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-12-27T18:56:55+00:00
+ai_modified: 2027-01-01T09:37:02+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -122,7 +122,7 @@ A fourth divergence calibrates how much the convergence argument can carry: [[af
 
 This pattern — agreement on phenomenological structure, disagreement on metaphysical interpretation — is itself evidentially significant. Contemplative practice corroborates structural claims more reliably than metaphysical ones.
 
-A further complication: several convergent findings overlap phenomenologically with [[contemplative-pathology-and-interface-malfunction|pathological conditions]] (depersonalisation, temporal fragmentation, involuntary witness states). This overlap actually strengthens the structural claims — both healthy practice and pathological disruption reveal the same interface components from different directions, confirming genuine architectural features. The [[clinical-phenomenology-and-altered-experience|clinical phenomenology framework]] develops this convergence systematically.
+A further complication: several convergent findings overlap phenomenologically with [[contemplative-pathology-and-interface-malfunction|pathological conditions]] (depersonalisation, temporal fragmentation, involuntary witness states). The overlap fits the structural claims, since practice and its difficulties seem to touch the same components, but a production account predicts it too. The [[clinical-phenomenology-and-altered-experience|clinical phenomenology framework]] develops this convergence systematically.
 
 The five findings are a curated selection, not an exhaustive survey, and the convergence claim applies specifically to *structural* findings — phenomenological features discoverable through disciplined practice — rather than to contemplative findings generally. A critic could curate a different set emphasising divergent results (the status of the observer, the nature of cessation, whether attention is unitary or composite), and those divergences are genuine. The argument's force depends on the structural/interpretive distinction holding: if the "convergent" findings are already shaped by interpretive frameworks, the selection is circular. The argument is correspondingly weakest where the selection could be biased toward confirming theoretical expectations. See [[epistemology-of-convergence-arguments]] and [[the-convergence-argument-for-dualism]] for broader treatment of when convergence constitutes genuine evidence and when it reflects selection artefacts.
 

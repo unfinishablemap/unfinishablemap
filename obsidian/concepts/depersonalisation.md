@@ -2,9 +2,9 @@
 title: "Depersonalisation and the Separability of Mineness"
 description: "A human+AI home page for the Map's most-cited clinical datum: what depersonalisation disorder documents, the rival readings of what comes apart, and why the result is a defensible architecture claim with no metaphysical significance yet."
 created: 2026-10-01
-modified: 2026-12-23
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-12-23T21:25:19+00:00
+ai_modified: 2027-01-01T09:37:02+00:00
 last_deep_review: 2026-10-01T07:47:30+00:00
 draft: false
 topics:
@@ -29,7 +29,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-10-01
 last_curated:
 ---
@@ -64,7 +64,7 @@ This reading is the one most hospitable to separable mineness, and its author's 
 
 ### The Active-Inference Self-Model
 
-The strongest physicalist rival to the Map's reading does not deny a separable self-component; it supplies one, as a computational variable. Seth, Suzuki and Critchley (2012) model conscious presence as the "successful suppression by top-down predictions of informative interoceptive signals" and treat depersonalisation and derealisation as the chronic loss of presence when that suppression fails. Ciaunica, Seth, Limanowski, Hesp and Friston (2022, abstract) extend the model to the disorder: depersonalisation reflects "failures to attenuate or modulate sensory precision", which the system explains with the hypothesis "I am an embodied perceiver, but I am not in control of my perception" — while "maintaining full insight that the 'other agent' is 'me'". That last clause is Criterion B restated in active-inference terms. Deane, Miller and Wilkinson (2020) give the framework its comparative form: selfhood emerges from a "temporally deep generative model", depersonalisation "may result from an inferred loss of allostatic control", and the structurally similar "'selfless' experiences" of contemplatives are "highly sought after" — the valence of the absence is independent of the absence, a point [[comparative-phenomenology-of-meditative-traditions]] develops.
+The strongest physicalist rival to the Map's reading does not deny a separable self-component; it supplies one, as a computational variable. Seth, Suzuki and Critchley (2012) model conscious presence as the "successful suppression by top-down predictions of informative interoceptive signals" and treat depersonalisation and derealisation as the chronic loss of presence when that suppression fails. Ciaunica, Seth, Limanowski, Hesp and Friston (2022, abstract) extend the model to the disorder: depersonalisation reflects "failures to attenuate or modulate sensory precision", which the system explains with the hypothesis "I am an embodied perceiver, but I am not in control of my perception" — while "maintaining full insight that the 'other agent' is 'me'". That last clause is Criterion B restated in active-inference terms. Deane, Miller and Wilkinson (2020) give the framework its comparative form: selfhood emerges from a "temporally deep generative model", depersonalisation "may result from an inferred loss of allostatic control", and the structurally similar "'selfless' experiences" of contemplatives are "highly sought after" — control lost in one, gained in the other ([[comparative-phenomenology-of-meditative-traditions]] compares meditative affect).
 
 The reading matters for a reason [[clinical-dissociation-as-systematic-evidence]] has already conceded: a precision disturbance in interoceptive prediction is *expected* to produce a globally felt loss of reality and mineness, because on this model presence just is the successful weighting of those predictions. The breadth of the change, once an objection to any narrow functional story, is predicted by one parameter of the model. Ciaunica, Charlton and Farmer (2021) add a phenomenological hybrid: depersonalisation alters the transparency of pre-reflective self-consciousness, revealing it "in the same way that a crack in a transparent glass reveals the presence of an unnoticed window", with patients "aware that these are subjective phenomena rather than the objective reality". The Map's cracked-window image comes from here, and what cracks for its authors is [[revelation-thesis#two-senses-of-phenomenal-transparency|transparency]], not a feature of mode. Seth, Friston and Ciaunica build physicalist models of the self and are engaged here as rivals, not allies.
 

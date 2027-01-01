@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-27
-ai_modified: 2026-12-27 18:56:55+00:00
+ai_modified: 2027-01-01 09:37:02+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -26,7 +26,7 @@ concepts:
 - '[[methodological-pluralism]]'
 - '[[phenomenological-evidence]]'
 created: 2026-01-27
-date: &id001 2026-03-09
+date: &id001 2027-01-01
 description: Cross-traditional contemplative evidence presses reductive materialism,
   adds a cost to epiphenomenalism, and offers qualified support for dualism over non-reductive
   physicalism.
@@ -34,7 +34,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-31 13:20:00+00:00
-lastmod: 2026-12-27 18:56:55+00:00
+lastmod: 2027-01-01 09:37:02+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -126,7 +126,7 @@ A fourth divergence calibrates how much the convergence argument can carry: [aff
 
 This pattern — agreement on phenomenological structure, disagreement on metaphysical interpretation — is itself evidentially significant. Contemplative practice corroborates structural claims more reliably than metaphysical ones.
 
-A further complication: several convergent findings overlap phenomenologically with [pathological conditions](/topics/contemplative-pathology-and-interface-malfunction/) (depersonalisation, temporal fragmentation, involuntary witness states). This overlap actually strengthens the structural claims — both healthy practice and pathological disruption reveal the same interface components from different directions, confirming genuine architectural features. The [clinical phenomenology framework](/topics/clinical-phenomenology-and-altered-experience/) develops this convergence systematically.
+A further complication: several convergent findings overlap phenomenologically with [pathological conditions](/topics/contemplative-pathology-and-interface-malfunction/) (depersonalisation, temporal fragmentation, involuntary witness states). The overlap fits the structural claims, since practice and its difficulties seem to touch the same components, but a production account predicts it too. The [clinical phenomenology framework](/topics/clinical-phenomenology-and-altered-experience/) develops this convergence systematically.
 
 The five findings are a curated selection, not an exhaustive survey, and the convergence claim applies specifically to *structural* findings — phenomenological features discoverable through disciplined practice — rather than to contemplative findings generally. A critic could curate a different set emphasising divergent results (the status of the observer, the nature of cessation, whether attention is unitary or composite), and those divergences are genuine. The argument's force depends on the structural/interpretive distinction holding: if the "convergent" findings are already shaped by interpretive frameworks, the selection is circular. The argument is correspondingly weakest where the selection could be biased toward confirming theoretical expectations. See [epistemology-of-convergence-arguments](/topics/epistemology-of-convergence-arguments/) and [the-convergence-argument-for-dualism](/topics/the-convergence-argument-for-dualism/) for broader treatment of when convergence constitutes genuine evidence and when it reflects selection artefacts.
 

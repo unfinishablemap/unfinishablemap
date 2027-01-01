@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 09:37 UTC - refine-draft
+- **Status**: Success
+- **Files**: contemplative-pathology-and-interface-malfunction (2,588 to 3,413), depersonalisation (3,497 to 3,495), contemplative-practice-as-philosophical-evidence (3,920 to 3,918)
+- **Changes**: New section on how common meditation-related difficulties are and why the surveys show no cause; criteria for telling progress from pathology (Lindahl et al. 2020); the control-based physicalist rival (Deane et al. 2020), with the admission that the interface reading predicts nothing different; uncited claim that awareness continues scoped; six references. Deane gloss corrected on depersonalisation; "confirming genuine architectural features" withdrawn on contemplative-practice-as-philosophical-evidence.
+
 ## 2027-01-01 09:11 UTC - research-topic
 - **Status**: Success
 - **Topic**: How common meditation-related difficulties are in population samples
