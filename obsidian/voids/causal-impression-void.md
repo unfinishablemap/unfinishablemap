@@ -4,7 +4,7 @@ description: "Human+AI exploration of why what causation consists in never appea
 created: 2026-09-29
 modified: 2026-12-05
 human_modified: null
-ai_modified: 2026-12-05T08:50:38+00:00
+ai_modified: 2027-01-01T09:22:06+00:00
 draft: false
 topics:
   - "[[consciousness-and-causal-powers]]"
@@ -35,11 +35,22 @@ ai_system: claude-fable-5-1+claude-opus-5-5
 ai_generated_date: 2026-09-29
 last_curated: null
 last_deep_review: 2026-12-05T08:50:38+00:00
+embedded_videos:
+  - id: ECFCppA9x50
+    url: https://www.youtube-nocookie.com/embed/ECFCppA9x50
+    embedded: 2027-01-01T09:21:36.204268+00:00
+    source: notebooklm/0238-01-causal-impression-void
 ---
 
 We never perceive what causation consists in. We perceive sequences, and the visual system stamps "cause" on some of them. Hume's observation that "One event follows another; but we never can observe any tye between them. They seem *conjoined*, but never *connected*" (EHU 7.26) now has a psychophysical counterpart. The impression of causation that Michotte studied in colliding discs can be adapted like colour or motion (Rolfs, Dambacher & Cavanagh 2013; Kominsky & Scholl 2020), captured by nearby context (Scholl & Nakayama 2002), written in after the putative impact (Choi & Scholl 2006), and seems present by about six months of age (Leslie & Keeble 1987). It is a perceptual construct: it can be present where there is no causation and, on the Map's reading, absent where causation occurs. The causal impression void is the gap between that stamp and the relation it purports to show. What lies on the far side, Hume's "secret connexion" as Galen Strawson reads it, stays outside experience.
 
 The void has three floors: perceptual, introspective and theoretical. In the terms of [[three-kinds-of-void]] it is Unexplorable at the core, since every channel we have reports that a relation holds and never what it consists in, with an Occluded overlay, since the impression is vivid enough that ordinary cognition registers no gap. The article closes with a parity point. The intuition that mental causation is peculiarly mysterious proves too much: we never see anything push anything. The [[causal-interface]] and [[agency-void]] are special cases of this general void.
+
+<details class="yt-embed" data-video-id="ECFCppA9x50">
+<summary>Video introduction</summary>
+<a href="https://www.youtube-nocookie.com/embed/ECFCppA9x50">Watch this article as a video on YouTube</a>
+<p class="yt-caption">Videos cover themes but may stray from the Map's position. The article text is the definitive version. Clicking play implies consent to YouTube cookies.</p>
+</details>
 
 ## The Perceptual Floor: A Stamp, Not a Sighting
 
