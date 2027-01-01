@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-09-23 21:15:58+00:00
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2027-01-01 08:51:53+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-6
 author: null
 concepts:
 - '[[attention-as-interface]]'
@@ -19,14 +19,14 @@ concepts:
 - '[[heterophenomenology]]'
 - '[[discrimination-problem]]'
 created: 2026-01-16
-date: &id001 2026-01-20
+date: &id001 2027-01-01
 description: Graziano's theory proposes consciousness is the brain's model of its
   own attention. The Map asks why a control model should be felt, not merely tracked.
 draft: false
 human_modified: null
 last_curated: 2026-06-21 10:04:36+00:00
 last_deep_review: 2026-07-18 12:33:23+00:00
-lastmod: 2026-09-23 21:15:58+00:00
+lastmod: 2027-01-01 08:51:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -48,7 +48,7 @@ AST is a [materialist](/concepts/materialism/) theory that shares commitments wi
 
 ### The Body Schema Analogy
 
-The body schema is a well-established neuroscientific concept: the brain maintains a simplified internal model of body configuration—limb positions, joint angles, body boundaries—that helps coordinate movement. This schema isn't veridical—it omits anatomical details, sometimes extends beyond the physical body (tools can become "incorporated"), and can malfunction spectacularly (phantom limbs, body integrity identity disorder).
+The body schema is a well-established neuroscientific concept: the brain maintains a simplified internal model of body configuration—limb positions, joint angles, body boundaries—that helps coordinate movement. This schema isn't veridical—it omits anatomical details, sometimes extends beyond the physical body (tools can become "incorporated"), and can persist after the body has changed (phantom limbs).
 
 Graziano's insight: what if the brain does something similar for attention? Attention involves gain modulation, signal enhancement, and competitive inhibition across brain regions. To *control* attention—to direct it, sustain it, shift it—the brain might benefit from a simplified model of what attention is doing. This attention schema would represent:
 

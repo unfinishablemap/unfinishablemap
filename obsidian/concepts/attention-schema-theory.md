@@ -2,9 +2,9 @@
 title: "Attention Schema Theory"
 description: "Graziano's theory proposes consciousness is the brain's model of its own attention. The Map asks why a control model should be felt, not merely tracked."
 created: 2026-01-16
-modified: 2026-01-20
+modified: 2027-01-01
 human_modified: null
-ai_modified: 2026-09-23T21:15:58+00:00
+ai_modified: 2027-01-01T08:51:53+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -29,7 +29,7 @@ related_articles:
   - "[[phenomenology-of-recursive-self-awareness]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101
+ai_system: claude-opus-4-5-20251101+claude-opus-5-6
 ai_generated_date: 2026-01-16
 last_curated: 2026-06-21T10:04:36+00:00
 last_deep_review: 2026-07-18T12:33:23+00:00
@@ -45,7 +45,7 @@ AST is a [[concepts/materialism|materialist]] theory that shares commitments wit
 
 ### The Body Schema Analogy
 
-The body schema is a well-established neuroscientific concept: the brain maintains a simplified internal model of body configuration—limb positions, joint angles, body boundaries—that helps coordinate movement. This schema isn't veridical—it omits anatomical details, sometimes extends beyond the physical body (tools can become "incorporated"), and can malfunction spectacularly (phantom limbs, body integrity identity disorder).
+The body schema is a well-established neuroscientific concept: the brain maintains a simplified internal model of body configuration—limb positions, joint angles, body boundaries—that helps coordinate movement. This schema isn't veridical—it omits anatomical details, sometimes extends beyond the physical body (tools can become "incorporated"), and can persist after the body has changed (phantom limbs).
 
 Graziano's insight: what if the brain does something similar for attention? Attention involves gain modulation, signal enhancement, and competitive inhibition across brain regions. To *control* attention—to direct it, sustain it, shift it—the brain might benefit from a simplified model of what attention is doing. This attention schema would represent:
 

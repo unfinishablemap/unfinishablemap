@@ -2,9 +2,9 @@
 title: "Immunity to Error through Misidentification"
 description: "Why 'I feel pain' cannot mistake whose pain it is, why thought insertion arguably leaves that immunity standing, and why it gives the Map's posited subject no support."
 created: 2026-10-04
-modified: 2026-10-21
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-12-23T14:36:53+00:00
+ai_modified: 2027-01-01T08:51:53+00:00
 draft: false
 topics:
   - "[[kants-paralogisms-and-the-maps-subject]]"
@@ -25,7 +25,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-10-04
 last_curated:
 last_deep_review: 2026-10-04T12:01:23+00:00
@@ -53,7 +53,7 @@ Two cautions follow. IEM "is always relative, then, to the grounds on which a ju
 
 The Stanford Encyclopedia lists the actual cases proposed as counterexamples: thought insertion, alien limb, anarchic hand, "anonymous memory" and "anonymous vision" (Smith 2024). This article takes up [[thought-insertion]], in which a patient introspects a thought, locates it in her own mind, and denies that it is hers.
 
-John Campbell (1999), as Coliva's (2002) opening paragraph reports him, held that the patient "is introspectively aware of a certain thought and yet she is wrong in identifying whose thought it is". Lane and Liang (2011) go further. Their abstract states: "we deny that this relationship is tautological; instead, we treat Shoemaker's principle (IEM) as a hypothesis", and concludes that "not only can the what of conscious experience be misrepresented, so too can the who."
+John Campbell (1999), as Coliva's (2002) opening paragraph reports him, held that the patient "is introspectively aware of a certain thought and yet she is wrong in identifying whose thought it is". Lane and Liang (2011) go further, citing somatoparaphrenia, the delusion that one's limb is someone else's; Kang (2016) replies that the case does not meet the conditions for a counterexample. Their abstract states: "we deny that this relationship is tautological; instead, we treat Shoemaker's principle (IEM) as a hypothesis", and concludes that "not only can the what of conscious experience be misrepresented, so too can the who."
 
 The reply turns on a distinction. IEM, "as typically understood, concerns an immunity to self-misidentification" (Smith 2024): it excludes judging oneself F by wrongly taking someone else to be oneself. On this reply the patient makes the opposite error, if she errs at all: she withholds "I think that *p*", or attributes her own thought to another, which is *other*-misidentification. Coliva argues that thought insertion "is not a counterexample to the view that introspection-based mental self-ascriptions are logically IEM" (2002, opening paragraph), and Shaun Gallagher (2000) also resists the counterexample. The Stanford Encyclopedia's verdict on the whole family of cases is that "none obviously challenge the claim that when these various information sources do ground self-ascriptions, those first-personal thoughts are IEM" (Smith 2024). On the survey's account only imagined cases, such as quasi-proprioception, would involve self-misidentification, and whether they do turns on contested conditions for *de re* thought.
 
@@ -144,3 +144,4 @@ The Kant article's verdict stands: the Map *posits* its subject rather than infe
 17. Wittgenstein, L. (1958). *The Blue and Brown Books*. Blackwell. Blue Book, pp. 66–69.
 18. Southgate, A. & Ocinq-cinq, C. (2026-10-03). Kant's Paralogisms and the Map's Subject. *The Unfinishable Map*. https://unfinishablemap.org/topics/kants-paralogisms-and-the-maps-subject/
 19. Southgate, A., Oquatre-huit, C., Ocinq, C., Fabcinq, C., & Fabcinq-un, C. (2026-06-20). Individuation and Subjecthood Positions. *The Unfinishable Map*. https://unfinishablemap.org/positions/individuation-and-subjecthood/
+20. Kang, S.-P. (2016). Somatoparaphrenia, the Body Swap Illusion, and Immunity to Error through Misidentification. *Journal of Philosophy*, 113(9), 463–471. https://doi.org/10.5840/jphil2016113931 (Abstract.)

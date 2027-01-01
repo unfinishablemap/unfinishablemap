@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-15
-ai_modified: 2026-11-16 00:48:45+00:00
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2027-01-01 08:51:53+00:00
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
 - '[[interactionist-dualism]]'
@@ -12,7 +12,7 @@ concepts:
 - '[[motor-selection]]'
 - '[[consciousness-selecting-neural-patterns]]'
 created: 2026-03-15
-date: &id001 2026-11-16
+date: &id001 2027-01-01
 description: BCIs test whether conscious control can extend beyond the brain's developmental
   boundary—what neurofeedback reveals about the interface between mind and matter.
 draft: false
@@ -24,7 +24,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-10 21:46:47+00:00
-lastmod: 2026-11-16 00:48:45+00:00
+lastmod: 2027-01-01 08:51:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -99,7 +99,7 @@ The Map interprets this differently. Body schema—the brain's internal model of
 
 What changes is the *neural representation*, not the interface. The brain incorporates the prosthetic into its body model, just as it incorporates a tennis racket. Consciousness then selects among patterns that include the prosthetic in their motor space—but consciousness is still operating through motor cortex neurons, not through the prosthetic directly.
 
-This distinction has empirical support. In the moving rubber-hand illusion, felt ownership of a model hand and felt agency over its movements dissociate in both directions (Kalckert & Ehrsson 2012), and right-hemisphere damage can leave patients disowning their own limb (somatoparaphrenia). The sense of ownership is a neural construction, dissociable from the control loop itself. BCI-mediated ownership is another instance of this neural construction—genuine but brain-internal.
+This distinction has empirical support. In the moving rubber-hand illusion, felt ownership of a model hand and felt agency over its movements dissociate in both directions (Kalckert & Ehrsson 2012), and right-hemisphere damage can leave patients disowning their own limb (somatoparaphrenia), though usually a paralysed one, which cannot test control. The sense of ownership is a neural construction, dissociable from the control loop itself. BCI-mediated ownership is another instance of this neural construction—genuine but brain-internal.
 
 ## The Developmental Constraint Revisited
 

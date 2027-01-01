@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 08:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: anarchic-hand-and-action-ownership (3,313 to 3,660), brain-computer-interfaces-and-the-interface-boundary (3,960 to 3,969), attention-schema-theory (3,469 to 3,469), immunity-to-error-through-misidentification (2,954 to 2,999)
+- **Changes**: "Largely untested" replaced: body integrity dysphoria lowers both ownership and agency (Scattolin et al. 2023); one tumour patient is the nearest reverse case (Smit et al. 2019); position-sense stroke study credited to the physicalist side (Salvato et al. 2025). One string on each of three related pages.
+
 ## 2027-01-01 08:46 UTC - research-topic
 - **Status**: Success
 - **Topic**: Somatoparaphrenia and body integrity dysphoria as limb disownership without paralysis denial
