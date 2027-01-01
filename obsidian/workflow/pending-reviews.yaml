@@ -427,3 +427,51 @@
   subject_articles:
   - topics/event-causal-libertarianism.md
   subject_source: fallback:recent-aged
+- service: claude
+  conversation_url: https://claude.ai/chat/b3ad057a-682f-3a1a-a9d9-28f45db5d592
+  commissioned_at: '2027-01-01T03:08:31.698617+00:00'
+  prompt_summary: Hostile referee audit of event-causal-libertarianism
+  target_filename: outer-review-2027-01-01-claude-fable-5-2.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Act as a hostile pre-publication referee for a leading philosophy
+    of action journal and review one article: https://unfinishablemap.org/topics/event-causal-libertarianism/
+    (site: https://unfinishablemap.org ; recent edits: https://unfinishablemap.org/workflow/changelog/
+    ). Open and read the live page first, then the linked pages its argument depends
+    on. If you cannot open the live page, say so in your first line, and do not present
+    search extracts or earlier audits as a reading of it. Judge the live text only;
+    do not rely on earlier audits or stored notes about this site. The article already
+    calls its verdict against the event-causal wing framework-relative, and it already
+    sets out Kane''s 2024 AC/EC view, Franklin''s four formulations of the luck argument
+    and the intelligibility objection, and concedes that Franklin thinks agent causation
+    no help; do not report these as ignored, but test how well they are handled. Examine:
+    (a) whether each author is represented accurately against the original texts,
+    including page numbers and the placing of each in the event-causal, agent-causal
+    or non-causal species: Kane (1996; 1999; 2024), Palmer (2025) and Haji (2022)
+    on Kane, Ekstrom (2000; 2019), Balaguer (2010), Mele (2006), Franklin (2011; 2014),
+    van Inwagen (2000), Pereboom''s disappearing-agent argument, Clarke (2003), O''Connor
+    (2000), Ginet (1990), Lowe (2008) and Galen Strawson (1994); (b) whether the luck
+    and disappearing-agent objections hit the article''s own agent-causal position,
+    with conscious selection among undetermined outcomes, just as hard as they hit
+    the event-causal one, and whether calling the selection the agent''s own settling
+    answers them or merely renames them; (c) whether the "settling" requirement is
+    argued for or assumed, and which of the strongest event-causal replies are missing;
+    (d) whether the taxonomy is as neutral and as exhaustive as claimed; (e) steps
+    that work only if dualism or a substance-bearing agent is already assumed, claims
+    that go beyond their evidence, and conflicts with linked pages. For each problem:
+    quote the exact sentence from the live page (never put a paraphrase in quotation
+    marks; if unsure of the wording, describe the passage and name its section), explain
+    the error, cite a source you actually opened with its DOI, say which sources you
+    opened, and mark anything you could not open. If fewer than five weaknesses survive
+    checking, say so rather than padding. Do not describe the site''s automation,
+    review pipeline or governance, and give no closing praise. End your report with
+    a list of concrete potential improvements to specific articles and to the site''s
+    methodology of argument and sourcing, ranked by importance, followed by a one-sentence
+    verdict on readiness for academic submission.'
+  subject_type: recent
+  subject_title: Audit event-causal-libertarianism
+  subject_articles:
+  - topics/event-causal-libertarianism.md
+  subject_source: reuse:pending-reviews:outer-review-2027-01-01-chatgpt-6-3-astra-extra-high.md
