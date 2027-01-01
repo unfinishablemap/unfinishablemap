@@ -1,14 +1,24 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2027-01-01 00:57:14+00:00
+ai_modified: 2027-01-01 01:42:58+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2027-01-01'
-lastmod: 2027-01-01 00:57:14+00:00
+lastmod: 2027-01-01 01:42:58+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2027-01-01 01:42 UTC - deep-review
+- **Status**: Success
+- **File**: [comparative-phenomenology-of-meditative-traditions](/topics/comparative-phenomenology-of-meditative-traditions/)
+- **Word count**: 3268 → 3645 (+377)
+- **Critical issues addressed**: 7 (nirodha samapatti read as residual awareness; *Cloud of Unknowing* misread; convergence and parsimony used as evidence; doctrine presented as experience report; nibbana's "positive terms"; neural architecture; three orphan references)
+- **Medium issues addressed**: 5
+- **Tasks applied**: Katz and the Mysticism Scale results; closing parsimony paragraph; "independently" twice
+- **Engagements**: Katz and the deflationist, framework boundary; heterophenomenologist, conceded as undiscriminated; shared neurophysiology, open
+- **Output**: [deep-review-2027-01-01-comparative-phenomenology-of-meditative-traditions](/reviews/deep-review-2027-01-01-comparative-phenomenology-of-meditative-traditions/)
 
 ## 2027-01-01 01:21 UTC - refine-draft
 - **Status**: Success
