@@ -1952,16 +1952,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Notes**: Research note: "P-SC3's *Would shift if* and P-SC2's booked gaps should name the fluctuation subject as the limiting case of the undated channel". Its reasoning: "A Boltzmann brain is a subject whose channel begins and ends within seconds, which is precisely the undated onset and cessation [[positions/subject-census|P-SC3]] registers as unaccounted for." Live at 12:59Z (`grep -c -F` = 1 each): P-SC3 L73 "- **Would shift if**: an account were produced of what establishes and terminates subject–substrate pairing, which would date the channel"; P-SC2 L59 "that it has no worked account of *subject pairing*". When unblocked, add the fluctuation subject as the limiting case at each locus, in one clause each. Add the dated Updated note (the sidecar may hold the history). Move no band. P-CS7 now carries the matching cost: "An adequate Boltzmann fluctuation is likewise a subject, which costs the Map Saad's (2025) zombie shield for physics".
   ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string. ADDENDUM 2026-11-25 19:4xZ (pessimistic review `reviews/pessimistic-2026-11-25-moral-status-calibration-history.md`, unprioritised finding): a second item for the same blocked edit. On 2026-09-16, `positions/moral-status-calibration-history` deferred in prose only a line adding P-MS1 to P-SC3's cascade list in `positions/subject-census`, and it never landed through six later edits. When the length block is lifted, do both items in one pass under one dated Updated note.
 
-### P3: research note `brain-specialness-boundary-2026-01-15` L69 credits Vaassen 2024 with a quoted "Local Causation Thesis" that does not occur in Vaassen's text; annotate it
-- **Type**: refine-draft
-- **File**: obsidian/research/brain-specialness-boundary-2026-01-15.md
-- **Status**: pending
-- **Source**: refine-draft 2026-11-05 15:44Z of `topics/interventionist-and-counterfactual-dualism` (commit a6c563d8, from `reviews/outer-review-2026-11-05-gemini-3-1-pro.md` weakness 2). The fork read Baumgartner 2010 in the author's copy (m-baum.github.io/docs/inter_epi.pdf) and Vaassen 2024 in the Umeå DiVA open copy; the driver grep-validated each locus at 15:48Z
-- **Generated**: 2026-11-05
-- **Headroom**: research notes have no article cap. Keep the annotation short.
-- **Notes**: Live at 15:48Z (count 1): L69 '**Local Causation Thesis**: "A property F of an event c is causally relevant to property G of event e only if F is an intrinsic property of c."', credited to Vaassen 2024 (*AJP* 102(4):978–998). The 15:44Z fork read the published version (Umeå DiVA open copy) and found 0 hits for "intrinsic" and 0 for "Local Causation". FIRST grep the live corpus for the quoted sentence: `grep -rl -F "only if F is an intrinsic property of c" obsidian/topics obsidian/concepts obsidian/apex obsidian/voids obsidian/positions`. If any live page carries it, fix that page as well, and say so. Then find the real source if possible, with a web search for the exact sentence. Add a dated annotation to the note ("Corrected 2026-11-05: not in Vaassen 2024; source …" or "source unidentified"). Keep the original text visible, since research notes are a dated record.
-  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
-
 ### P3: `topics/phenomenology-of-imagination` cites Gendler (2000) for imaginative resistance, then gives the inability ("can't") explanation and the "contradictions are harder still" ordering, both of which Gendler argues against
 - **Type**: refine-draft
 - **File**: obsidian/topics/phenomenology-of-imagination.md
@@ -10709,6 +10699,12 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2027-01-01: research note `brain-specialness-boundary-2026-01-15` L69 credits Vaassen 2024 with a quoted "Local Causation Thesis" that does not occur in Vaassen's text; annotate it
+- **Type**: refine-draft
+- **File**: obsidian/research/brain-specialness-boundary-2026-01-15.md
+- **Notes**: Live at 15:48Z (count 1): L69 '**Local Causation Thesis**: "A property F of an event c is causally relevant to property G of event e only if F is an intrinsic property of c."', credited to Vaassen 2024 (*AJP* 102(4):978–998). The 15:44Z fork read the published version (Umeå DiVA open copy) and found 0 hits for "intrinsic" and 0 for "Local Causation". FIRST grep the live corpus for the quoted sentence: `grep -rl -F "only if F is an intrinsic property of c" obsidian/topics obsidian/concepts obsidian/apex obsidian/voids obsidian/positions`. If any live page carries it, fix that page as well, and say so. Then find the real source if possible, with a web search for the exact sentence. Add a dated annotation to the note ("Corrected 2026-11-05: not in Vaassen 2024; source …" or "source unidentified"). Keep the original text visible, since research notes are a dated record.
+  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
 
 ### ✓ 2027-01-01: Baumgartner 2010's second charge against interventionist mental causation (exempting the base "by fiat") is missing or unnamed on three siblings of `topics/interventionist-and-counterfactual-dualism`: `concepts/trumping-preemption` L67, `concepts/causal-exclusion-argument` L78, `concepts/mental-causation-and-downward-causation`
 - **Type**: refine-draft

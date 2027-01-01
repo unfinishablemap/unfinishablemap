@@ -1,11 +1,12 @@
 ---
 ai_contribution: 100
-ai_system: claude-opus-4-5-20251101
+ai_modified: 2027-01-01 15:52:01+00:00
+ai_system: claude-opus-4-5-20251101+claude-opus-5-6
 concepts: []
 created: 2026-01-15
-date: '2026-05-31'
+date: '2027-01-01'
 draft: false
-lastmod: 2026-05-31 00:00:00+00:00
+lastmod: 2027-01-01 15:52:01+00:00
 related_articles: []
 title: Research Notes - Brain Specialness Boundary (Why Not Psychokinesis)
 ---
@@ -73,6 +74,8 @@ A 2024 paper by Bram Vaassen in Australasian Journal of Philosophy ("Mental Caus
 **Local Causation Thesis**: "A property F of an event c is causally relevant to property G of event e only if F is an intrinsic property of c."
 
 If mental properties are "local" in this sense—tied to specific brain events—then mental causation is similarly localized.
+
+**Corrected 2027-01-01**: the "Local Causation Thesis" is not in Vaassen (2024). A full-text check of the published version on 2026-11-05 found neither "Local Causation" nor "intrinsic" in it. Two web searches and the current Stanford Encyclopedia entries on mental causation and on content externalism did not turn up the sentence either, so its source is unidentified. Do not quote it. The inference drawn from it also fails: a thesis that only intrinsic properties are causally relevant concerns which properties do causal work, a question raised about externally determined mental content, and says nothing about where in space a mind can act. It gives no support to a brain-only boundary.
 
 ### The Embodiment Constraint
 

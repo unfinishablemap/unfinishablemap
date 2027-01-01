@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 15:52 UTC - refine-draft
+- **Status**: Success
+- **Files**: research/brain-specialness-boundary-2026-01-15
+- **Changes**: Dated correction: a quotation credited to Vaassen (2024) is not in that paper; source unidentified. No live page carries it. Original text kept.
+
 ## 2027-01-01 15:36 UTC - refine-draft
 - **Status**: Success
 - **Files**: trumping-preemption (3,390 to 3,426), causal-exclusion-argument (3,189 to 3,236), mental-causation-and-downward-causation (3,551 to 3,551)
