@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-10
-ai_modified: 2026-11-02 21:45:20+00:00
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2027-01-01 07:06:59+00:00
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 anchoring_audit_exempt: true
 author: null
 concepts:
@@ -16,7 +16,7 @@ concepts:
 - '[[unity-of-consciousness]]'
 - '[[disconnection-neuroscience]]'
 created: 2026-03-10
-date: &id001 2026-10-19
+date: &id001 2027-01-01
 description: Blindsight, anosognosia, alien hand syndrome, and other dissociations
   each sever a separable channel—mapping a multi-channel structure that interface
   and functionalist readings share.
@@ -29,7 +29,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 09:15:10+00:00
-lastmod: 2026-11-02 21:45:20+00:00
+lastmod: 2027-01-01 07:06:59+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -105,7 +105,7 @@ Anosognosia sharpens the interface picture in a way that blindsight alone cannot
 
 ### Motor Descending — Alien Hand Syndrome
 
-In alien hand syndrome, typically following damage to the corpus callosum or supplementary motor area, one hand performs purposeful actions the patient did not intend—reaching for objects, interfering with the other hand, even grasping the patient's own throat. The patient recognises the hand as their own but disowns its actions: "I didn't tell it to do that." The Map's dedicated treatment, [anarchic hand and the fragmentation of action-ownership](/topics/anarchic-hand-and-action-ownership/), follows Marchetti and Della Sala's now-standard distinction: *anarchic hand* is the correct term for this disowned-*action* sign, while *alien hand* names the separate disowned-*limb* feeling of non-belonging.
+In alien hand syndrome, typically following damage to the corpus callosum or supplementary motor area, one hand performs purposeful actions the patient did not intend—reaching for objects, interfering with the other hand, even grasping the patient's own throat. The patient recognises the hand as their own but disowns its actions: "I didn't tell it to do that." The Map's dedicated treatment, [anarchic hand and the fragmentation of action-ownership](/topics/anarchic-hand-and-action-ownership/), follows Marchetti and Della Sala's influential distinction: *anarchic hand* is the correct term for this disowned-*action* sign, while *alien hand* names the separate disowned-*limb* feeling of non-belonging.
 
 What this maps: motor execution coming apart from the intention, inhibition and sense of agency that ordinarily accompany it. The affected hand is not paralysed—it moves purposefully, demonstrating that the motor system can generate complex actions autonomously. On the interface reading, what is missing is the control channel through which consciousness selects *which* actions execute; on the comparator account the dedicated article concedes, it is frontal inhibition and the forward-model prediction that marks an act as one's own. The hand acts on affordances the brain computes without waiting for conscious authorisation.
 

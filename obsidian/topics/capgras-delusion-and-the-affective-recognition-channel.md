@@ -2,9 +2,9 @@
 title: "Capgras Delusion and the Affective-Recognition Channel"
 description: "A human+AI reading of Capgras delusion as a selective disconnection of felt familiarity — evidence consistent with the Map's interface architecture, held honestly against the physicalist rival."
 created: 2026-07-10
-modified: 2026-10-30
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-11-02T21:55:36+00:00
+ai_modified: 2027-01-01T07:06:59+00:00
 draft: false
 anchoring_audit_exempt: true  # verified false-high vs phenomenal-consciousness: whole thesis is "consistent with, not proof of" the interface reading with the physicalist rival left standing throughout; calibrates structurally via bare-noun "underdetermined/underdetermination" (x3) + phrasal hedges the lexical checks miss, and the failing strong-assertions are established empirical findings (skin-conductance replication, modality-specificity), not Map metaphysical claims; refining would over-hedge and regress the voice
 topics:
@@ -21,7 +21,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-07-10
 last_curated:
 last_deep_review: 2026-09-10T14:23:00+00:00
@@ -50,7 +50,7 @@ The mechanism they proposed is a **disconnection**. Face perception (in the temp
 
 Coltheart and Davies (2022) later generalised the trigger beyond the classic close-relative case. In their review, replacement beliefs can also target an acquaintance, a familiar voice, a pet, or a personal possession — five scenarios in all, sharing the structure of something familiar becoming, in affective terms, unfamiliar. Their restatement of the mechanism is precise: personally familiar stimuli normally activate the sympathetic nervous system far more strongly than unfamiliar ones, and in Capgras "this difference is absent." That the trigger generalises across sensory modalities matters for the Map's reading. It suggests the damaged contribution is familiarity *itself* — a channel indexed to personal significance — rather than anything specific to the visual system. Whether that channel is best described as one conscious contribution or as one physical sub-system is the open question the closing sections hold open.
 
-The same architecture appears one level down, in the body. [[anarchic-hand-and-action-ownership|Anarchic hand]] is distinguished from alien hand by what the patient disowns: in anarchic hand the limb is unquestionably the patient's own and the disowned thing is the *act*, which arrives without the felt signature of having been willed; in alien hand the *limb* itself feels foreign while its movements are not what is in question. Capgras is the third term in that series, and what it disowns is the *person*. Act, limb, person: one pattern at three scales. If felt authorship cannot be read off the bare fact that one's own body moved — if it is a signal the system supplies and can withhold — then the same holds for felt familiarity, which is not read off the face but delivered alongside it, and in Capgras simply not delivered. The parallel is architectural rather than anatomical: nothing connects the frontal and callosal lesions behind anarchic hand to the temporal-limbic disconnection behind Capgras, and no shared mechanism is claimed.
+The same architecture appears one level down, in the body. [[anarchic-hand-and-action-ownership|Anarchic hand]] is distinguished from alien hand by what the patient disowns: in anarchic hand the limb is acknowledged as the patient's own and the disowned thing is the *act*, which arrives without the felt signature of having been willed; in alien hand the *limb* itself feels foreign while its movements are not what is in question. Capgras is the third term in that series, and what it disowns is the *person*. Act, limb, person: one pattern at three scales. If felt authorship cannot be read off the bare fact that one's own body moved — if it is a signal the system supplies and can withhold — then the same holds for felt familiarity, which is not read off the face but delivered alongside it, and in Capgras simply not delivered. The parallel is architectural rather than anatomical: nothing connects the frontal and callosal lesions behind anarchic hand to the temporal-limbic disconnection behind Capgras, and no shared mechanism is claimed.
 
 ## The Skin-Conductance Evidence
 

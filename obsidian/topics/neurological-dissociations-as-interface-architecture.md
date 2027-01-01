@@ -2,9 +2,9 @@
 title: "Neurological Dissociations as Interface Architecture"
 description: "Blindsight, anosognosia, alien hand syndrome, and other dissociations each sever a separable channel—mapping a multi-channel structure that interface and functionalist readings share."
 created: 2026-03-10
-modified: 2026-10-19
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-11-02T21:45:20+00:00
+ai_modified: 2027-01-01T07:06:59+00:00
 last_deep_review: 2026-07-26T09:15:10+00:00
 draft: false
 anchoring_audit_exempt: true  # VERIFIED false-high 2026-10-19 vs blindsight: calibrates structurally in words the lexical checks miss - L74 channel labels are "the interface reading of those data, which functionalism redescribes", L180 "Both readings predict the same dissociation phenomenology", L184 "fit rather than support", L194 "coherence ... rather than discrimination", L196 "compatibility-grade for the tenet, not vindication-grade"; the read found two real over-claims the metrics did not see (L170 unscoped "unusual discriminating power", L200 No-MWI dependence claim), repaired at the anchor's grade the same day; the architectural lines the 2026-10-19 dissociation-inference research note lists (now L49/L51/L172/L194/L196/L198) are a separate queued refine-draft, not an anchoring defect
@@ -36,7 +36,7 @@ related_articles:
   - "[[epistemology-of-convergence-arguments]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-03-10
 last_curated:
 embedded_videos:
@@ -101,7 +101,7 @@ Anosognosia sharpens the interface picture in a way that blindsight alone cannot
 
 ### Motor Descending — Alien Hand Syndrome
 
-In alien hand syndrome, typically following damage to the corpus callosum or supplementary motor area, one hand performs purposeful actions the patient did not intend—reaching for objects, interfering with the other hand, even grasping the patient's own throat. The patient recognises the hand as their own but disowns its actions: "I didn't tell it to do that." The Map's dedicated treatment, [[anarchic-hand-and-action-ownership|anarchic hand and the fragmentation of action-ownership]], follows Marchetti and Della Sala's now-standard distinction: *anarchic hand* is the correct term for this disowned-*action* sign, while *alien hand* names the separate disowned-*limb* feeling of non-belonging.
+In alien hand syndrome, typically following damage to the corpus callosum or supplementary motor area, one hand performs purposeful actions the patient did not intend—reaching for objects, interfering with the other hand, even grasping the patient's own throat. The patient recognises the hand as their own but disowns its actions: "I didn't tell it to do that." The Map's dedicated treatment, [[anarchic-hand-and-action-ownership|anarchic hand and the fragmentation of action-ownership]], follows Marchetti and Della Sala's influential distinction: *anarchic hand* is the correct term for this disowned-*action* sign, while *alien hand* names the separate disowned-*limb* feeling of non-belonging.
 
 What this maps: motor execution coming apart from the intention, inhibition and sense of agency that ordinarily accompany it. The affected hand is not paralysed—it moves purposefully, demonstrating that the motor system can generate complex actions autonomously. On the interface reading, what is missing is the control channel through which consciousness selects *which* actions execute; on the comparator account the dedicated article concedes, it is frontal inhibition and the forward-model prediction that marks an act as one's own. The hand acts on affordances the brain computes without waiting for conscious authorisation.
 

@@ -2,9 +2,9 @@
 title: "Phenomenal Contrast Method"
 description: "The phenomenal contrast method isolates non-sensory phenomenal properties by comparing experiences with identical sensory input but different phenomenal character—a key tool for consciousness research."
 created: 2026-03-17
-modified: 2026-11-15
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-11-15T21:35:36+00:00
+ai_modified: 2027-01-01T07:06:59+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -27,7 +27,7 @@ related_articles:
   - "[[phenomenal-variation-within-a-species]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-03-17
 last_curated:
 last_deep_review: 2026-11-15T21:35:36+00:00
@@ -63,7 +63,7 @@ Susanna Siegel, who gave the "method of phenomenal contrast" its name, builds he
 
 ### Agency versus Passivity
 
-Voluntarily raising your arm and having it raised for you produce different phenomenal experiences despite similar proprioceptive input. The [[phenomenology-of-agency-vs-passivity|phenomenal contrast between agency and passivity]] isolates a phenomenal quality — the sense of authorship — that cannot be explained by sensory differences alone. Anarchic hand syndrome, where a limb acts without the person's intention, strips away the agentive phenomenology while preserving sensory and motor signals. The same structure extends to [[phenomenology-of-choice-and-volition|choice and deliberation]], where deciding between options and having one imposed feel phenomenally distinct despite identical outcomes.
+Voluntarily raising your arm and having it raised for you produce different phenomenal experiences despite similar proprioceptive input. The [[phenomenology-of-agency-vs-passivity|phenomenal contrast between agency and passivity]] isolates a phenomenal quality — the sense of authorship — that cannot be explained by sensory differences alone. In the frontal form of anarchic hand syndrome, a limb acts without the person's intention: the agentive phenomenology is missing while movement and sensation are largely preserved. The same structure extends to [[phenomenology-of-choice-and-volition|choice and deliberation]], where deciding between options and having one imposed feel phenomenally distinct despite identical outcomes.
 
 ## Philosophical Significance
 

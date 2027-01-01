@@ -2,9 +2,9 @@
 title: "The Interpreter Module and the Narrative Construction of Unity"
 description: "Gazzaniga's left-hemisphere interpreter confabulates reasons for actions it cannot access. A human-AI analysis of why that impugns narrated authorship without touching phenomenal unity."
 created: 2026-07-16
-modified: 2026-07-16
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-10-05T12:06:31+00:00
+ai_modified: 2027-01-01T07:06:59+00:00
 last_deep_review: 2026-10-05T12:06:31+00:00
 draft: false
 topics:
@@ -20,7 +20,7 @@ related_articles:
   - "[[steelmanning-as-method]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-07-16
 last_curated:
 ---
@@ -37,7 +37,7 @@ The founding evidence comes from callosotomy (split-brain) patients. In the clas
 
 The phenomenon is not confined to surgically divided brains. Johansson, Hall, Sikström, and Olsson's "choice blindness" study (2005) showed neurologically intact adults pictures of two faces, asked which was more attractive, then — using sleight of hand — handed back the *rejected* face and asked them to explain their choice. Tallying across conditions, no more than 26% of manipulated trials were detected; on the rest, participants confabulated detailed reasons for preferring a face they had in fact rejected. That 26% is a rate per manipulated trial rather than a count of participants who noticed nothing all session, and the result's force lies in what follows an *undetected* swap rather than in the manipulation being globally invisible. The interpreter, on this reading, is a standing feature of ordinary minds, not a lesion artifact.
 
-The same construction fails in the opposite direction in [[anarchic-hand-and-action-ownership|anarchic hand]], where one hand performs complex goal-directed acts — unbuttoning a shirt, lifting a cup the patient knows to be too hot (Della Sala, Marchetti and Spinnler 1991) — that the patient disowns and cannot inhibit, while never doubting the limb is their own. There felt authorship is *withheld* from a movement the person's own body made; in confabulation it is *supplied* for a choice the narrating system never made. Both directions point at the same conclusion about the signal rather than about the subject: authorship is something the system computes and can get wrong either way, which is a claim about the reliability of the narration and not yet about who, if anyone, is being narrated.
+The same construction fails in the opposite direction in [[anarchic-hand-and-action-ownership|anarchic hand]], where one hand performs complex goal-directed acts — unbuttoning a shirt, lifting a cup the patient knows to be too hot (Della Sala, Marchetti and Spinnler 1991) — that the patient disowns and cannot inhibit, while never denying the limb is their own. There felt authorship is *withheld* from a movement the person's own body made; in confabulation it is *supplied* for a choice the narrating system never made. Both directions point at the same conclusion about the signal rather than about the subject: authorship is something the system computes and can get wrong either way, which is a claim about the reliability of the narration and not yet about who, if anyone, is being narrated.
 
 ## The Illusionist Reading: The Self as a Story {#illusionist-reading}
 

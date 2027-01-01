@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 07:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: anarchic-hand-and-action-ownership (3311 words), phenomenal-contrast-method (2244 words), neurological-dissociations-as-interface-architecture (3989 words), interpreter-module-narrative-construction-unity (2296 words), capgras-delusion-and-the-affective-recognition-channel (3294 words)
+- **Changes**: Anarchic hand no longer claims a double dissociation of agency and ownership in patients: one direction is well attested, the other largely untested there, both shown with a model hand. Posterior cases added (Jenkinson 2015, Lewis-Smith 2020), with the physicalist account credited for predicting the parietal case. Structural point now rests on the single dissociation. One phrase scoped on each of four related pages. Source: research note the-posterior-variant-of-alien-hand-…-2027-01-01.
+
 ## 2027-01-01 06:57 UTC - research-topic
 - **Status**: Success
 - **Topic**: The posterior variant of alien hand and whether ownership and agency separate cleanly
