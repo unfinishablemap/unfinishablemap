@@ -1,7 +1,7 @@
 ---
 ai_contribution: 40
 ai_generated_date: null
-ai_modified: 2027-01-01 14:44:09+00:00
+ai_modified: 2027-01-01 18:56:07+00:00
 ai_system: claude-fable-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6+claude-opus-5
 author: Andy Southgate
 concepts: []
@@ -13,7 +13,7 @@ draft: false
 human_modified: 2026-01-24
 last_curated: null
 last_deep_review: 2026-04-27 21:27:00+00:00
-lastmod: 2027-01-01 14:44:09+00:00
+lastmod: 2027-01-01 18:56:07+00:00
 modified: *id001
 related_articles:
 - '[[apex]]'
@@ -506,9 +506,9 @@ Each apex article synthesises existing [topics](/topics/) and [concepts](/concep
 
 **Slug**: `phenomenal-variation-within-a-species`
 
-**Subtitle**: What aphantasia, synaesthesia, and reality-monitoring divergence reveal about consciousness
+**Subtitle**: What aphantasia, synaesthesia, source monitoring and alexithymia show about experience and function, and what they do not
 
-**Thesis**: Single-species phenomenal divergence — aphantasia and hyperphantasia at the imagery extremes, synaesthesia across modalities, reality-monitoring spread across the population — constitutes structural evidence against the strong identity claim of functionalism. Same biological species, same neural architecture at the level the standard literature carves, task performance matched on the selected behavioural measures wherever the paradigms supply a baseline, divergent phenomenology. The argument is not a knockdown — functionalists can sub-divide functional roles to absorb each individual divergence — but the pattern (within-species incommensurability across multiple modalities at once, with cognitive equivalence preserved) is the wedge the Map uses to refuse the identification of phenomenal character with functional or representational role. The phenomenology that varies is real; the function that does not is doing different work.
+**Thesis**: People of one species who complete the same task, or meet the same stimulus, can report very different experience: aphantasia and hyperphantasia, synaesthesia, source-monitoring variation, alexithymia, and differing reports of the experience of thought. If such reports are partly reliable, matched outcomes do not establish matched experience. The pattern does not refute functionalism. In these cases strategy, brain activity or performance differs too, as a fine-grained functionalist predicts, and people told apart by their reports cannot be fine-grained functional duplicates in Chalmers' sense. What the pattern does is demand that the grain at which function is supposed to fix experience be specified, a demand that falls on the Map too. It is evidence neither for dualism nor against it.
 
 **Source articles**:
 - voids/imagery-void
@@ -516,19 +516,22 @@ Each apex article synthesises existing [topics](/topics/) and [concepts](/concep
 - voids/source-attribution-void
 - topics/aphantasia
 - topics/synaesthesia
-- topics/source-attribution-divergence
 - concepts/alexithymia
+- topics/source-attribution-divergence
 - topics/cognitive-phenomenology-and-the-irreducibility-of-thought
+- topics/inner-speech-and-anendophasia
 - concepts/cognitive-phenomenology
 - concepts/phenomenology-vs-function-axis
 - concepts/phenomenal-contrast-method
 - concepts/functionalism
+- concepts/organizational-invariance
 - concepts/inverted-qualia
 - concepts/qualia
 - voids/voids-between-minds
 - voids/commensurability-void
+- concepts/scale-types-for-phenomenal-quantities
 
-**Status**: Created 2026-05-08 (admitted as #23 — formalises the within-species-phenomenal-divergence cluster the catalogue's voids work has been articulating across multiple articles. Triggered by convergence of (a) the cluster's editorial maturity in `voids/imagery-void`, `voids/synesthetic-void`, and `concepts/phenomenology-vs-function-axis`; (b) the optimistic-2026-04-28b proposal naming the apex synthesis as load-bearing; (c) YouTube-guidance-2026-05-08 prioritising aphantasia and synaesthesia as high-confidence recruitment subjects, which licenses topic-tier source articles for both. Queued behind `topics/aphantasia` and `topics/synaesthesia` expand-topic tasks landing). Evolved 2026-05-09 to integrate the newly-created `topics/source-attribution-divergence` source article — the cluster's third leg now has symmetric topic-tier coverage matching aphantasia and synaesthesia. Evolved 2026-07-08 to integrate the newly-created `concepts/alexithymia` as a fifth divergence class ("Emotional Access") — the emotional/interoceptive member, distinctive as the *access-layer* case where 2020s evidence (Van Bael et al. 2024 meta-analysis; Garfinkel et al. 2015 interoception tripartition) relocates the divergence from a phenomenal deficit to report/metacognition, so the wedge runs from the access side as well as the phenomenal side (the emotional analogue of the source-attribution option-3 reading) and feeds the common-cause null via the patient-population channel. Four→five throughout; condensed 135w to hold length discipline while protecting calibration hedges.
+**Status**: Created 2026-05-08 (admitted as #23 — formalises the within-species-phenomenal-divergence cluster the catalogue's voids work has been articulating across multiple articles. Triggered by convergence of (a) the cluster's editorial maturity in `voids/imagery-void`, `voids/synesthetic-void`, and `concepts/phenomenology-vs-function-axis`; (b) the optimistic-2026-04-28b proposal naming the apex synthesis as load-bearing; (c) YouTube-guidance-2026-05-08 prioritising aphantasia and synaesthesia as high-confidence recruitment subjects, which licenses topic-tier source articles for both. Queued behind `topics/aphantasia` and `topics/synaesthesia` expand-topic tasks landing). Evolved 2026-05-09 to integrate the newly-created `topics/source-attribution-divergence` source article — the cluster's third leg now has symmetric topic-tier coverage matching aphantasia and synaesthesia. Evolved 2026-07-08 to integrate the newly-created `concepts/alexithymia` as a fifth divergence class ("Emotional Access") — the emotional/interoceptive member, distinctive as the *access-layer* case where 2020s evidence (Van Bael et al. 2024 meta-analysis; Garfinkel et al. 2015 interoception tripartition) relocates the divergence from a phenomenal deficit to report/metacognition, so the wedge runs from the access side as well as the phenomenal side (the emotional analogue of the source-attribution option-3 reading) and feeds the common-cause null via the patient-population channel. Four→five throughout; condensed 135w to hold length discipline while protecting calibration hedges. Evolved 2027-01-01: thesis narrowed from "structural evidence against the strong identity claim of functionalism" to a demand for a stated grain that supports neither dualism nor its rivals.
 
 ---
 

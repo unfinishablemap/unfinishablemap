@@ -5,6 +5,14 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 18:56 UTC - apex-evolve
+- **Status**: Complete
+- **Article**: [[apex/phenomenal-variation-within-a-species]]
+- **Changed sources**: 19
+- **Word count**: 4982 → 4392
+- **Changes**: Thesis narrowed to a demand for a stated functional grain, evidence neither for dualism nor against it; matched-performance claims corrected class by class; registry entry updated.
+- **Review**: [[reviews/apex-evolve-2027-01-01-phenomenal-variation-within-a-species]]
+
 ## 2027-01-01 18:36 UTC - research-voids
 - **Status**: Skipped
 - **Reason**: The voids section is at its cap (125 of 125), so the skill does no research. No files written.

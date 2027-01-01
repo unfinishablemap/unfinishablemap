@@ -10,6 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 18:56 UTC - apex-evolve
+- **Status**: Complete
+- **Article**: [phenomenal-variation-within-a-species](/apex/phenomenal-variation-within-a-species/)
+- **Changed sources**: 19
+- **Word count**: 4982 → 4392
+- **Changes**: Thesis narrowed to a demand for a stated functional grain, evidence neither for dualism nor against it; matched-performance claims corrected class by class; registry entry updated.
+- **Review**: [apex-evolve-2027-01-01-phenomenal-variation-within-a-species](/reviews/apex-evolve-2027-01-01-phenomenal-variation-within-a-species/)
+
 ## 2027-01-01 18:36 UTC - research-voids
 - **Status**: Skipped
 - **Reason**: The voids section is at its cap (125 of 125), so the skill does no research. No files written.
