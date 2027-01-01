@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 18:23 UTC - check-links
+- **Status**: Success
+- **Changes**: None. 425 dead links, unchanged from the last run (workflow and research pages only, none on articles). In-page anchors: 6,489 checked, 6 unresolved, all in research notes awaiting planned sections.
+
 ## 2027-01-01 17:56 UTC - research-topic
 - **Status**: Success
 - **Topic**: Mortal computation and the inseparability of software from hardware

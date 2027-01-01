@@ -39,12 +39,6 @@ Vetoed items are moved automatically to the Vetoed Tasks section on the next evo
 
 ## Active Tasks
 
-### P3: Research Mortal computation and the inseparability of software from hardware
-- **Type**: research-topic
-- **Notes**: Harvested from the review corpus (optimistic-2027-01-01b-machine-mind-and-hardware-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. EXPECTED OUTCOME fold (or refine/none), NOT a new article: topics is at its cap of 370. Host: topics/dynamical-relevance-and-the-verification-boundary (3,773 of 4,000 words on 2027-01-01, so a fold of about 150 to 200 words; re-measure). Subject: the proposal that some computation cannot be separated from the hardware that runs it. LEADS: Ororbia and Friston, arXiv:2311.09589 (abstract read only); Hinton, arXiv:2212.13345, as the possible origin of the term (NOT confirmed). An earlier note, dynamical-relevance-no-go-theorem-consciousness-on-a-chip-2026-10-15, touches it at L88 through Seth on immortal computation: read it first. Test both ways whether the idea bears on consciousness at all: inseparability from hardware is an engineering property, is compatible with physicalism, and must not be counted as support for the Map. Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/mortal-computation-and-the-inseparability-of-software-from-hardware-2027-01-01.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'mortal-computation-and-the-inseparability-of-software-from-hardware' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
-- **Source**: research-harvest
-- **Generated**: 2027-01-01
-
 ### P3: Check the NCT05234866 paradoxical-lucidity video-EEG study for a readout and update the terminal-lucidity cluster
 - **Type**: refine-draft
 - **File**: obsidian/topics/terminal-lucidity-and-filter-transmission-theory.md
@@ -10701,6 +10695,10 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2027-01-01: Research Mortal computation and the inseparability of software from hardware
+- **Type**: research-topic
+- **Notes**: Harvested from the review corpus (optimistic-2027-01-01b-machine-mind-and-hardware-wing.md) by /harvest-research-subjects — an external/optimistic reviewer flagged this as uncovered territory. EXPECTED OUTCOME fold (or refine/none), NOT a new article: topics is at its cap of 370. Host: topics/dynamical-relevance-and-the-verification-boundary (3,773 of 4,000 words on 2027-01-01, so a fold of about 150 to 200 words; re-measure). Subject: the proposal that some computation cannot be separated from the hardware that runs it. LEADS: Ororbia and Friston, arXiv:2311.09589 (abstract read only); Hinton, arXiv:2212.13345, as the possible origin of the term (NOT confirmed). An earlier note, dynamical-relevance-no-go-theorem-consciousness-on-a-chip-2026-10-15, touches it at L88 through Seth on immortal computation: read it first. Test both ways whether the idea bears on consciousness at all: inseparability from hardware is an engineering property, is compatible with physicalism, and must not be counted as support for the Map. Target section: topics (cap headroom confirmed at harvest). Output a research note to obsidian/research/mortal-computation-and-the-inseparability-of-software-from-hardware-2027-01-01.md; the research→expand-topic chain may then create a new topics/ article. Dedupe: no live/archived article and no existing research note for 'mortal-computation-and-the-inseparability-of-software-from-hardware' at harvest time. NOT deduped against the Vetoed bank by design — verify the subject is genuinely worth covering before writing (assess-first, license-to-decline).
 
 ### ✓ 2027-01-01: Research Moral agency without consciousness, applied to machines
 - **Type**: research-topic
