@@ -2,9 +2,9 @@
 title: "The Reverse Inference"
 description: "The reverse inference uses consciousness—our most certain datum—to constrain what physics can be, inverting the standard direction of explanation from physics to mind."
 created: 2026-03-17
-modified: 2026-12-28
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-12-28T07:51:54+00:00
+ai_modified: 2027-01-01T01:21:47+00:00
 last_deep_review: 2026-11-10T22:11:22+00:00
 draft: false
 topics:
@@ -115,7 +115,7 @@ What the reverse inference adds beyond convergence is *specificity about physics
 
 The most immediate objection: the reverse inference finds what it wants to find. Starting from dualist commitments and deriving a role for consciousness in physics is circular.
 
-The response distinguishes circularity from conditional reasoning. The reverse inference does not assume its conclusion. It takes premises that are arguably independently motivated (the tenets, each argued for on separate grounds) and derives their consequences for physics. This seems to be standard philosophical method—the same structure as "if utilitarianism is true, then this policy follows." The question is whether the premises are well-supported, not whether drawing consequences from them is circular.
+The response distinguishes circularity from conditional reasoning. The reverse inference does not assume its conclusion. It takes premises that are arguably independently motivated (the tenets, argued for without appeal to these consequences, though [[tenets/background-commitments|not independently of one another]]) and derives their consequences for physics. This seems to be standard philosophical method—the same structure as "if utilitarianism is true, then this policy follows." The question is whether the premises are well-supported, not whether drawing consequences from them is circular.
 
 Moreover, *all* interpretation of quantum mechanics is constrained by prior commitments. Many-Worlds is motivated by a commitment to universal applicability of the Schrödinger equation. Copenhagen is motivated by operationalism. QBism is motivated by Bayesian epistemology. The reverse inference is transparent about its commitments—the tenets—rather than disguising them as purely methodological choices.
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-17
-ai_modified: 2026-12-28 07:51:54+00:00
+ai_modified: 2027-01-01 01:21:47+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
@@ -17,7 +17,7 @@ concepts:
 - '[[prebiotic-collapse]]'
 - '[[post-decoherence-selection]]'
 created: 2026-03-17
-date: &id001 2026-12-28
+date: &id001 2027-01-01
 description: The reverse inference uses consciousness—our most certain datum—to constrain
   what physics can be, inverting the standard direction of explanation from physics
   to mind.
@@ -30,7 +30,7 @@ embedded_videos:
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-10 22:11:22+00:00
-lastmod: 2026-12-28 07:51:54+00:00
+lastmod: 2027-01-01 01:21:47+00:00
 modified: *id001
 related_articles:
 - '[[what-consciousness-tells-us-about-physics]]'
@@ -119,7 +119,7 @@ What the reverse inference adds beyond convergence is *specificity about physics
 
 The most immediate objection: the reverse inference finds what it wants to find. Starting from dualist commitments and deriving a role for consciousness in physics is circular.
 
-The response distinguishes circularity from conditional reasoning. The reverse inference does not assume its conclusion. It takes premises that are arguably independently motivated (the tenets, each argued for on separate grounds) and derives their consequences for physics. This seems to be standard philosophical method—the same structure as "if utilitarianism is true, then this policy follows." The question is whether the premises are well-supported, not whether drawing consequences from them is circular.
+The response distinguishes circularity from conditional reasoning. The reverse inference does not assume its conclusion. It takes premises that are arguably independently motivated (the tenets, argued for without appeal to these consequences, though [not independently of one another](/tenets/background-commitments/)) and derives their consequences for physics. This seems to be standard philosophical method—the same structure as "if utilitarianism is true, then this policy follows." The question is whether the premises are well-supported, not whether drawing consequences from them is circular.
 
 Moreover, *all* interpretation of quantum mechanics is constrained by prior commitments. Many-Worlds is motivated by a commitment to universal applicability of the Schrödinger equation. Copenhagen is motivated by operationalism. QBism is motivated by Bayesian epistemology. The reverse inference is transparent about its commitments—the tenets—rather than disguising them as purely methodological choices.
 

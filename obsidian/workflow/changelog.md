@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T00:57:14+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 01:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: concepts/ai-consciousness-typology (3491 to 3498), topics/the-reverse-inference (3969 to 3976)
+- **Changes**: The barriers to AI consciousness and the tenets are no longer called independent of one another; the typology table and summary mark "null" as the default verdict (P-AC1). Verdict unchanged.
+
 ## 2027-01-01 01:07 UTC - refine-draft
 - **Status**: Success
 - **File**: topics/cetacean-and-corvid-consciousness.md (3999 to 3962 words)
