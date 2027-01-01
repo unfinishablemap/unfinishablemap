@@ -2,9 +2,9 @@
 title: "Authorship-of-Action Divergence"
 description: "Human+AI iterative exploration of the choice-blindness paradigm as the introspective layer at which authorship-tracking can fail without the agent noticing, scoped honestly."
 created: 2026-05-22
-modified: 2026-05-22
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-12-27T16:37:05+00:00
+ai_modified: 2027-01-01T05:43:30+00:00
 draft: false
 topics:
   - "[[philosophy-of-mind]]"
@@ -30,7 +30,7 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-05-22
 last_curated:
 last_deep_review: 2026-09-04T20:13:03+00:00
@@ -73,7 +73,7 @@ The composite picture: the original non-detection rate is robust and substantial
 
 ## The Kane Anchor
 
-Robert Kane's libertarian-architecture framework asks for empirical anchoring at the layer where consciousness's contribution to action would have to register. In Kane's *Self-Forming Actions* programme (Kane 1996), the agent is genuinely torn between incompatible options and makes an effort of will whose outcome is undetermined; the agent is "ultimately responsible" for which option wins. From 1999 Kane doubled that effort, one toward each option; his last book (Kane 2024) drops the doubling, as Palmer (2025) reports. The framework is metaphysical in scope, and Kane notes that its empirical anchoring is a matter for further research.
+Robert Kane's libertarian-architecture framework asks for empirical anchoring at the layer where consciousness's contribution to action would have to register. In Kane's *Self-Forming Actions* programme (Kane 1996), the agent is genuinely torn between incompatible options and makes an effort of will whose outcome is undetermined; the agent is "ultimately responsible" for which option wins. In 1999 Kane doubled that effort, one toward each option; by 2021 the two no longer occur at once (Kane 2021: 9), and his last book (Kane 2024) drops the doubling too, as Palmer (2025) reports. The framework is metaphysical in scope, and Kane notes that its empirical anchoring is a matter for further research.
 
 Authorship-of-action divergence is the introspective signature most directly relevant to that anchoring requirement. If consciousness contributes to which option wins among genuinely open alternatives, the agent's authorship-tracking machinery is the most plausible introspective interface to that contribution. The choice-blindness paradigm probes this interface and finds it sometimes silent, sometimes mistaken, and sometimes confabulating—features the framework does not predict but is not falsified by, since the framework concerns the metaphysics of selection rather than the reliability of the introspective interface that reports on it. The post-2005 programme suggests, but does not establish, that the introspective interface operates at a different layer from the underlying selection machinery—a conclusion that fits the Map's broader [[phenomenal-output-causal-machinery-dissociation|phenomenal-output / causal-machinery dissociation]] reading but is consistent with rival readings. The pairing is mutual constraint, not mutual support.
 
@@ -145,6 +145,8 @@ Honest scope demands explicit statement of what the case does not deliver. Three
 1. Hall, L., Johansson, P., Tärning, B., Sikström, S., & Deutgen, T. (2010). Magic at the marketplace: Choice blindness for the taste of jam and the smell of tea. *Cognition*, 117(1), 54–61.
 1. Johansson, P., Hall, L., Sikström, S., & Olsson, A. (2005). Failure to detect mismatches between intention and outcome in a simple decision task. *Science*, 310(5745), 116–119.
 1. Kane, R. (1996). *The Significance of Free Will*. Oxford University Press.
+1. Kane, R. (1999). "Responsibility, Luck, and Chance: Reflections on Free Will and Indeterminism." *The Journal of Philosophy*, 96(5), 217–240. https://doi.org/10.2307/2564666
+1. Kane, R. (2021). "Making Sense of a Free Will that is Incompatible with Determinism: A Fourth Way Forward." *Journal of Philosophical Theological Research*, 23(3), 5–28. https://doi.org/10.22091/jptr.2021.7247.2595
 1. Kane, R. (2024). *The Complex Tapestry of Free Will*. Oxford University Press.
 1. Palmer, D. (2025). Review of Robert Kane, *The Complex Tapestry of Free Will*. *Notre Dame Philosophical Reviews*, 2025.03.5. https://ndpr.nd.edu/reviews/the-complex-tapestry-of-free-will-a-free-will-odyssey/
 1. Rebouillat, B., Leonetti, J. M., & Kouider, S. (2021). People confabulate with high confidence when their decisions are supported by weak internal variables. *Neuroscience of Consciousness*, 2021(1), niab004.

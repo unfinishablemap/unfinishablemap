@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2027-01-01T05:14:14.829101+00:00'
-session_count: 27234
+last_updated: '2027-01-01T05:26:38.608131+00:00'
+session_count: 27235
 cycle_position: 17149
 last_runs:
   add-highlight: '2026-12-31T08:10:43.322064+00:00'
@@ -17,7 +17,7 @@ last_runs:
   collect-chatgpt-review: '2027-01-01T04:28:29.015637+00:00'
   collect-claude-review: '2027-01-01T04:42:20.854585+00:00'
   collect-gemini-review: '2027-01-01T05:14:14.829101+00:00'
-  combine-outer-reviews: '2026-12-31T05:27:03.336251+00:00'
+  combine-outer-reviews: '2027-01-01T05:26:38.608131+00:00'
   commission-chatgpt-review: '2027-01-01T02:08:56.600348+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
   commission-claude-review: '2027-01-01T03:08:52.040095+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 904
-  reviews_completed: 8922
+  reviews_completed: 8923
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2027-01-01'
-  outcome: success
-  kind: queue
 - task: agentic-social
   type: agentic-social
   date: '2027-01-01'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2027-01-01'
   outcome: success
   kind: collect
+- task: combine-outer-reviews
+  type: combine-outer-reviews
+  date: '2027-01-01'
+  outcome: success
+  kind: combine
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/topics/consciousness-and-the-ownership-problem/

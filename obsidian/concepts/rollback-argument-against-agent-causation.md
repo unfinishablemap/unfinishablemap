@@ -2,9 +2,9 @@
 title: "The Rollback Argument Against Agent Causation"
 description: "Van Inwagen's replay says agent causation leaves an undetermined choice to chance. Every agent-causal reply the Map has found ends in a primitive, and the Map's own debt is an unwritten probability law."
 created: 2026-10-25
-modified: 2026-12-25
+modified: 2027-01-01
 human_modified: null
-ai_modified: 2026-12-25T01:24:03+00:00
+ai_modified: 2027-01-01T05:43:30+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -24,7 +24,7 @@ related_articles:
   - "[[trilemma-of-selection]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-10-25
 last_curated: null
 last_deep_review: 2026-11-14T03:27:59+00:00
@@ -40,7 +40,7 @@ Van Inwagen grants agent causation "for the sake of argument" and presents an ar
 
 Alice tells the truth in an undetermined choice. God causes the universe "to revert to precisely its state" a minute earlier (p. 14) and lets it run again, many times. If she tells the truth in about half the replays, what could we believe about the next one except that each outcome "has an objective, 'ground-floor' probability of 0.5—and there's nothing more to be said" (p. 15)? Rerun the case with Alice agent-causing the brain events behind whichever act she performs, and the conclusion quoted above follows either way (pp. 16–17). Van Inwagen believes "there is something wrong with this argument", but holds that "its flaw is not that it overlooks the possibility that my actions have their root in agent-causation" (p. 18).
 
-The argument needs a probability as well as openness, and van Inwagen infers it from the frequencies the replays converge on.
+The argument needs openness, a probability inferred from the frequencies the replays converge on, and a step from chance to inability: "if it is a mere matter of chance which of these things the agent does, then it cannot be up to the agent which of them he does" (p. 10). Someone who knows the objective odds of his keeping a secret, he argues, cannot promise to keep it, and so is not able to, even if he agent-causes his act (pp. 17–18).
 
 **Names.** Van Inwagen calls the replay "the plausible, intuitive version of the Mind Argument" (p. 16), his own label for an argument "which I have called the Mind Argument because it has appeared so frequently in the pages of *Mind*" (p. 10). John Martin Fischer's review of van Inwagen's *Essay on Free Will* (1983) calls the argument "associated with Hobart" (Fischer 1988: 402), after R. E. Hobart's 1934 *Mind* paper. "Rollback" came later: Lara Buchak writes of "the 'rollback argument,' pioneered by Peter van Inwagen" (2013), and the Stanford Encyclopedia groups "the 'Mind', 'Rollback', or 'Luck' argument" as one family (O'Connor and Franklin 2022, §3.1).
 
@@ -50,7 +50,7 @@ The argument needs a probability as well as openness, and van Inwagen infers it 
 
 László Bernáth and János Tőzsér (2020) sort the replies into three families, and this article follows their taxonomy.
 
-**Accept the chance and call it harmless.** Event-causal libertarians such as Robert Kane, Mark Balaguer and Christopher Evan Franklin deny that the chance undermines control; Franklin (2011) considers "four formulations of the luck argument and find[s] them all wanting"; against the replay itself he grants that the choice is chancy in van Inwagen's sense and denies that chance removes the ability to choose either way (pp. 216–218), a step in van Inwagen's argument this page does not set out. The contrastive explanation Franklin uses against Mele's explanatory form (pp. 222–224), in which probability-raising reasons account for a choice, is an event-causal resource that cannot distinguish the agent-causal view, and the Map's own luck reply does not rest on it ([[agent-causation-and-acting-for-reasons|acting for reasons]]).
+**Accept the chance and call it harmless.** Event-causal libertarians such as Robert Kane, Mark Balaguer and Christopher Evan Franklin deny that the chance undermines control. Against the replay Franklin (2011: 216–218) grants that the choice is chancy in van Inwagen's sense and denies the step to inability. The secret-keeper's odds are beyond his influence, as a chooser's need not be; and on several accounts of ability Alice can do either, though Franklin's states only a necessary condition. The contrastive explanation Franklin uses against Mele's explanatory form (pp. 222–224), in which probability-raising reasons account for a choice, is an event-causal resource that cannot distinguish the agent-causal view, and the Map's own luck reply does not rest on it ([[agent-causation-and-acting-for-reasons|acting for reasons]]).
 
 **Deny that free choices have robust probabilities.** Carl Ginet, E. J. Lowe and Thomas Pink take this line. Buchak argues that the replay's premise about chances "is totally unjustified" (2013), and Leigh Vicens (2016) finds no reason to posit "particular objective probabilities of our free choices". With no fact about what proportion of replays would go each way, the replay has nothing to converge on.
 
@@ -90,6 +90,8 @@ This section is the Map's own analysis, which no source above makes, and it take
 Writing that law would meet the demand for type-level structure and leave the token untouched. If Bernáth and Tőzsér are right, it would sharpen the tension, since the more the law explains the distribution, the less remains for the settling to explain. [[agent-causation-and-acting-for-reasons#costs-integrated|The integrated reading of the Map's selector]] meets the same trade from the side of reasons.
 
 None of this concedes epiphenomenalism. On both branches the agent settles each token outcome; what is owed is a law over the propensities or the conformity of those settlings. Whether one law can be Born-preserving and an O'Connor-style propensity profile without falling to Bernáth and Tőzsér's objection is the open question this analysis poses and does not settle.
+
+**Ability.** On the second branch van Inwagen's step to inability has no objective odds to start from; on the first the Map must deny it, since it has the agent settle what the odds leave open. Calling the settling primitive asserts that ability without explaining it, so that account is owed.
 
 ## Bedrock at the Token {#bedrock}
 

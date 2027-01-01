@@ -10,6 +10,22 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 05:43 UTC - refine-draft
+- **Status**: Success
+- **Files**: [event-causal-libertarianism](/topics/event-causal-libertarianism/), [rollback-argument-against-agent-causation](/concepts/rollback-argument-against-agent-causation/), [authorship-of-action-divergence](/topics/authorship-of-action-divergence/)
+- **Original score**: not run (coordinated rewrite from seven tasks and the 2027-01-01 outer-review synthesis)
+- **Words** (`analyze_length`): 3,540 to 3,897; 3,125 to 3,236; 2,981 to 3,041
+- **Changes, event-causal page**: libertarianism defined with incompatibilism; non-causal wing defined by "need not be caused"; Franklin dated (2011 to 2018, then 2019); Ekstrom "may then"; Balaguer's hybrid remark and non-endorsement; Kane's simultaneous efforts ended at 2021 and the AC/EC label dated to 2011; Kane a substance ontologist; Clarke's account described as integrated; Ginet's answer on brain stimulation; luck section rebuilt (luck presses every wing; Pereboom's definition of settling; the premise stated; replies by Clarke, Balaguer, Franklin 2014 and Kane, with Pereboom's answer); Jacobs and O'Connor as exploring, not endorsing; Mele separated from the replay; Relation section names the dualist event-causal rival, calls the preference for agent causation a commitment and states the same luck question for the Map. "Further Reading" removed, all eight targets linked in the body. No heading changed except that removal. Nine references added.
+- **Changes, rollback page**: van Inwagen's step from chance to inability stated (2000: 10, 17-18); Franklin's denial and its limit; a paragraph saying that the Map owes an account of ability.
+- **Changes, authorship page**: Kane's withdrawal of simultaneous efforts dated to 2021; two references added.
+- **Engagement with Pereboom (disappearing agent)**: Mode Two; the inference needs a premise about event-grounded settling that the objection does not argue for.
+- **Engagement with Clarke, Balaguer, Franklin (2014)**: Mode Three; the Map accepts the premise they deny as a framework commitment and does not show their position defective on its own terms.
+- **Engagement with Kane**: Mixed; the critics' in-framework replies on the effort and on choice against no choice (Mode One, theirs), then Mode Three for the AC/EC view.
+- **Engagement with the dualist event-causal rival**: Mode Three; the tenets leave it open.
+- **Engagement with Ginet**: Mode One, as the critics' objection, with Ginet's answer given.
+- **Engagement with van Inwagen (rollback page)**: Mode Three; the Map denies the step to inability on one branch and records that its account of ability is owed.
+- **Published**: yes
+
 ## 2027-01-01 05:25 UTC - combine-outer-reviews
 - **Status**: Success
 - **Cycle**: 2027-01-01
