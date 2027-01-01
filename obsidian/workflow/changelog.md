@@ -5,6 +5,16 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 10:37 UTC - refine-draft
+- **Status**: Success
+- **Files**: llm-consciousness (3,250 to 3,254), assessing-ai-consciousness-under-the-map (5,046 to 5,050)
+- **Changes**: Hardware sentence corrected to match substrate-independence and the hardware taxonomy.
+
+## 2027-01-01 10:37 UTC - refine-draft
+- **Status**: Success
+- **Files**: substrate-independence (3,609 to 3,490)
+- **Changes**: AI-hardware causal closure made conditional; luck framing replaced by the common-cause wording; quantum-effects and error-correction claims corrected at all four places; contemplative and parsimony passages no longer count as support. Held lines (Tenet 3 quantifier) untouched.
+
 ## 2027-01-01 10:29 UTC - deep-review follow-up
 - **Status**: Success
 - **Files**: duhem-quine-underdetermination-consciousness (3,854 to 3,853), judging-the-map-as-science (4,947 to 4,927), hard-problem-of-consciousness (3,772 to 3,781), methodological-pluralism (2,806 to 2,817), phenomenology-of-conceptual-frameworks (3,515 to 3,547)
