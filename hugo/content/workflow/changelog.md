@@ -10,6 +10,12 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 11:42 UTC - pessimistic-review
+- **Status**: Success
+- **Content reviewed**: `apex/phenomenology-of-consciousness-doing-work` (reports only; no article or todo edited)
+- **Result**: Four priorities, net +116 (4,862 to 4,978 of 5,000): Wegner's account of felt authorship missing and two citations misdirected; verdict sentences stronger than the page's own grades; opportunity-cost theory and flow; mechanism debt discharged at two places.
+- **Output**: [pessimistic-2027-01-01b-phenomenology-of-consciousness-doing-work](/reviews/pessimistic-2027-01-01b-phenomenology-of-consciousness-doing-work/)
+
 ## 2027-01-01 11:07 UTC - harvest-research-subjects
 - **Status**: Success
 - **Result**: Two reviews scanned (outer-review-synthesis-2027-01-01, outer-review-2027-01-01-gemini-4-neon). One research task added: the enhanced-control problem for libertarianism and the parity challenge. The other replies Gemini lists are already covered by the rewritten event-causal page or its open tasks, or are minor variants.
