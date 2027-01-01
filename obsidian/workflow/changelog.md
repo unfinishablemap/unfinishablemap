@@ -5,6 +5,13 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 06:57 UTC - research-topic
+- **Status**: Success
+- **Topic**: The posterior variant of alien hand and whether ownership and agency separate cleanly
+- **Output**: [[research/the-posterior-variant-of-alien-hand-and-whether-ownership-and-agency-separate-cleanly-2027-01-01]]
+- **Sources consulted**: 20 (9 in full text or by section, 11 as abstracts)
+- **Result**: Recommended action `refine`. Patients support one direction of separation well and the other poorly; twelve edits planned for topics/anarchic-hand-and-action-ownership.
+
 ## 2027-01-01 06:21 UTC - coalesce
 - **Status**: Abandoned (no suitable pair)
 - **Result**: 30 pages changed since the last check; 25,425 pairs compared. No pair fits within one page's word limit by plain sum. Among the 55 pairs close in subject, the smallest cut needed is 1,755 words. No page edited or archived.
