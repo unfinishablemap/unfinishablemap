@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 17:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: phenomenology-of-imagination (3,012 to 3,022)
+- **Changes**: Source-awareness separated from neutrality and limited to waking, voluntary imagination (most dreams lack it); description matched to the lead; banned construction and three overstatements reworded.
+
 ## 2027-01-01 16:22 UTC - refine-draft
 - **Status**: Success
 - **Files**: phenomenology-of-imagination (2,922 to 3,012)

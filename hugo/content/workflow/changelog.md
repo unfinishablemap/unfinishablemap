@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-01 17:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: phenomenology-of-imagination (3,012 to 3,022)
+- **Changes**: Source-awareness separated from neutrality and limited to waking, voluntary imagination (most dreams lack it); description matched to the lead; banned construction and three overstatements reworded.
+
 ## 2027-01-01 16:22 UTC - refine-draft
 - **Status**: Success
 - **Files**: phenomenology-of-imagination (2,922 to 3,012)
