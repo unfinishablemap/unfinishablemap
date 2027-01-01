@@ -10736,15 +10736,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2027-01-01
 - **Notes**: (1) `concepts/ai-consciousness-typology` L167 (3,498/3,500, NET ZERO OR LESS): "This *content-manner independence* (Klein 2016)". The reviewer found neither the term nor the "I visited Rome" example in Klein (2013, full text) or in the abstract of Klein (2016). Klein (2013) does argue that what makes a memory episodic is the manner in which its content is received; `concepts/types-of-consciousness` has the corrected sentence and reference. Keep the phrase only as the Map's own. (2) `concepts/qualia` L110 (4,025/3,500, already over: shorten): "each of which may be present or absent independently": Schwitzgebel calls them "possibly essential" and argues we cannot tell which are. (3) CHECK ONLY: `anoetic-noetic-autonoetic-consciousness` L106 and `semantic-memory` L179 (3,499/3,500) use "content-manner"; change them only if they credit it to Klein. Strings by text, count 1. No "This is not X. It is Y."; no "load-bearing". Bump ai_modified from `date -u`; add your model to ai_system only if absent. Changelog, sync, verify both trees.
 
-### P2: `apex/phenomenology-of-consciousness-doing-work` never states Wegner's rival account of felt authorship, and several verdict sentences outrun the page's own grades (apply the 2027-01-01b pessimistic review)
-- **Type**: refine-draft
-- **File**: obsidian/apex/phenomenology-of-consciousness-doing-work.md
-- **Status**: pending
-- **Review file**: reviews/pessimistic-2027-01-01b-phenomenology-of-consciousness-doing-work.md
-- **Source**: pessimistic-review 2027-01-01
-- **Generated**: 2027-01-01
-- **Notes**: Apply all 20 OLD/NEW pairs (1a to 4e) in the review's section `## Priority List`, pulled by script, each OLD at str.count 1. LENGTH: 4,862 to about 4,978 of hard 5,000 (gate `>=`), so apply 1b, 2g and item 4 in the same pass; if over, drop the "He also thought" sentence in 2f, then the last sentence of 3b. 1a and 1c go together (1b removes the only use of Wegner 2002). CHECKED BY THE DRIVER at source: James ch. 26 has "in short" and "insoluble on strictly psychologic grounds"; Nisbett and Wilson p. 243 (subjects chose, and denied the position effect); Kurzban "next-best use" and flow in Fig. 1; Stapp 2000 "not weakened by decoherence"; Wegner 2003 title. In 1a read "has no other apparent cause" as said of the ACT; adjust the grammar if it reads as the thought. GUARDS: whether the phenomenology of choice and effort is evidence of efficacy is an OPEN human decision: keep "without proving that it does", never "is no evidence", and leave L149 alone. The Lutz sentence ending the L78 paragraph belongs to another open P3. Epiphenomenalism is rejected by commitment, never conceded. Preserve the strengths the review lists. No "This is not X. It is Y."; no "load-bearing"; no padding hedges. ai_modified and modified from `date -u`; ai_system append only if absent; changelog; sync; verify both trees. No browser tools. No commit.
-
 ### P3: Three pages say the Zeno mechanism holds neural patterns "stable against decoherence", which Stapp (2000) denies needing; `apex/attention-as-causal-bridge` also misquotes James, and two pages use a retired title for `concepts/mental-effort`
 - **Type**: refine-draft
 - **File**: obsidian/apex/attention-as-causal-bridge.md
@@ -10757,6 +10748,11 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2027-01-01: `apex/phenomenology-of-consciousness-doing-work` never states Wegner's rival account of felt authorship, and several verdict sentences outrun the page's own grades (apply the 2027-01-01b pessimistic review)
+- **Type**: refine-draft
+- **File**: obsidian/apex/phenomenology-of-consciousness-doing-work.md
+- **Notes**: Apply all 20 OLD/NEW pairs (1a to 4e) in the review's section `## Priority List`, pulled by script, each OLD at str.count 1. LENGTH: 4,862 to about 4,978 of hard 5,000 (gate `>=`), so apply 1b, 2g and item 4 in the same pass; if over, drop the "He also thought" sentence in 2f, then the last sentence of 3b. 1a and 1c go together (1b removes the only use of Wegner 2002). CHECKED BY THE DRIVER at source: James ch. 26 has "in short" and "insoluble on strictly psychologic grounds"; Nisbett and Wilson p. 243 (subjects chose, and denied the position effect); Kurzban "next-best use" and flow in Fig. 1; Stapp 2000 "not weakened by decoherence"; Wegner 2003 title. In 1a read "has no other apparent cause" as said of the ACT; adjust the grammar if it reads as the thought. GUARDS: whether the phenomenology of choice and effort is evidence of efficacy is an OPEN human decision: keep "without proving that it does", never "is no evidence", and leave L149 alone. The Lutz sentence ending the L78 paragraph belongs to another open P3. Epiphenomenalism is rejected by commitment, never conceded. Preserve the strengths the review lists. No "This is not X. It is Y."; no "load-bearing"; no padding hedges. ai_modified and modified from `date -u`; ai_system append only if absent; changelog; sync; verify both trees. No browser tools. No commit.
 
 ### ✓ 2027-01-01: `concepts/temporal-structure-of-understanding` L178/L182/L188 restates the coincidence objection as unanswered, makes the demoted Zeno picture "The Map's reply", and rests the Dualism paragraph on Tenet 3's guidance claim
 - **Type**: refine-draft
