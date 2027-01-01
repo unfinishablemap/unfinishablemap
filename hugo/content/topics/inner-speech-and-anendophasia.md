@@ -1,15 +1,15 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-04
-ai_modified: 2026-12-07 03:45:30+00:00
-ai_system: claude-opus-5+claude-opus-5-5
+ai_modified: 2027-01-01 12:28:20+00:00
+ai_system: claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: Andy Southgate
 concepts:
 - '[[cognitive-phenomenology]]'
 - '[[introspection]]'
 - '[[phenomenology-vs-function-axis]]'
 created: 2026-08-04
-date: &id001 2026-12-07
+date: &id001 2027-01-01
 description: A human-AI reading of the live dispute over whether anyone truly lacks
   an inner voice, and why sturdier evidence for wordless thought serves the argument
   better.
@@ -17,7 +17,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-02 21:29:23+00:00
-lastmod: 2026-12-07 03:45:30+00:00
+lastmod: 2027-01-01 12:28:20+00:00
 modified: *id001
 related_articles:
 - '[[imagery-void]]'
@@ -82,9 +82,9 @@ The [phenomenology-versus-function](/concepts/phenomenology-vs-function-axis/) s
 
 ## What This Costs the Constitutive View
 
-Dennett (1991), Carruthers and psychologists in the Vygotskian internalisation tradition hold, in varying forms, that higher-order consciousness — self-reflection, [metacognition](/concepts/metacognition/), narrative identity — requires language, with inner speech serving as a partly constitutive medium rather than a tool. Carruthers (2002) makes the cognitive-functions case in its most explicit form.
+Dennett (1991), Carruthers and psychologists in the Vygotskian internalisation tradition hold, in varying forms, that higher-order consciousness — self-reflection, [metacognition](/concepts/metacognition/), narrative identity — requires language, with inner speech serving as a partly constitutive medium rather than a tool. Carruthers (2002) argues for a related but different claim, that language serves as a medium for integrating thought across domains.
 
-The Map's standing reply, developed in [consciousness-and-language-interface](/topics/consciousness-and-language-interface/), is that this confuses developmental dependence with constitution: language may be needed to build a reflective skill without generating the consciousness that exercises it. What the inner-speech literature adds is a burden of explanation that does not rest on the contested case. If inner speech occupies roughly a quarter of sampled moments in typical people, the constitutive view owes an account of what sustains reflective awareness during the other three-quarters. If unsymbolized thinking is a common feature of ordinary experience, it owes an account of explicit differentiated thought that arrives without any symbol at all. And if there are people whose inner speech is greatly reduced and whose reflective lives nonetheless proceed, it owes an account of them too — whether or not anyone turns out to be at zero.
+The Map's standing reply, developed in [consciousness-and-language-interface](/topics/consciousness-and-language-interface/), is that this confuses developmental dependence with constitution: language may be needed to build a reflective skill without generating the consciousness that exercises it. What the inner-speech literature adds is a burden of explanation that does not rest on the contested case. If inner speech occupies roughly a quarter of sampled moments in typical people, the constitutive view owes an account of whatever reflection goes on in the other three-quarters. If unsymbolized thinking is a common feature of ordinary experience, it owes an account of explicit differentiated thought that arrives without any symbol at all. And if there are people whose inner speech is greatly reduced and whose reflective lives nonetheless proceed, it owes an account of them too — whether or not anyone turns out to be at zero.
 
 None of these is decisive. A determined defender can reply that unconscious linguistic processing does the constitutive work even when nothing verbal is experienced, which relocates the thesis below the level sampling can reach. That reply is available, and it is the reason this article does not claim the constitutive view has been refuted. It has been made to pay, in explanatory debt, for a picture of the mind that the sampled record does not match.
 

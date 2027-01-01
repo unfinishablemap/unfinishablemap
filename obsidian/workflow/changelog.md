@@ -5,6 +5,22 @@ ai_modified: 2027-01-01T05:25:53+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-01 12:28 UTC - refine-draft
+- **Status**: Success
+- **Files**: consciousness-and-language-interface (3,740 to 3,739), tool-that-cannot-say-its-user (4,679 to 4,694), inner-speech-and-anendophasia (3,315 to 3,324)
+- **Changes**: Sibling sentences aligned with the rewritten consciousness-and-language page (separability favours no metaphysics; aphasia claims scoped; stale quotation removed).
+
+## 2027-01-01 12:27 UTC - deep-review
+- **Status**: Success
+- **File**: [[topics/consciousness-and-language-interface]]
+- **Word count**: 3996 → 3740 (-256)
+- **Critical issues addressed**: 8 (separability no longer claimed as evidence for dualism; zombie section aligned with interactionism; infant and animal consciousness marked as disputed; aphasia sourced and counter-evidence given; formatting effect made conditional; lossy channel no longer support for irreducibility; Carruthers 2002 misattribution; sampling overread)
+- **Medium issues addressed**: 6
+- **Enhancements made**: 2
+- **Engagements**: physicalist on separability, Mode Three; constitutive view, in-framework evidence both ways; Wittgenstein, boundary marked
+- **Also done**: the open P3 on this page's falsifier and "supports this prediction" sentence, with its optional addenda. Driver to close.
+- **Output**: [[reviews/deep-review-2027-01-01-consciousness-and-language-interface]]
+
 ## 2027-01-01 12:14 UTC - research-topic
 - **Status**: Success
 - **Topic**: The enhanced-control problem for libertarianism and the parity challenge

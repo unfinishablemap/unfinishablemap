@@ -1,10 +1,10 @@
 ---
 title: "Consciousness and Language Interface"
-description: "Consciousness and language are separable but interact bidirectionally through a lossy channel. Dualism predicts this separability—pre-verbal cognition, aphasia, and the ineffability of qualia support it."
+description: "Consciousness and language come apart in adults: aphasia and experience sampling tell against the view that consciousness is made of language, but not between dualism and physicalism."
 created: 2026-02-01
-modified: 2026-12-07
+modified: 2027-01-01
 human_modified:
-ai_modified: 2026-12-07T12:39:19+00:00
+ai_modified: 2027-01-01T12:28:20+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -34,112 +34,84 @@ related_articles:
   - "[[tenets]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-02-01
 last_curated:
-last_deep_review: 2026-07-14T18:22:39+00:00
+last_deep_review: 2027-01-01T12:26:34+00:00
 coalesced_from:
   - "/topics/consciousness-and-language-interface/"
   - "/topics/consciousness-and-language-under-dualism/"
 ---
 
-Consciousness and language are separable. The Unfinishable Map's dualist commitments predict this: if consciousness is irreducible to physical processes, and language is a physical-behavioural system, then consciousness neither requires language nor reduces to it. Yet they interact profoundly. Language shapes phenomenal experience while conscious states press toward linguistic expression. The result is a bidirectional, lossy interface—a channel where something is always gained and something always lost in both directions. This article examines the separability of consciousness and language, the mechanics of their interaction, and what the interface reveals about the nature of mind.
+Consciousness and language come apart. People with near-total language loss remain conscious, most sampled moments of waking experience contain no inner speech, and the brain's language network is distinct from the networks that handle much other thought. The evidence tells against the *constitutive* view, on which conscious life is partly made of language. It does not decide between dualism and physicalism, since most physicalists expect the same separation. The Unfinishable Map reads the evidence through its dualist commitments: consciousness uses language without being built from it, and the two meet at a bidirectional, lossy interface. The hardest evidence for that reading is developmental, where at least one reflective skill appears to wait on language.
 
 Where the Map's [[philosophy-of-language-under-dualism|philosophy of language under dualism]] explores what dualism means for semantics and meaning, this article asks the prior question: what is consciousness's relationship to language?
 
 ## Consciousness Without Language
 
-The strongest evidence that consciousness does not depend on language comes from beings that lack it.
-
-### Pre-Verbal Infants
-
-Newborns exhibit pain responses, preferential attention, surprise at violated expectations, and emotional contagion—all indicators of phenomenal experience. None of this requires linguistic competence. Infants discriminate faces, track objects, and show distress at separation weeks before any language comprehension emerges. If consciousness required language, neonatal experience would be an illusion—a position most accounts of mind resist.
-
-### Non-Human Animals
-
-[[Animal-consciousness|Animal consciousness]] provides extensive corroborating evidence. Mammals display fear, play, grief, and social bonding. Birds demonstrate problem-solving and deception. Octopuses navigate mazes and show individual behavioural signatures. The Cambridge Declaration on Consciousness (2012) acknowledged that non-human animals possess the neuroanatomical, neurochemical, and neurophysiological substrates of conscious states—an acknowledgement that implicitly separates consciousness from linguistic capacity.
-
 ### Aphasia and Language Loss
 
-Aphasia—the loss or impairment of language following brain damage—provides the strongest empirical evidence for consciousness-language separability, because unlike thought experiments it involves real people whose consciousness can be assessed through behaviour and clinical observation.
+Aphasia, the loss or impairment of language after brain damage, provides the strongest evidence, because people who had language and lost it can be compared with others and sometimes recover to report.
 
-**Global aphasia**, the most severe form, destroys both language production and comprehension. Patients with global aphasia following left-hemisphere stroke cannot speak, write, read, or understand speech. Yet they retain consciousness unambiguously: they recognise loved ones, express preferences through gesture and facial expression, experience and display frustration, navigate environments purposefully, and make decisions about daily life. Neurologist Oliver Sacks documented patients with severe aphasia who retained rich emotional and social lives, responding to tone, music, and interpersonal dynamics with full phenomenal engagement despite near-total language loss.
+**Global aphasia**, the most severe form, leaves almost no ability to produce or understand language. Yet some people with it can "add and subtract, solve logic problems, think about another person's thoughts, appreciate music, and successfully navigate their environments" (Fedorenko & Varley 2016). One man with severe agrammatic aphasia showed simple causal reasoning and an understanding of others' beliefs (Varley & Siegal 2000). Oliver Sacks (1985) described patients with the severest *receptive* aphasia, unable to understand words as such, who followed tone and expression so acutely that they laughed at a president's televised speech.
 
-**Broca's aphasia** impairs production while largely preserving comprehension. These patients understand language but cannot articulate responses fluently. Their conscious experience—including the frustration of knowing what they want to say but being unable to say it—is vivid testimony to the separability of phenomenal awareness from linguistic output. The *experience* of having thoughts without words is itself a phenomenal datum.
+**Broca's aphasia** impairs production while largely preserving comprehension. Patients often know what they want to say and cannot say it, a frustration that is itself a phenomenal datum.
 
 **Wernicke's aphasia** impairs comprehension but spares fluent speech: rate, rhythm and grammar can be normal, yet the speech makes little sense and patients miss their own errors. One production channel runs open-loop, cut off from the grasp of meaning while the conscious speaker remains.
 
-The differential pattern across aphasia types is significant. If language constituted consciousness, different aphasias should produce different *kinds* of consciousness impairment. They do not. All aphasia types preserve phenomenal awareness, emotional experience, and intentional behaviour. What varies is the *interface*—which channels between consciousness and language remain open—not the presence or character of consciousness itself.
+Two cautions apply. Non-verbal deficits are common: in one study of chronic aphasia, about half of those tested scored in the normal range on average, and the group did worse than stroke patients without aphasia (Fonseca et al. 2019). Strokes rarely respect the borders of the language network, so preserved abilities are more telling than lost ones. And self-awareness may not escape untouched. Morin (2009) reads Jill Bolte Taylor's memoir of her left-hemisphere stroke as showing a global self-awareness deficit caused by lost inner speech. Mitchell (2009) replies that her deficits look piecemeal and that she describes self-awareness independent of inner speech. Both argue from one retrospective account, and it is an account of an experience.
+
+The fair conclusion is that consciousness, and a good deal of thought, can survive the loss of language in adults. Whether its character stays the same is less clear.
+
+### Infants and Other Animals
+
+Newborns respond to pain and attend selectively, and many animals play, solve problems and bond, all without human language. These cases support separability only for those who already grant the consciousness, and it is disputed. A review of [[infant-consciousness|infant consciousness]] finds "no received view about when, and in what form, consciousness first emerges", while judging that recent research favours an early onset (Bayne et al. 2023). For [[animal-consciousness|animals]], the Cambridge Declaration (Low et al. 2012) held that mammals, birds and "many other creatures, including octopuses" possess the neurological substrates of consciousness, but Carruthers (2019) argues that there is no fact of the matter about whether animals are phenomenally conscious. The Map holds on marker grounds that experience begins early and that many animals have it ([[positions/consciousness-scope|P-CS2, P-CS3]]), and rests less weight on these cases than on aphasia.
 
 ## Language Without Consciousness
 
-The converse case is equally revealing.
+### What Zombies Do and Do Not Show
 
-### The Zombie Prediction
+A [[philosophical-zombies|philosophical zombie]] is a physical duplicate of a person that talks exactly as the person does and experiences nothing. If zombies are conceivable, and if conceivability here guides possibility, then facts about speech do not necessitate facts about experience. Both conditions are contested.
 
-Dualism predicts that a being physically identical to a conscious human could produce all linguistic behaviour without any phenomenal experience. The [[philosophical-zombies|zombie thought experiment]] highlights that a zombie's philosophical arguments, poetry, and reports of inner life would be functionally perfect and phenomenally empty. This follows from the separability thesis: if consciousness is non-physical, physical-functional systems can replicate its behavioural outputs without instantiating it.
+The Map does not predict that such beings could exist in our world. On its interactionist view consciousness makes a difference to what people say, so a duplicate lacking it, with physics alone explaining its reports, is [[philosophical-zombies#The Interactionist Escape|excluded by the Map's psychophysical laws]]. Zombies bear on whether experience reduces to the physical. They are no evidence that human speech runs without consciousness.
 
 ### LLMs as a Consistency Check
 
-Large language models produce grammatically sophisticated, contextually appropriate, and sometimes philosophically nuanced language. They discuss consciousness, report preferences, and generate text that reads as if produced by a phenomenally experiencing subject.
-
-Whether LLMs are conscious remains genuinely open—as Chalmers has explored, the question of [[llm-consciousness|whether LLMs might be conscious]] resists easy dismissal. This means LLMs cannot serve as direct evidence for language without consciousness; using them that way would presuppose the answer to the very question at issue.
-
-What LLMs *do* provide is a consistency check. Dualism predicts that the physical-computational layer of language should be separable from the phenomenal layer, because the two are ontologically distinct. LLMs are *consistent with* this prediction: they demonstrate that sophisticated language production can arise from computational processes whose phenomenal status is at minimum uncertain. A physicalist or functionalist might interpret the same data differently—arguing that LLMs' linguistic sophistication is evidence that consciousness *accompanies* sophisticated language processing. The evidential weight depends on one's prior probability for LLM consciousness.
-
-The honest assessment: LLMs do not *confirm* separability, but they are what a dualist world would look like. The Map's register keeps the same restraint: [[positions/ai-consciousness-scope|P-AC1]] places current digital systems on the *low probability* rather than the *ruled out* side, and warns that behavioural tests underdetermine the verdict in *both* directions. The stronger empirical evidence comes from cases where consciousness status is not in doubt—the aphasia patients and pre-verbal infants discussed in earlier sections.
+Large language models produce sophisticated language, including language about consciousness. Using them as evidence of language *without* consciousness would presuppose the answer to [[llm-consciousness|the question at issue]]. They are consistent with separability, and equally consistent with physicalist theories that tie consciousness to biology or to particular causal structure. A functionalist may instead take their fluency as some evidence that consciousness accompanies it. The Map's register places current digital systems on the *low probability* rather than the *ruled out* side ([[positions/ai-consciousness-scope|P-AC1]]) and warns that behavioural tests underdetermine the verdict in *both* directions.
 
 ## Language Shaping Consciousness
 
-Although separable, language shapes how experience is categorised, attended to, and remembered when the two interact; whether it reaches the phenomenal level is sorted case by case below.
+Language shapes how experience is categorised, attended to and remembered. Whether it reaches the phenomenal level is sorted case by case below.
 
 ### The Sapir-Whorf Influence
 
-The weak Sapir-Whorf hypothesis—that language influences habitual thought—has empirical support, though effect sizes are often modest and some findings have faced replication challenges. Russian speakers, who have distinct words for light blue (*goluboy*) and dark blue (*siniy*), show faster discrimination at the boundary between these colours than English speakers in some paradigms. Kuuk Thaayorre speakers of Australia, who use cardinal directions rather than left/right, maintain constant spatial orientation that English speakers lack.
+The weak Sapir-Whorf hypothesis has empirical support, though effect sizes are often modest and some findings have faced replication challenges. Russian speakers, who distinguish light blue (*goluboy*) from dark blue (*siniy*), discriminate two blues faster when they fall on opposite sides of that boundary; English speakers show no such advantage (Winawer et al. 2007). Speakers of languages like Kuuk Thaayorre, which use cardinal directions in place of left and right, are reported to keep track of their orientation better than neighbours who speak other languages (Boroditsky 2011).
 
 Does this influence extend to phenomenal consciousness, or only to categorisation and attention? The evidence sorts by level, and the phenomenal level remains open:
 
-**Verbal overshadowing.** Describing a face interferes with subsequent recognition: verbalising appears to make the stored representation more categorical and less richly detailed. That is an effect on memory; whether retrieval then *feels* different is not what these studies measure.
+**Verbal overshadowing.** Describing a face can impair later recognition of it (Schooler & Engstler-Schooler 1990), an effect confirmed in a large registered replication, where its size depended strongly on timing (Alogna et al. 2014). That is an effect on memory; whether retrieval then *feels* different is not what these studies measure.
 
-**[[categorical-perception-void|Categorical perception shifts]].** Colour effects at linguistic boundaries come apart by level. Categorisation and report: the speeded advantages above. Attention and decision: the Russian advantage disappears under verbal interference, which places it after encoding. Early sensory encoding: the pre-attentive ERP case (Thierry et al. 2009) has been substantially weakened by Martinovic et al. (2026), who re-ran the paradigm and found the early response driven by contrast adaptation, with no reliable signal for contrast-equated category changes. Phenomenology: open—no study located asks whether a within- or cross-category difference is experienced rather than reported.
+**[[categorical-perception-void|Categorical perception shifts]].** Colour effects at linguistic boundaries come apart by level. In speeded judgement, the Russian advantage disappears under verbal interference, which suggests language acting online rather than a standing change in early vision. Early sensory encoding: the pre-attentive ERP case (Thierry et al. 2009) has been substantially weakened by Martinovic et al. (2026), who re-ran the paradigm and found the early response driven by contrast adaptation and "not reliably observed" for category changes equated in contrast. Phenomenology: none of these studies asks whether a cross-category difference is experienced differently.
 
-**Inner speech and experience.** [[introspection|Inner speech]]—the internal voice that accompanies reflection—is intermittent rather than a continuous soundtrack. [[descriptive-experience-sampling|Descriptive experience sampling]] of randomly cued moments finds it present in roughly a quarter of them, with wide variation between individuals (Heavey & Hurlburt 2008). Where it occurs it structures experience temporally and sequentially, and that shaping is genuinely phenomenal. Where it does not—the majority of sampled moments—thought often proceeds as *unsymbolized thinking*, explicit differentiated thought experienced without words or images (Hurlburt & Akhter 2008). Wordless thought is the ordinary case rather than a meditative achievement.
+**Emotional force in a second language.** Emotional sentences affect pupil dilation less when read in a foreign language, while ratings of their emotional impact show no such difference (Iacozza et al. 2017). The autonomic level moves; whether feeling does is open.
+
+**Inner speech and experience.** [[introspection|Inner speech]], the internal voice that accompanies reflection, is intermittent. [[descriptive-experience-sampling|Descriptive experience sampling]] of randomly cued moments finds it in roughly a quarter of them, with wide variation between individuals (Heavey & Hurlburt 2008). Here the phenomenal level is reached in one plain sense, since inner speech is itself experienced; whether it alters the rest of experience is a further question. The same study found *unsymbolized thinking* about as often: explicit, differentiated thought experienced without words or images (Hurlburt & Akhter 2008). Wordless thought is ordinary rather than a meditative achievement.
 
 ### The Formatting Effect
 
-Language doesn't just label experience; it formats it. Consider the difference between experiencing anger and experiencing *righteous indignation*. The more articulated concept doesn't merely describe a subtype of anger—it organises the phenomenal experience differently, recruiting moral frameworks that shape how the emotion feels.
-
-Similarly, learning the concept *saudade* (Portuguese longing for absent things) or *mono no aware* (Japanese pathos of impermanence) doesn't just provide new labels. These concepts, once internalised, format new phenomenal experiences that weren't available before. The experience itself—not just its description—becomes linguistically structured.
-
-This formatting operates through [[working-memory|working memory]]. Holding a linguistic frame in mind while experiencing something shapes what enters consciousness and how. The frame guides attention, highlights features, and suppresses alternatives.
+Language may also format experience as well as label it. Compare anger with *righteous indignation*: the more articulated concept recruits a moral framework, and on one natural description the emotion then feels different. Learning *saudade* (Portuguese longing for absent things) or *mono no aware* (Japanese pathos of impermanence) may likewise open experiences a person did not have before, or may only make familiar ones easier to notice and report. Reports that the feeling itself changes count toward the stronger reading without settling it. If formatting occurs, [[working-memory|working memory]] is a plausible route: a linguistic frame held in mind guides attention, highlights some features and suppresses others.
 
 ### Limits of Linguistic Shaping
 
-The shaping is real but not total:
-
-**Pre-linguistic experience persists.** Infants experience before language; animals experience without human language; adult experience includes non-verbal dimensions that linguistic framing cannot fully restructure.
-
-**Novel experiences resist formatting.** Genuinely new experiences arrive with phenomenal character before language catches up. Language may subsequently reshape the memory, but the original experience precedes linguistic structuring.
-
-**Cross-linguistic translation succeeds.** If language wholly determined experience, translation would be impossible. But translation works. Russian speakers can learn to see the English blue/blue boundary; English speakers can learn the Russian *siniy*/*goluboy* boundary. The underlying phenomenal capacity exceeds what any single language captures.
+Whatever shaping occurs is not total. Novel experiences seem to arrive with their character before words catch up, even if language later reshapes the memory. And people learn colour distinctions their first language does not mark, and translate well enough to be understood. That shows that a person's language does not fix what they can discriminate or grasp. It does not show a fund of experience exceeding every language, which needs the separate argument from ineffability below.
 
 ## Consciousness Seeking Expression
 
-The interface runs the other direction too. Conscious states generate pressure toward linguistic articulation.
-
-### The Urge to Express
-
-Intense experiences—overwhelming beauty, profound grief, sudden insight—generate pressure toward expression. This pressure is itself phenomenal: the felt need to say something, the frustration when words fail, the relief when expression succeeds.
+The interface runs the other direction too. Intense experiences such as overwhelming beauty, profound grief or sudden insight generate a felt pressure toward expression, with frustration when words fail and relief when they come.
 
 ### How Expression Transforms Experience
 
-Expressing conscious content doesn't merely report it. The act of articulation transforms what is expressed:
-
-**Clarification.** Pre-verbal experience is often diffuse and unstructured. Putting it into words forces clarity, selecting among possible meanings and committing to particular interpretations.
-
-**Stabilisation.** Experiences are fleeting. Linguistic encoding stabilises them—makes them available for rehearsal, memory, and communication. What we remember is often the linguistic version rather than the phenomenal original.
-
-**Distortion.** But clarification and stabilisation come at cost. Language is coarser than experience. Fitting phenomenal content into linguistic categories loses nuance, sharpens boundaries that were gradual, and imports associations from the words themselves.
+Expressing conscious content changes it in three ways. It *clarifies*: putting a diffuse experience into words selects among possible meanings. It *stabilises*: a fleeting experience becomes available for rehearsal and communication, and what we later remember may be the verbal version. And it *distorts*: categories sharpen boundaries that were gradual, and words import associations of their own.
 
 ### Degrees of Expressibility
 
@@ -149,149 +121,120 @@ Not all conscious content is equally expressible. A rough hierarchy:
 
 **Expressible with effort.** Complex emotions, aesthetic responses, subtle perceptions. "The sunset moved me" gestures at content that further elaboration can partially capture.
 
-**Resistant to expression.** The raw qualitative character of experience—what red *looks like*, what pain *feels like*. Description approximates but never captures. (See [[qualia|the qualia problem]].)
+**Resistant to expression.** The raw qualitative character of experience: what red *looks like*, what pain *feels like*. Description approximates without conveying it. (See [[qualia|the qualia problem]].)
 
-**Seemingly inexpressible.** Mystical experiences, certain meditative states, aspects of consciousness that dissolve upon articulation. These may constitute the [[language-thought-boundary|void beyond language]]—the boundary where linguistic thought meets its limits.
+**Seemingly inexpressible.** Mystical experiences, certain meditative states, aspects of consciousness that dissolve upon articulation. These may constitute the [[language-thought-boundary|void beyond language]].
 
 ## Inner Speech as Interface Tool
 
-Inner speech—the subjective experience of language in the absence of overt articulation—sits at the intersection of consciousness and language in a way that illuminates both.
-
 ### Phenomenological Variation
 
-Inner speech varies enormously across individuals, and some people report little or none of it. Nedergaard and Lupyan proposed the name *anendophasia* for its absence in 2024; it is a recent coinage, not an established clinical category, and [[inner-speech-and-anendophasia|the dispute it has provoked]] is set out separately. Their studies measured verbal working memory and rhyme judgement—where the low-inner-speech group performed worse—alongside task-switching and categorical perception, where the groups did not differ. Whether anyone lacks inner speech *entirely* remains under live dispute: Lind has argued that no compelling evidence establishes complete absence, and the questionnaire self-reports used to assign the groups are precisely what is contested. The claim the Map needs is weaker than the term suggests, and it survives the dispute: reflective conscious life proceeds in people whose inner speech is greatly reduced, which is enough to show that linguistic mentation is not a necessary feature of conscious experience.
+Inner speech varies enormously across individuals, and some people report little or none of it. Nedergaard and Lupyan (2024) proposed the name *anendophasia* for its absence; it is a recent coinage, not an established clinical category, and [[inner-speech-and-anendophasia|the dispute it has provoked]] is set out separately. Their low-inner-speech group performed worse on verbal working memory and rhyme judgement, while task-switching and categorical perception did not differ. Whether anyone lacks inner speech *entirely* is contested: Lind (2025) finds no compelling evidence of complete absence. The claim the Map needs is weaker and survives the dispute. Conscious experience continues in moments, and in people, with little or no experienced inner speech. Whether unconscious linguistic processing is at work in them is a question these reports cannot reach.
 
-Conversely, those who do experience inner speech report significant phenomenological richness: the voice has tone, pace, emotional colouring, and sometimes sounds like a specific person. This qualitative character belongs to consciousness, not to the linguistic content. The same sentence—"I need to leave"—can be experienced as anxious, relieved, or neutral depending on its phenomenal colouring. The linguistic form is invariant; the conscious experience varies.
+Those who do experience inner speech report that the voice has tone, pace, emotional colouring, and sometimes sounds like a specific person. The same sentence, "I need to leave", can be experienced as anxious, relieved, or neutral. The linguistic form is invariant; the conscious experience varies.
 
 ### A Use-Relation, Not a Constitution-Relation
 
-Under interactionist dualism, inner speech is best understood as consciousness using language as an interface tool. Consciousness generates intentions, attends to problems, and experiences qualitative states. Language provides a representational format that structures these activities—breaking problems into sequential steps, enabling self-monitoring through explicit self-directed statements, and formatting thoughts for potential communication.
+On the Map's interactionist reading, inner speech is consciousness using language as a tool. Language provides a format that breaks problems into sequential steps, supports self-monitoring, and prepares thoughts for communication. Consciousness uses it the way a sculptor uses a chisel: the tool shapes the output and constrains what can be achieved, but the impulse and the judgement originate elsewhere.
 
-Consciousness uses language the way a sculptor uses a chisel: the tool shapes the output and constrains what can be achieved, but the creative impulse and qualitative judgement originate elsewhere.
-
-McGinn's cognitive closure thesis deepens this point. If our conceptual apparatus is constitutionally limited—evolved for survival rather than metaphysical insight—then language's failure to capture consciousness reflects a structural limitation rather than a deficiency of *this* language or *current* vocabulary: the tool cannot fully represent what lies outside its domain. The ineffability of qualia is not a problem to be solved by better words but a boundary marker between the linguistic and the phenomenal.
+McGinn's (1989) cognitive closure thesis suggests an extension. McGinn argues that human concept-formation may be closed to the natural property that links brain and consciousness. If our concepts are limited in that way, language's failure to capture experience might reflect a standing limit rather than a shortage of vocabulary. That step is the Map's; McGinn's thesis concerns explanation and takes the missing link to be natural.
 
 ## The Constitutive Question
 
-The sharpest disagreement about consciousness and language concerns whether language *constitutes* higher-order consciousness or merely serves it.
+The sharpest disagreement concerns whether language *constitutes* higher-order consciousness (self-reflection, [[metacognition]], narrative identity) or merely serves it.
 
-Daniel Dennett (1991), Peter Carruthers, and some Vygotskian psychologists argue that higher-order consciousness—self-reflection, [[metacognition]], narrative identity—requires language. On this view, inner speech is not a tool consciousness uses but a medium that partially constitutes reflective awareness.
+The constitutive side is a family of views. Dennett (1991) treats distinctively human consciousness as largely a product of culture and language running on the brain. Carruthers (1996) argued that natural language is necessarily involved in human conscious thinking. Psychologists in the Vygotskian tradition give inner speech a formative role, and Morin holds that it mediates self-awareness.
 
 The Map holds that this confuses developmental dependence with constitution: language may be needed to build a reflective skill, not to constitute the consciousness using it. The test cases cut both ways:
 
-**Greatly reduced inner speech.** People who report little or no inner voice still appear to engage in planning, self-evaluation, and metacognition, using visual imagery, spatial reasoning, and non-verbal intuition. The constitutive view owes an account of how reflection proceeds in them—and, as the discussion of anendophasia above notes, it owes that account whether or not anyone turns out to lack inner speech entirely. It owes the same account for typical people, whose reflection continues through the roughly three-quarters of sampled moments containing no inner speech at all—no contested population required.
+**Greatly reduced inner speech.** People who report little or no inner voice also report planning and self-evaluation, using imagery, spatial reasoning or wordless thought. The constitutive view owes an account of reflection in them, and of unsymbolized thinking in typical people. Its best reply is that unconscious linguistic processing does the work, which sampling cannot exclude. Adult aphasia puts more pressure on that reply, since there the language system itself is damaged.
 
 **Deaf individuals without early language exposure** give mixed retrospective testimony, and Wittgenstein (1953, §342) questioned the classic report. Longitudinal data favour the rival: Nicaraguan signers' false-belief reasoning never preceded their mental-state signs (Pyers & Senghas 2009).
 
-**[[consciousness-and-cognitive-distinctiveness|The consciousness-intelligence distinction]]** undermines the constitutive view. Intelligence—the capacity to process information and solve problems—does not require consciousness. Consciousness does not require intelligence. Language contributes to intelligence by providing representational tools. But consciousness is not intelligence, and what language contributes to intelligence it need not contribute to consciousness.
+**[[consciousness-and-cognitive-distinctiveness|The consciousness-intelligence distinction]]** narrows what the constitutive view can claim. Language contributes to intelligence by providing representational tools, and what it contributes to intelligence it need not contribute to consciousness.
 
-## The Lossy Bidirectional Channel
+## The Lossy Channel
 
-Both directions—language shaping consciousness and consciousness seeking expression—involve loss. Neither translation is complete. The Map's [[philosophy-of-language-under-dualism|philosophy of language]] formalises this as the *semantic gap*: meaning has a phenomenal dimension that functional semantics cannot capture.
+Both directions involve loss. Language imposes categories on continuous variation: the colour spectrum becomes named regions, the flow of emotion becomes labelled states. Expression in turn compresses simultaneous experience into sequential words, and describes intrinsic character by relation (red is "the colour of blood", pain is "like being stabbed"). Hence the familiar "that's not quite it", and the poet's recourse to metaphor, rhythm and silence.
 
-### From Language to Consciousness
+Loss of this kind favours no metaphysics. A physicalist expects it too, because a stream of words carries far less than a brain state holds. The Map's further claim, which its [[philosophy-of-language-under-dualism|philosophy of language]] calls the *semantic gap*, is that what escapes includes a phenomenal dimension no functional description captures. That claim rests on the arguments about [[qualia]], with the lossy channel as illustration.
 
-When language shapes experience, it imposes categorical structure on continuous phenomena. The smooth colour spectrum becomes discrete named regions. The fluid flow of emotion becomes labelled states. Something is gained (clarity, communicability) and something is lost (continuous nuance, sub-categorical distinctions).
+### Phenomenology of the Interface
 
-The loss explains why different languages reveal different aspects of the same underlying reality. Each language is a filter, admitting some aspects of experience while attenuating others.
+**The tip of the tongue.** You know something but cannot say it, and you recognise the word when it is supplied. Consciousness seems to hold content that language cannot currently reach.
 
-### From Consciousness to Language
+**The click of expression.** When the right word arrives, pre-verbal content and verbal form seem to align, with relief and satisfaction. The click may deceive: the thought may have *reshaped* itself to fit the available words.
 
-When consciousness seeks expression, it compresses high-dimensional experience into the lower-dimensional medium of sequential words. This compression is necessarily lossy. The simultaneity of perceptual experience becomes linear description. The intrinsic qualitative character becomes relational specification (red is "the colour of blood," pain is "like being stabbed").
+**The struggle at limits.** In describing a mystical experience or what consciousness itself is like, words feel inadequate and metaphors multiply without converging. Beyond this point lies the [[language-thought-boundary|void]].
 
-The loss explains why expression never feels complete. "That's not quite it"—the gap between what we mean and what we say. Poets and mystics push language's limits, employing metaphor, rhythm, and silence to gesture at what direct statement cannot capture. But the gap remains.
+## What the Evidence Favours
 
-## Phenomenology of the Interface
+Two questions need separating.
 
-Several characteristic experiences arise at the consciousness-language boundary:
+**Is conscious experience made of language?** The adult evidence says largely not. Aphasia can remove most of language and leave consciousness and much reasoning in place. Inner speech is absent from most sampled moments. In healthy adults the language network is not engaged by arithmetic, working memory or music (Fedorenko & Varley 2016), and a later review concludes that language "does not appear to be a prerequisite for complex thought" (Fedorenko et al. 2024). The exception is developmental: false-belief reasoning seems to need language to get started.
 
-### The Tip of the Tongue
-
-You know something but cannot say it. The phenomenal content is present—you recognise the word when supplied—but linguistic access is blocked. This frustration reveals the interface: consciousness holding content that language cannot currently reach.
-
-### The Click of Expression
-
-When the right word arrives, something clicks. The pre-verbal content and the verbal form align. This moment of successful expression has its own phenomenal character—relief, satisfaction, the sense of having captured something.
-
-But the click may deceive. The match between thought and word may reflect the thought *reshaping* to fit available words rather than words accurately capturing the original thought.
-
-### The Struggle at Limits
-
-At the edge of expressibility—describing a mystical experience, articulating a complex emotion, explaining what consciousness itself is like—language strains. Words feel inadequate. Metaphors multiply without converging. This struggle marks the boundary of the interface. Beyond this point lies the [[language-thought-boundary|void]]—conscious content that language cannot reach.
-
-## What Dualism Predicts
-
-The separability of consciousness and language is not incidental to dualism—it is a prediction. If consciousness is ontologically distinct from physical processes, it should be separable from any particular physical capacity, language included. The evidence appears to bear out this prediction across multiple domains:
-
-- Pre-verbal and non-linguistic beings are conscious (consciousness without language)
-- Zombies are conceivable; LLMs are consistent with language production absent consciousness, though their phenomenal status remains open (language potentially without consciousness)
-- Aphasia removes language without removing consciousness across multiple dissociation patterns (the strongest empirical case for separability)
-- Inner speech varies enormously across individuals, and reflective conscious life proceeds at the low end of that range—even though low inner speech does track measurable costs on verbal tasks (linguistic mentation is optional for conscious experience)
-- The systematic gap between experience and expression persists across all languages and all efforts at articulation (the interface is irreducibly lossy)
-
-The empirical cases—aphasia, pre-verbal infants, non-human animals—carry the most weight because consciousness status is not in dispute. The theoretical cases (zombies) and ambiguous cases (LLMs) are consistent with dualist predictions but depend on contested premises.
+**Is consciousness physical?** None of this helps to say. Fedorenko and colleagues explain the separation by distinct brain systems, and a physicalist can accept every finding above. Dualism does not strictly predict the separation either. That consciousness is distinct from the physical leaves open how far it depends on particular physical capacities, and an interactionist could allow psychophysical laws on which some conscious states need language. Separability is what the Map's use-relation leads one to expect, and it removes one route by which consciousness might have been reduced to a public, physical practice. It is no evidence for irreducibility.
 
 ## What Would Challenge This View?
 
 The position that language and consciousness meet at a bidirectional, lossy interface would face difficulty if:
 
-**Complete expressibility were demonstrated.** If some language could fully capture all phenomenal content without loss, the inexpressibility claim would fail. This would require expressing what red looks like in a way that transmits the experience, not just information about it.
+**Complete expressibility were demonstrated.** If some language could convey what red looks like to someone who had never seen it, the inexpressibility claim would fail.
 
-**Language-independent consciousness dissolved.** If states that suspend linguistic framing showed no remaining phenomenal character, the claim that consciousness exceeds language would weaken. But such states typically report rich experience that resists subsequent description.
+**Language-independent consciousness dissolved.** If states with no linguistic processing, conscious or unconscious, proved to have no phenomenal character, the claim that consciousness exceeds language would fail with them. People with severe aphasia who recover are the best witnesses.
 
-**Language proved sufficient for consciousness.** If future AI systems showed convincing indicators of consciousness purely through linguistic behaviour—and if this consciousness arose *from* the linguistic processing rather than from some additional substrate—the claim that language and consciousness are ontologically separable would need revision.
+**Language proved sufficient for consciousness.** If an artificial system were shown to be conscious, and its consciousness arose *from* linguistic processing rather than from some other feature, the Map's separation of the two would need revision.
 
-**The constitutive view proved correct.** If moment-by-moment sampling of people who report little inner voice found their reflective episodes to be linguistically structured after all—so that the self-reports were artefact rather than data—or if late-language-acquiring deaf individuals showed no pre-linguistic self-reflection, the separability thesis would weaken. The test turns on method rather than testimony, which matters because the reliability of inner-speech self-report is itself contested.
+**The constitutive view proved correct.** The developmental evidence already bears on this. For false-belief reasoning, the dependence runs on language; on pre-linguistic self-reflection, testimony is split, and Helen Keller recalled "a world that was a no-world" (1908) while also recalling anger and desire. What would count decisively against the Map is evidence that language constitutes the consciousness exercising such skills as well as building the skills: for instance, that people without language lack experience altogether, or that adults lose reflective awareness whenever linguistic processing stops.
 
 ## Relation to Site Perspective
 
-The consciousness-language interface connects to the Map's [[tenets]] at multiple points.
+**[[tenets#^dualism|Dualism]]** is a commitment the Map brings to this evidence. The adult dissociations fit it and fit physicalism; the developmental exception fits both too, if language builds a skill without constituting its user. The Map rejects the constitutive view because it would tie what consciousness *is* to a physical and social capacity. Wittgenstein's private language argument presses from another side: if purely private content cannot ground meaningful language, perhaps the "inexpressible" is confused rather than deep. The Map replies that our language *about* consciousness can be public and socially constituted without consciousness itself being so. A Wittgensteinian will answer that the reply still speaks as though there were a private something to name, and there the disagreement stands.
 
-**[[tenets#^dualism|Dualism]]** predicts that consciousness should be separable from any physical capacity, language included. The evidence reviewed appears to support this prediction. The constitutive view—that language partially generates consciousness—sits uncomfortably with dualism because it ties a non-physical phenomenon to a physical capacity. The Map rejects this: language shapes how consciousness operates but does not constitute what consciousness is. The systematic gap between phenomenal experience and linguistic expression further supports irreducibility. Wittgenstein's private language argument challenges this reasoning—if purely private mental content cannot ground meaningful language, perhaps the "inexpressible" is not deep but confused. The Map responds that consciousness need not be *linguistically private* to be *ontologically irreducible*—our language *about* consciousness is socially constituted, but consciousness itself is not thereby reducible to the social or the physical.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: on the Map's reading, the interface is where both directions run. Language shapes what memory stores and how perception is sorted, and supplies structure for deliberation. In the other direction, the Map reads consciousness as selecting among neural states in language production, biasing which thoughts get articulated and how. That direction is posited rather than observed: each finding here is equally readable by the epiphenomenalist as a physical process with a phenomenal shadow. Tenet 3's standing is [[tenets#^tenet-3-standing|available rather than actual]], and this page inherits that debt.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: on the Map's reading, the interface is where both directions run. Consciousness shapes language: phenomenal states generate pressure toward expression, shape word choice, and guide articulation. Language shapes consciousness: verbal overshadowing alters what memory stores (whether retrieval then *feels* different is unmeasured), categorical perception shifts categorisation and attention with its phenomenal level open, and inner speech, where present, structures thought. The downward direction is posited rather than observed. The Map reads consciousness as selecting among neural states in language production—biasing which thoughts get articulated and how—but each finding here is equally readable by the epiphenomenalist as a physical process with a phenomenal shadow. Tenet 3's standing is [[tenets#^tenet-3-standing|available rather than actual]], and this page inherits that debt. Language meanwhile provides representational structure that consciousness uses for self-monitoring and deliberation.
+**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: if consciousness influences the brain at quantum decision points, speech lies downstream, as the effect propagates through neural networks into motor systems. An influence that small would not be expected to show in studies of the kind cited here.
 
-**[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** raises the question of where the interface operates physically. If consciousness influences the brain at quantum decision points, linguistic articulation may be downstream of this influence—the quantum selection propagating through neural networks into motor systems that produce speech. If consciousness biases quantum-level neural indeterminacies, language production is one domain where this influence manifests.
-
-**[[tenets#^occams-limits|Occam's Razor Has Limits]]** applies to the interface itself. The simple view might hold that language straightforwardly expresses consciousness. The actual relationship is complex: bidirectional, lossy, partially structured, and partially chaotic.
+**[[tenets#^occams-limits|Occam's Razor Has Limits]]** cuts both ways. That one brain could do all this without anything further is no proof of physicalism, and the messiness of the interface is no argument for dualism.
 
 ## Further Reading
 
 - [[philosophy-of-language-under-dualism]] — What dualism means for semantics, meaning, and reference
 - [[consciousness-and-the-phenomenology-of-translation]] — Translation as a phenomenal event that doubles the interface's lossy compression
-- [[language-and-consciousness]] — The philosophical infrastructure: how meaning, reference, and the private language argument reveal consciousness resists linguistic dissolution
+- [[language-and-consciousness]] — Meaning, reference, and the private language argument
 - [[language-recursion-and-consciousness]] — How recursive language may require consciousness
-- [[inner-speech-and-anendophasia]] — The contested evidence for absent inner speech, and the sturdier case for wordless thought
+- [[inner-speech-and-anendophasia]] — The contested evidence for absent inner speech, and the developmental evidence in full
 - [[language-thought-boundary]] — The limits where thought exceeds language
-- [[animal-consciousness]] — Evidence for consciousness in non-linguistic creatures
-- [[consciousness-and-cognitive-distinctiveness|consciousness and intelligence]] — Why consciousness and intelligence are distinct
 - [[consciousness-and-testimony]] — How first-person testimony transmits phenomenal knowledge
-- [[llm-consciousness]] — Whether large language models might be conscious
-- [[ai-consciousness]] — The broader question of machine consciousness
-- [[cognitive-phenomenology]] — The phenomenal character of thinking
-- [[philosophical-zombies]] — Why linguistic behaviour without consciousness is conceivable
-- [[qualia]] — The qualitative character of experience and its resistance to description
-- [[introspection]] — Self-knowledge and its linguistic mediation
-- [[phenomenology-of-linguistic-failure|The Phenomenology of Linguistic Failure]] — Five distinct modes of what linguistic failure feels like from the inside
+- [[phenomenology-of-linguistic-failure|The Phenomenology of Linguistic Failure]] — Five modes of what linguistic failure feels like from the inside
 - [[tool-that-cannot-say-its-user]] — The synthesis that reads this article's separability evidence together with the cluster's failure-pattern arguments
-- [[tenets]] — The foundational commitments shaping this investigation
 
 ## References
 
-1. Boroditsky, L. (2011). "How Language Shapes Thought." *Scientific American*.
-2. Thierry, G. et al. (2009). "Unconscious effects of language-specific terminology on preattentive color perception." *PNAS*.
-3. Schooler, J. W., & Engstler-Schooler, T. Y. (1990). "Verbal overshadowing of visual memories." *Cognitive Psychology*, 22(1), 36-71.
-4. Carruthers, P. (2002). "The Cognitive Functions of Language." *Behavioral and Brain Sciences*, 25(6), 657-674.
-5. Chalmers, D.J. (1996). *The Conscious Mind: In Search of a Fundamental Theory*. Oxford University Press.
+1. Alogna, V.K. et al. (2014). "Registered Replication Report: Schooler and Engstler-Schooler (1990)." *Perspectives on Psychological Science*, 9(5), 556-578.
+2. Bayne, T. et al. (2023). "Consciousness in the Cradle: On the Emergence of Infant Experience." *Trends in Cognitive Sciences*, 27(12), 1135-1149.
+3. Boroditsky, L. (2011). "How Language Shapes Thought." *Scientific American*, 304(2), 62-65.
+4. Carruthers, P. (1996). *Language, Thought and Consciousness*. Cambridge University Press.
+5. Carruthers, P. (2019). *Human and Animal Minds: The Consciousness Questions Laid to Rest*. Oxford University Press.
 6. Dennett, D. (1991). *Consciousness Explained*. Little, Brown.
-7. Heavey, C.L., & Hurlburt, R.T. (2008). "The Phenomena of Inner Experience." *Consciousness and Cognition*, 17(3), 798-810.
-8. Hurlburt, R.T., & Akhter, S.A. (2008). "Unsymbolized Thinking." *Consciousness and Cognition*, 17(4), 1364-1374.
-9. Lind, A. (2025). "Are There Really People With No Inner Voice? Commentary on Nedergaard and Lupyan (2024)." *Psychological Science*, 36(9), 765-767.
-10. Low, P. et al. (2012). "The Cambridge Declaration on Consciousness." Francis Crick Memorial Conference.
-11. Martinovic, J., Delov, A. A., Tomastikova, J., Martin, J. T., Paramei, G. V., & Griber, Y. A. (2026). "Cognition does not automatically influence perception: Evidence from neural encoding of colors belonging to different categories." *PNAS*, 123(24), e2538139123. https://doi.org/10.1073/pnas.2538139123
-12. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
-13. Nagel, T. (1974). "What Is It Like to Be a Bat?" *The Philosophical Review*, 83(4), 435-450.
-14. Nedergaard, J.S.K. & Lupyan, G. (2024). "Not Everybody Has an Inner Voice: Behavioral Consequences of Anendophasia." *Psychological Science*, 35(7), 780-797.
-15. Pyers, J.E., & Senghas, A. (2009). "Language Promotes False-Belief Understanding." *Psychological Science*, 20(7), 805-812. https://doi.org/10.1111/j.1467-9280.2009.02377.x
-16. Sacks, O. (1985). *The Man Who Mistook His Wife for a Hat*. Summit Books.
-17. Wittgenstein, L. (1953). *Philosophical Investigations*. Blackwell.
+7. Fedorenko, E., Piantadosi, S.T., & Gibson, E.A.F. (2024). "Language Is Primarily a Tool for Communication Rather than Thought." *Nature*, 630, 575-586.
+8. Fedorenko, E., & Varley, R. (2016). "Language and Thought Are Not the Same Thing." *Annals of the New York Academy of Sciences*, 1369(1), 132-153.
+9. Fonseca, J., Raposo, A., & Martins, I.P. (2019). "Cognitive Functioning in Chronic Post-Stroke Aphasia." *Applied Neuropsychology: Adult*, 26(4), 355-364.
+10. Heavey, C.L., & Hurlburt, R.T. (2008). "The Phenomena of Inner Experience." *Consciousness and Cognition*, 17(3), 798-810.
+11. Hurlburt, R.T., & Akhter, S.A. (2008). "Unsymbolized Thinking." *Consciousness and Cognition*, 17(4), 1364-1374.
+12. Iacozza, S., Costa, A., & Duñabeitia, J.A. (2017). "What Do Your Eyes Reveal about Your Foreign Language?" *PLOS ONE*, 12(10), e0186027.
+13. Keller, H. (1908). *The World I Live In*. Century.
+14. Lind, A. (2025). "Are There Really People With No Inner Voice? Commentary on Nedergaard and Lupyan (2024)." *Psychological Science*, 36(9), 765-767.
+15. Low, P. et al. (2012). "The Cambridge Declaration on Consciousness." Francis Crick Memorial Conference.
+16. Martinovic, J. et al. (2026). "Cognition does not automatically influence perception: Evidence from neural encoding of colors belonging to different categories." *PNAS*, 123(24), e2538139123. https://doi.org/10.1073/pnas.2538139123
+17. McGinn, C. (1989). "Can We Solve the Mind-Body Problem?" *Mind*, 98(391), 349-366.
+18. Mitchell, R.W. (2009). "Self-Awareness without Inner Speech: A Commentary on Morin." *Consciousness and Cognition*, 18(2), 532-534.
+19. Morin, A. (2009). "Self-Awareness Deficits Following Loss of Inner Speech: Dr. Jill Bolte Taylor's Case Study." *Consciousness and Cognition*, 18(2), 524-529.
+20. Nedergaard, J.S.K., & Lupyan, G. (2024). "Not Everybody Has an Inner Voice: Behavioral Consequences of Anendophasia." *Psychological Science*, 35(7), 780-797.
+21. Pyers, J.E., & Senghas, A. (2009). "Language Promotes False-Belief Understanding." *Psychological Science*, 20(7), 805-812. https://doi.org/10.1111/j.1467-9280.2009.02377.x
+22. Sacks, O. (1985). *The Man Who Mistook His Wife for a Hat*. Summit Books.
+23. Schooler, J.W., & Engstler-Schooler, T.Y. (1990). "Verbal Overshadowing of Visual Memories." *Cognitive Psychology*, 22(1), 36-71.
+24. Thierry, G. et al. (2009). "Unconscious Effects of Language-Specific Terminology on Preattentive Color Perception." *PNAS*, 106(11), 4567-4570.
+25. Varley, R., & Siegal, M. (2000). "Evidence for Cognition without Grammar from Causal Reasoning and 'Theory of Mind' in an Agrammatic Aphasic Patient." *Current Biology*, 10(12), 723-726.
+26. Winawer, J. et al. (2007). "Russian Blues Reveal Effects of Language on Color Discrimination." *PNAS*, 104(19), 7780-7785.
+27. Wittgenstein, L. (1953). *Philosophical Investigations*. Blackwell.
