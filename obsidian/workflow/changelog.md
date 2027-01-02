@@ -5,6 +5,12 @@ ai_modified: 2027-01-02T05:26:40+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-02 05:51 UTC - harvest-research-subjects
+- **Status**: Success
+- **Scanned**: 4 reviews of 2027-01-02
+- **Minted**: 0. The missing literature named (Stoljar on ignorance, Dennett, Fodor, Boudry, Vlerick and Edis 2020) is covered by existing pages or already in the open tasks for closure-types-void.
+- **Extended**: the closure-types-void task on Kriegel gained a naming note.
+
 ## 2027-01-02 05:26 UTC - combine-outer-reviews
 - **Status**: Success
 - **Cycle**: 2027-01-02
