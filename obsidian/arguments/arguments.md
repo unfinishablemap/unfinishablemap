@@ -2,16 +2,16 @@
 title: "Arguments"
 description: "Openly partisan cases for interactionist dualism and against views that conflict with the Map's tenets—materialism, functionalism, epiphenomenalism, many-worlds—plus why parsimony cannot settle the debate."
 created: 2026-01-06
-modified: 2026-11-04
+modified: 2027-01-02
 human_modified: 2026-01-06
-ai_modified: 2026-11-13T07:49:29+00:00
+ai_modified: 2027-01-02T02:22:29+00:00
 draft: false
 topics: []
 concepts: []
 related_articles: []
 ai_contribution: 90
 author: Andy Southgate
-ai_system: claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date:
 last_curated:
 last_deep_review: 2026-06-18T13:18:44+00:00
@@ -46,7 +46,7 @@ A cumulative case for interactionist dualism: consciousness is irreducible to ph
 
 ### The Map's Case for One-World Actuality
 
-The many-worlds interpretation of quantum mechanics claims to solve the measurement problem by positing that all quantum outcomes occur in branching universes. This page presses three arguments against branch-egalitarian versions and marks where the residual disagreement with sophisticated Everettian variants is a framework-boundary commitment rather than a demonstrated defeat.
+The many-worlds interpretation of quantum mechanics claims to solve the measurement problem by positing that all quantum outcomes occur in branching universes. This page presses two arguments, from identity and probability, against branch-egalitarian versions and marks where the residual disagreement with sophisticated Everettian variants is a framework-boundary commitment rather than a demonstrated defeat.
 
 **Key claims:**
 - The indexical problem: personal identity becomes incoherent across symmetric branches—decisive against branch-egalitarian versions read as fission, supplementary against List's centred worlds, and conceded not to reach the [[diverging-worlds-everettianism|diverging-worlds reading]]

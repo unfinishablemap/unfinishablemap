@@ -3,7 +3,7 @@ title: "The Map's Case for One-World Actuality"
 created: 2026-01-15
 modified: 2027-01-02
 human_modified: null
-ai_modified: 2027-01-02T01:07:06+00:00
+ai_modified: 2027-01-02T02:22:29+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -37,7 +37,7 @@ last_curated: 2026-05-10
 last_deep_review: 2026-11-02T18:49:22+00:00
 ---
 
-The many-worlds interpretation (MWI) of quantum mechanics holds that every quantum measurement causes the universe to branch, with all possible outcomes occurring in different branches. The Unfinishable Map's [[tenets#^no-many-worlds|No Many Worlds]] tenet rejects it, and this article sets out the Map's case for one-world actuality. Three arguments press hard on branch-egalitarian Everettianism. Against the sophisticated branch-relative and first-personally centred variants, which are not refuted on their own terms, what remains is a framework-boundary commitment to global exclusion that the tenet asserts rather than derives. The case is cumulative, not a demonstrated defeat.
+The many-worlds interpretation (MWI) of quantum mechanics holds that every quantum measurement causes the universe to branch, with all possible outcomes occurring in different branches. The Unfinishable Map's [[tenets#^no-many-worlds|No Many Worlds]] tenet rejects it, and this article sets out the Map's case for one-world actuality. Two arguments, from identity and from probability, press hard on branch-egalitarian Everettianism. Against the sophisticated branch-relative and first-personally centred variants, which are not refuted on their own terms, what remains is a framework-boundary commitment to global exclusion that the tenet asserts rather than derives. The case is cumulative, not a demonstrated defeat.
 
 ## The Interpretation
 
@@ -53,7 +53,7 @@ The appeal is obvious: many-worlds preserves the determinism of the Schrödinger
 
 **Premise 3**: Everett's own resources for answering it—branch-relative identity, self-locating credence, decision-theoretic Born rules, examined below—presuppose the very centred subject the question asks after; they relocate it rather than dissolve it.
 
-**Conclusion**: Answering the indexical question requires the *global* uniqueness of the subject that [[tenets#^no-many-worlds|Tenet 4]] commits the Map to—a framework-boundary commitment, developed below, not a claim that Everett has nothing to say. Decisive against branch-egalitarian Everettianism read as fission, that case is supplementary rather than sufficient against first-personally *centred* many-worlds (List, examined below), where a separate rejection of modal realism carries the weight.
+**Conclusion**: Answering the indexical question requires the *global* uniqueness of the subject that [[tenets#^no-many-worlds|Tenet 4]] commits the Map to—a framework-boundary commitment, developed below, not a claim that Everett has nothing to say. That case is strongest against branch-egalitarian Everettianism read as fission, for anyone who grants a non-deflationary subject. It does not reach List's first-personally *centred* worlds (examined below), where only the Map's commitment to one world stands.
 
 This is the Map's central objection. When you make a measurement, many-worlds says you split—spin-up in one branch, spin-down in another—yet you experience only one outcome. Which you?
 
@@ -83,11 +83,11 @@ But the framework helps itself to a move it has not earned. Branch-relative iden
 
 **Alastair Wilson** (*The Nature of Contingency*, 2020) develops the deepest metaphysical extension: Everett branches *are* metaphysically possible worlds in the Lewisian sense, and modal claims reduce to claims about the multiverse. Branch-relative identity becomes counterpart-identity. The Map's commitment to single-world actuality and to the [[haecceity|thisness]] of actual occasions sits at the same level as Wilson's commitment to multiversal modal realism—neither reduces to the other, and the dispute is not resolvable inside either framework alone.
 
-**Christian List** (2023) is the hardest target in this sequence, and he builds his case from the Map's own premises. Working from the [[vertiginous-question|vertiginous question]], he gives each subject its own first-personally *centred* world—a first-personal realiser of one shared third-personal world, with exactly one present per subject and all such worlds equally real—so the first-person privilege the indexical objection demands is built into the ontology rather than left dangling across symmetric branches. Argument 1 therefore does not reach List as it reaches Everett. The Map's ground against him is separate: his modal realism makes every other subject's centred world a *real* world, abandoning the global uniqueness [[tenets#^no-many-worlds|Tenet 4]] insists on. [[vertiginous-question#connections-to-other-problems|The vertiginous-question article develops that ground]] and marks the remaining disagreement as an honestly open boundary.
+**Christian List** (2023) is the hardest target in this sequence, and he builds his case from the Map's own premises. Working from the [[vertiginous-question|vertiginous question]], he gives each subject its own first-personally *centred* world—a first-personal realiser of one shared third-personal world, with exactly one present per subject and all such worlds equally real—so the first-person privilege the indexical objection demands is built into the ontology rather than left dangling across symmetric branches. Argument 1 therefore does not reach List as it reaches Everett. List makes every subject's centred world a *real* world, where [[tenets#^no-many-worlds|Tenet 4]] insists on one. At present the Map has no argument against that claim, only its contrary commitment; [[vertiginous-question#connections-to-other-problems|the vertiginous-question article]] discusses the disagreement.
 
 The [[many-minds-interpretation|Many-Minds Interpretation]], developed by Albert and Loewer (1988) and Lockwood (1989, 1996), warrants different treatment. It preserves a continuous infinity of *minds* per subject, phenomenal experience attaching to mind-trajectories rather than wave-function branches; probabilities attach to minds and the unity of consciousness is preserved along each trajectory. This is structurally close to dualism—minds form a separate ontological category indexed to brain-states. The in-framework objection is substantive: Many-Minds either reintroduces epiphenomenalism (minds float free of physics, doing no causal work—the problem the Map's [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet was designed to solve) or stipulates the mind/brain bridge much as materialism stipulates the computation/experience bridge, without specifying it by the framework's own standards. The Map shares the dualist intuition but rejects universal-wave-function physics rather than accepting it, paying in collapse-style measurement and single-world ontology rather than unspecified bridge laws and eliminated mental causation—a closer cousin in the dualist family than a bedrock clash.
 
-Together, these seven engagements specify what the Map's rejection actually claims. Where the Everettian can restate the phenomenon as branch-local, or build the indexical privilege into the ontology outright (Wallace, Tappenden, Wilson, List), the disagreement is at the framework boundary and the Map says so. Where the in-framework critique remains live (Vaidman and Sebens-Carroll on Born-rule circularity, Many-Minds on the unspecified bridge), the dispute is open inside MWI rather than closed by the Map's tenets. The bedrock that Tenet 4 names is what remains after the framework-internal debates settle, not what they were ever asked to deliver.
+Together, these seven engagements specify what the Map's rejection actually claims. Where the Everettian can restate the phenomenon as branch-local, or build the indexical privilege into the ontology outright (Wallace, Tappenden, Wilson, List), the disagreement is at the framework boundary, and the Map has no argument that should move the other side. Where the in-framework critique remains live (Vaidman and Sebens-Carroll on Born-rule circularity, Many-Minds on the unspecified bridge), the dispute is open inside MWI rather than closed by the Map's tenets. The bedrock that Tenet 4 names is what remains after the framework-internal debates settle, not what they were ever asked to deliver.
 
 The honesty runs in both directions, and the Map must accept the symmetric burden. A single-world *stochastic* collapse theory also supplies no further reason why *this* outcome occurred rather than another—the Born probabilities leave the particular result brute—and adding consciousness as a selector does not by itself discharge that debt; it relocates the question to *why did this subject experience or select this result?* Unless the Map can point to a determinate selection law rather than a relabelled brute fact, its own account owes the explanatory currency it demands of Everett. The Map's wager is that a single actual outcome undergone by a singular subject is a better place to owe that debt than a branching ontology in which nothing is excluded and no subject is singular—but that is a comparative bet, not a discharged obligation (see the [[post-decoherence-selection-programme|post-decoherence selection programme]], where the Map takes the selection-law question on directly).
 
@@ -129,21 +129,15 @@ The answer—that macroscopic decoherence picks out a roughly unique basis—is 
 
 One caveat scopes this argument, and the Map must apply it to itself. The environmental *einselection* that picks out a roughly unique pointer basis is the very machinery the Map's own [[post-decoherence-selection-programme|post-decoherence selection programme]] relies on to fix the *menu* of already-decohered, definite outcomes consciousness selects among—and that machinery is interpretation-neutral, equally available to Wallace's Everettian, who individuates branches by the same decoherence structure. The Map cannot claim einselection hands *it* a well-defined basis while denying the Everettian the same resource. Either einselection fixes the basis well enough for both—in which case the genuine disagreement reduces to Argument 1's demand for real collapse *in* that basis—or it fixes it for neither, in which case the Map's own post-decoherence menu is left as observer-relative as the branches charged here against MWI. Either way the argument's force is the collapse-realism of Argument 1, not an independent basis objection: the Map's advantage is a genuine transition to one definite pointer state where many-worlds posits none, not that MWI lacks a preferred basis the Map possesses.
 
-## Argument 4: Consciousness Is Not Addressed
+## Consciousness: A Conflict, Not a Further Argument
 
-**Premise 1**: Many-worlds describes physical evolution; it does not explain conscious experience.
+This page once counted a fourth argument, from consciousness. None of its three parts gives a separate reason to reject many-worlds.
 
-**Premise 2**: The [[hard-problem-of-consciousness|hard problem]]—why there is something it is like to be a physical system—remains.
+**The [[hard-problem-of-consciousness|hard problem]] remains.** Many-worlds does not explain why there is something it is like to be a physical system. Neither does any other interpretation, the Map's included, so the gap favours none.
 
-**Premise 3**: Many-worlds adds the puzzle of why experience is unified within branches rather than smeared across them.
+**Unity within a branch.** Why is experience not smeared across branches? [[decoherence|Decoherence]] leaves branches with almost no effect on one another, so an experience tied to one brain stays in its branch. The unity of a single brain's experience is a puzzle in one world too.
 
-**Conclusion**: Many-worlds does not solve (and may worsen) the problem of consciousness.
-
-Many-worlds proponents sometimes suggest the interpretation dissolves the measurement problem. But that problem had two parts—why definite outcomes? and why these statistics?—and many-worlds addresses the first by denying definite outcomes (all occur) while struggling with the second (the probability problem).
-
-Neither question was "why do we experience outcomes?" The hard problem remains untouched, and branching adds Premise 3's further question of unity within a branch.
-
-The Map's framework has consciousness play a role at quantum measurement—selecting among outcomes physics leaves undetermined. Many-worlds eliminates this role: nothing remains for consciousness to select because everything happens. But if consciousness has no role in physics, how does it report on physics? The [[concepts/epiphenomenalism]] worry resurfaces.
+**Nothing to select.** This conflict is real. The Map's framework has consciousness select among outcomes physics leaves undetermined, and many-worlds leaves nothing to select because everything happens. Mental causation within a branch survives: reasons still lead to actions, and experiences to reports. Only the selecting role lapses, and an Everettian never accepted it. The complaint restates [[tenets#^bidirectional-interaction|Tenet 3]].
 
 ## A Non-Decisive Cost: Ontological Extravagance
 
@@ -163,13 +157,13 @@ The proliferating ontology is a real cost and a reason for discomfort, but not w
 
 | Argument | What It Shows |
 |----------|---------------|
-| Indexical Problem | Personal identity becomes incoherent across symmetric branches—decisive against branch-egalitarian fission readings, supplementary against List's centred worlds |
+| Indexical Problem | Many-worlds leaves unsaid which successor is you—pressing against branch-egalitarian fission readings if a non-deflationary subject is granted; does not reach List's centred worlds |
 | Probability Problem | The Born rule remains unexplained or circularly assumed |
 | Preferred Basis Problem | Branch ontology depends on observer-relative decomposition—but bites MWI only once real collapse (Argument 1) is demanded; not independent of it |
-| Consciousness Unaddressed | The hard problem remains; unity of experience is unexplained |
+| Consciousness (not counted) | A conflict with [[tenets#^bidirectional-interaction|Tenet 3]], with no separate reason to reject many-worlds |
 | Ontological Extravagance (non-decisive) | A genuine cost—but one the Map cannot press as decisive given [[tenets#^occams-limits|Tenet 5]] |
 
-The indexical and consciousness arguments challenge the coherence of the many-worlds picture—the indexical one decisively for branch-egalitarian fission readings, and for List's centred variant only alongside the separate rejection of modal realism; the probability argument challenges its technical adequacy. The preferred-basis argument is not fully independent: once einselection is granted to both sides—as the Map's own selection programme requires—its force reduces to Argument 1's demand for genuine collapse. The honest count is therefore arguably three independent arguments rather than four—the same convergence-discount the Map applies to [[the-convergence-argument-for-dualism|convergent cases]] elsewhere, self-applied.
+The indexical argument challenges what the many-worlds picture leaves out, given a non-deflationary subject; the probability argument challenges its technical adequacy. The preferred-basis argument is not fully independent: once einselection is granted to both sides—as the Map's own selection programme requires—its force reduces to Argument 1's demand for genuine collapse. The honest count is therefore two arguments rather than four—the same convergence-discount the Map applies to [[the-convergence-argument-for-dualism|convergent cases]] elsewhere, self-applied.
 
 ## Alternatives the Map Prefers
 
@@ -195,13 +189,13 @@ These challenges remain unmet, but their form clarifies what the anti-MWI positi
 
 The [[tenets#^no-many-worlds|No Many Worlds]] tenet follows from—and reinforces—the Map's other commitments:
 
-**[[tenets#^dualism|Dualism]]**: Many-worlds treats consciousness as epiphenomenal by default—the wave function evolves unitarily regardless of observers. If consciousness makes no difference to physics, dualism becomes idle metaphysics.
+**[[tenets#^dualism|Dualism]]**: Many-worlds is compatible with physicalist and dualist views of mind alike. A dualist who accepts it gives up the selecting role the Map assigns to consciousness, though not the irreducibility of experience.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Many-worlds leaves nothing for consciousness to select because all outcomes occur; the universal wave function branches deterministically. Mental causation within a branch survives; the outcome-selecting kind the Map proposes does not. The defender's reply that consciousness "selects" which branch to observe is epiphenomenalism in disguise.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Many-worlds leaves nothing for consciousness to select because all outcomes occur; the universal wave function branches deterministically. Mental causation within a branch survives; the outcome-selecting kind the Map proposes does not.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Many-worlds eliminates the indeterminacy that consciousness would bias. The Schrödinger equation evolves deterministically; "randomness" is merely perspectival. The mechanism the Map proposes has no work to do.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: The tenet exists because of the indexical identity problem, decisive against branch-egalitarian fission readings and supplementary only against first-personally centred variants ([[positions/individuation-and-subjecthood|P-I5]]).
+**[[tenets#^no-many-worlds|No Many Worlds]]**: The tenet exists because of the indexical identity problem, which bears on branch-egalitarian fission readings and does not reach first-personally centred views such as List's ([[positions/individuation-and-subjecthood|P-I5]]).
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Many-worlds claims conceptual simplicity while postulating ontological profligacy. Having committed to distrusting parsimony under incomplete knowledge, the Map cannot wield ontological economy as a knockdown objection—the tenet disciplines the Map's own case as much as it indicts MWI.
 

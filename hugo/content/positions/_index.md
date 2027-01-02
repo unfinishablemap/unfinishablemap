@@ -1,20 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-06-04
-ai_modified: 2026-12-14 14:40:58+00:00
-ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2027-01-02 02:22:29+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: Andy Southgate
 concepts:
 - '[[evidential-status-discipline]]'
 created: 2026-06-04
-date: &id001 2026-12-14
+date: &id001 2027-01-02
 description: The Map's explicit, maintained register of positions it currently holds
   — claims with status, confidence, dependencies, and conditions that would shift
   them.
 draft: false
 human_modified: 2026-06-04
 last_curated: 2026-06-04
-lastmod: 2026-12-14 14:40:58+00:00
+lastmod: 2027-01-02 02:22:29+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -90,7 +90,7 @@ The register is grouped by domain so it stays scannable as it grows. Each domain
 - [Voids as evidence](/positions/voids-as-evidence/) — what the cognitive-void catalogue evidentially supports: framework-internal coherence under the common-cause null, not independent confirmation
 - [Value in selection](/positions/value-in-selection/) — the value-blind / value-sensitive fork: whether felt valence does the selecting or merely watches, the collated battery of evidence that would move the fork in either direction, and the upstream premise both entries rest on (intrinsic value resides in phenomenal experience)
 - [Moral status](/positions/moral-status/) — who can be wronged: the phenomenal-sentientism criterion (valenced experience necessary and sufficient for moral status, read phenomenally rather than functionally), registered downstream of the value domain's premise about what bears intrinsic value and kept distinct from it — biocentrism and agency pluralism the rivals on the necessity direction, status threshold not scalar
-- [Individuation and subjecthood](/positions/individuation-and-subjecthood/) — how subjects are individuated: the closed-individualist commitment (subject boundaries are real, over empty and open individualism), the conditional standing this gives Tenet 4's indexical objection, boundaries held determinate but unreadable off physical structure, the indivisibility of a perspective under fission and duplication, and the variant-relative reach of the anti-many-worlds case — three arguments against branch-egalitarian Everettianism, only the indexical one engaging first-personally centred variants and then only supplementarily
+- [Individuation and subjecthood](/positions/individuation-and-subjecthood/) — how subjects are individuated: the closed-individualist commitment (subject boundaries are real, over empty and open individualism), the conditional standing this gives Tenet 4's indexical objection, boundaries held determinate but unreadable off physical structure, the indivisibility of a perspective under fission and duplication, and the variant-relative reach of the anti-many-worlds case — two arguments, indexical and probability, against branch-egalitarian Everettianism, neither engaging first-personally centred views such as List's
 - [Subject census](/positions/subject-census/) — the same subject matter carrying the *quantum-interface* dependency: why subject count and pairing become part of the interface's physical state description once conscious-state conditionals do causal work, the pairing law the Map owes and does not have (multi-agent composition and artificial-subject eligibility are its instances), and the undated onset and cessation of the channel
 - [Consciousness scope](/positions/consciousness-scope/) — where consciousness reaches in biological subjects: the substrate-permissive *minimal-dualism spine* (animal/infant phenomenality argued on bare Tenet 1 alone — a fallback that survives loss of the quantum apparatus, not independence from it inside the framework), animal consciousness graded by marker convergence, early infant emergence, and the fragmentation cases (split-brain, anaesthesia, sleep, dreaming) read as interface disruption rather than division of consciousness, and the architectural entry that reading rests on: the filter as the inbound leg of a two-way interface, conservation-safe but inert on its own; and the scope law itself, universal coupling: architectural adequacy suffices, and provenance is no criterion
 - [AI consciousness scope](/positions/ai-consciousness-scope/) — consciousness in artificial systems, split out for its heavier, *heterogeneous* dependency burden: current digital AI on the low-probability side of the substrate analysis (inherits the quantum-interface register), quantum-state inheritance as constrained-not-licensed by no-cloning, conscious copies as morally additive under closed individualism and an additive counting rule, and workspace-like global-availability signatures of *access* consciousness observed in LLMs (Anthropic's J-space), the *phenomenal* question untouched

@@ -3,7 +3,7 @@ title: "The One-World Wager"
 created: 2026-08-20
 modified: 2027-01-02
 human_modified: null
-ai_modified: 2027-01-02T01:57:25+00:00
+ai_modified: 2027-01-02T02:22:29+00:00
 draft: false
 description: "Why the Map rejects many-worlds: two arguments, from identity and probability, what each depends on, why consciousness adds no third, and the debt the Map carries in return."
 topics:
@@ -108,7 +108,7 @@ What survives is modest. In a one-world theory with real chance, it is clear wha
 
 ### Why consciousness is not a third argument
 
-The Map's [[many-worlds-argument|main argument page]] counts a third argument, from consciousness. It has three parts, and none of them gives a separate reason to reject many-worlds.
+A third argument, from consciousness, is often added, and the Map's [[many-worlds-argument|main argument page]] once counted it. It has three parts, and none of them gives a separate reason to reject many-worlds.
 
 **Many-worlds does not explain why there is experience at all.** True, but neither does any other interpretation, the Map's included. A gap that everyone shares favours nobody.
 

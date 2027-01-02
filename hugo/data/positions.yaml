@@ -343,19 +343,17 @@ p-i4:
   weak: 'yes'
 p-i5:
   bands: 'confidence: moderate · normative, not an empirical claim · moderately central'
-  claim: The anti-many-worlds case is variant-relative argument by argument — three arguments bear on
-    branch-egalitarian Everettianism; against first-personally centred many-subject views such as List's
-    only the indexical one engages, and only supplementarily
+  claim: The anti-many-worlds case is variant-relative argument by argument — two arguments bear on branch-egalitarian
+    Everettianism, and neither engages first-personally centred many-subject views such as List's
   credence: moderate
   grade: n/a
   id: P-I5
   slug: individuation-and-subjecthood
   status: live
   structural_centrality: moderate
-  summary: 'P-I5: The anti-many-worlds case is variant-relative argument by argument — three arguments
-    bear on branch-egalitarian Everettianism; against first-personally centred many-subject views such
-    as List''s only the indexical one engages, and only supplementarily — confidence: moderate · normative,
-    not an empirical claim · moderately central'
+  summary: 'P-I5: The anti-many-worlds case is variant-relative argument by argument — two arguments bear
+    on branch-egalitarian Everettianism, and neither engages first-personally centred many-subject views
+    such as List''s — confidence: moderate · normative, not an empirical claim · moderately central'
   weak: 'no'
 p-m1:
   bands: 'confidence: high · normative, not an empirical claim · framework-critical'

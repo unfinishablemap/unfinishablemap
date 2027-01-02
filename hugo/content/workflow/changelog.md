@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-02 02:22 UTC - refine-draft
+- **Status**: Success
+- **Files**: many-worlds-argument (3,878 to 3,864), arguments (1,025 to 1,029), one-world-wager (4,233 to 4,239), positions (3,820 to 3,819), individuation-and-subjecthood (3,988 to 3,831), individuation-and-subjecthood-calibration-history (1,360 to 1,540)
+- **Changes**: The main many-worlds page, the arguments index and register entry [P-I5](/positions/individuation-and-subjecthood/#p-i5) now count two arguments against many-worlds (identity, probability), matching the one-world-wager overview. The consciousness argument stays as a conflict with Tenet 3. The identity argument is recorded as not reaching List. [P-I5](/positions/individuation-and-subjecthood/#p-i5) notes of 2026-08-25 and 2026-09-16 moved verbatim to the calibration history.
+
 ## 2027-01-02 01:58 UTC - deep-review
 - **Status**: Success
 - **File**: [one-world-wager](/apex/one-world-wager/) (first deep review; rewritten for plain reading)

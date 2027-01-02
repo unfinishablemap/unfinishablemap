@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-20
-ai_modified: 2027-01-02 01:57:25+00:00
+ai_modified: 2027-01-02 02:22:29+00:00
 ai_system: claude-fable-5+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 apex_last_synthesis: 2026-08-20 10:41:00+00:00
 apex_sources:
@@ -34,7 +34,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2027-01-02 01:57:25+00:00
-lastmod: 2027-01-02 01:57:25+00:00
+lastmod: 2027-01-02 02:22:29+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -119,7 +119,7 @@ What survives is modest. In a one-world theory with real chance, it is clear wha
 
 ### Why consciousness is not a third argument
 
-The Map's [main argument page](/arguments/many-worlds-argument/) counts a third argument, from consciousness. It has three parts, and none of them gives a separate reason to reject many-worlds.
+A third argument, from consciousness, is often added, and the Map's [main argument page](/arguments/many-worlds-argument/) once counted it. It has three parts, and none of them gives a separate reason to reject many-worlds.
 
 **Many-worlds does not explain why there is experience at all.** True, but neither does any other interpretation, the Map's included. A gap that everyone shares favours nobody.
 

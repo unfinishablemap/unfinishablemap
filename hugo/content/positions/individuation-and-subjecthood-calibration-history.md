@@ -1,20 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-10-14
-ai_modified: 2026-12-25 13:26:44+00:00
-ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_modified: 2027-01-02 02:22:29+00:00
+ai_system: claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: Andy Southgate
 concepts:
 - '[[evidential-status-discipline]]'
 created: 2026-10-14
-date: &id001 2026-12-25
+date: &id001 2027-01-02
 description: 'Calibration audit trail for the individuation-and-subjecthood positions
   register: the dated notes recording why each band moved, or why it did not, beginning
   with the 2026-10-14 scoping of P-I4''s fusion verdict to complete union.'
 draft: false
 human_modified: null
 last_curated: null
-lastmod: 2026-12-25 13:26:44+00:00
+lastmod: 2027-01-02 02:22:29+00:00
 modified: *id001
 related_articles:
 - '[[positions/individuation-and-subjecthood]]'
@@ -48,4 +48,7 @@ A perspective does not divide — fission and duplication start new subjects rat
 
 The anti-many-worlds case is variant-relative argument by argument.
 
+- **Updated 2026-08-25**: **scope corrected — the entry had an aggregate claim with a single-argument ground.** As added on 2026-08-21 it read "the three arguments are supplementary only, *because the first-person privilege the indexical argument demands is built into the ontology*" — a reason for one conjunct applied to three, inherited from [one-world-wager](/apex/one-world-wager/), which had widened a qualifier the source ([many-worlds-argument](/arguments/many-worlds-argument/)) attaches to the *Indexical Problem* row alone. Corrected here and in the apex together: only the indexical argument engages centred views. The corollary's equivocation between *single-outcome actuality* and *global uniqueness* is closed in the same pass. **No calibration change on any axis** — the reach claim's bands were never a function of how many arguments carried it.
+- **Updated 2026-09-16**: Griffiths example qualified to his single-framework reading (per [qm-interpretations-beyond-many-worlds](/topics/qm-interpretations-beyond-many-worlds/)); "variants" replaced by "many-subject views such as List's", List being no Everettian. No calibration change.
+- **Recounted 2027-01-02, no band moved**: the consciousness argument withdrawn as a separate reason, and the indexical argument recorded as not reaching List. Both notes above were moved here from the register on that date.
 - **Audited 2026-10-31, no change**: [mad-dog-everettianism](/topics/mad-dog-everettianism/) (2026-10-12) reads Stoica's non-uniqueness theorem (2022, refereed) as "a candidate exception" to this entry's framework-boundary verdict, against Hilbert-space fundamentalism (HSF) alone. The exception is not registered, for four reasons. (1) The verdict denies an in-framework *refutation*, and Reading B by its own first limit "refutes nothing about branch-relative identity as such"; the page itself says the verdict "holds for HSF as it does for Wallace". (2) HSF can always retreat to added structure, where the objection keeps its ordinary standing, so the branch-egalitarian verdict has no member it fails to cover. (3) Against HSF the page's net runs both ways: Reading A strengthens the deflationary reply, and Reading B adds only "a conditional, contested supplement". A note recording B alone would turn that net into a one-sided gain. (4) The [factorisation parity](/concepts/quantum-factorisation-problem/) weakens the indexical argument on both sides. Whether the theorem reaches Soulas, Franzmann and Di Biagio's relational uniqueness is disputed in two unrefereed preprints (2025, 2026). **No band moved on any axis.** Re-audit only if that exchange settles for Stoica; even then, reasons (1), (2) and (4) stand.
