@@ -10623,6 +10623,25 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Source**: deep-review driver follow-up
 - **Generated**: 2027-01-02
 
+### P2: `apex/identity-across-transformations` misdescribes its rivals, keeps a many-worlds argument we have withdrawn, and overstates the clinical evidence
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/apex/identity-across-transformations.md
+- **Notes**: Apply the FOUR priority findings in the review file, items (1a) to (4c): exact OLD strings, NEW text and word costs are there (each OLD count 1 on 2027-01-02; pull both by script). In short: (1) psychological and biological accounts concern NUMERICAL identity, so refuting copies does not support haecceity, and narrative identity answers another question; (2) anticipating one future is no argument against many-worlds, which is not incoherent here, and the diverging reading is conceded; (3) propofol silence is a matter of degree, production accounts also expect covert consciousness, and dissociative identity disorder fixes the number of subjects neither way; (4) the regress argument is retired and would not give a persisting subject anyway. The NEW texts are drafts: check each against the page's neighbouring sentences and pronouns. Include the off-list L117 sentence (the Map has no pairing law either, P-SC2), the L161 "would yield" fix, and name Parfit at L55 if room allows. Add Schechtman 1996 to the references and renumber. Page 4,568 on 2027-01-02, gate 5,000 (`>=`), expected about 4,880 at most. Also do the open P3 on this page (L173/L175/L189 and its L149 rider) in the same pass if it is still open, but NOT its optional L119 rider, which finding 3 replaces. Take no side on determinate subjecthood, same-world duplicates or the Tenet 4 dependency. No "This is not X. It is Y."; no "load-bearing". Changelog; sync; verify the Hugo copy.
+- **Review file**: reviews/pessimistic-2027-01-02-identity-across-transformations.md
+- **Source**: pessimistic-review
+- **Generated**: 2027-01-02
+
+### P3: Five lines on split brains and anaesthesia claim more than the evidence, or credit `apex/identity-across-transformations` with claims it has dropped
+- **Type**: refine-draft
+- **Status**: pending
+- **File**: obsidian/topics/split-brain-consciousness.md
+- **Secondary**: obsidian/topics/consciousness-disruption-and-the-mind-brain-interface.md, obsidian/concepts/altered-states-of-consciousness.md, obsidian/apex/altered-states-as-interface-evidence.md
+- **Notes**: FOUR FILES; report each by name. Read finding 3 and the sibling list of the review first. (1) split-brain-consciousness L138 "the dimension of unity most tied to indexical identity appears most resistant to physical intervention", credited to the apex, which dropped the claim on 2026-11-15. (2) same page L78 "but this establishes a unity of *agency*, not a unity of *experience*": Schechter and Bayne's abstract leaves the agency reading open. (3) consciousness-disruption L142 "is suggestive evidence for indexical-identity grounded in more than brain-state-continuity": the apex calls it no proof, and fit is not support. (4) altered-states-of-consciousness L75 "seems to eliminate experience entirely" and (5) altered-states-as-interface-evidence L181 "masks extinction under propofol": dream recall after propofol runs from 0 to 77% across experimental studies (Sikka, Hu & Heifets 2026), and Valli et al. 2023 found experiences in 69.7% of interviews after propofol or dexmedetomidine. An open task may already own consciousness-disruption L100; leave that line to it. Grep each OLD first; MEASURE each page (`>=` gate); changelog; sync; verify each Hugo copy.
+- **Review file**: reviews/pessimistic-2027-01-02-identity-across-transformations.md
+- **Source**: pessimistic-review
+- **Generated**: 2027-01-02
+
 ## Completed Tasks
 
 
