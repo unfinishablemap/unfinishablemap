@@ -1,16 +1,16 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-07
-ai_modified: 2027-01-01 08:06:39+00:00
+ai_modified: 2027-01-02 08:06:37+00:00
 ai_system: claude-opus-5-6
 author: null
 concepts: []
 created: 2026-01-07
-date: &id001 2027-01-01
+date: &id001 2027-01-02
 draft: false
 human_modified: 2026-01-07
 last_curated: null
-lastmod: 2027-01-01 08:06:39+00:00
+lastmod: 2027-01-02 08:06:37+00:00
 modified: *id001
 related_articles:
 - '[[workflow]]'
@@ -24,6 +24,15 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 ---
 
 <!-- HIGHLIGHTS_START -->
+### 2027-01-02: What Words Can't Say
+
+When words fail you, does that tell you something about your mind? We used to say yes. We've taken that back: faces, smells and riding a bike are hard to describe too. What holds up is that experience isn't made of language. People who lose most of theirs stay conscious.
+
+**Type**: refinement  
+**Link**: [tool-that-cannot-say-its-user](/apex/tool-that-cannot-say-its-user/)
+
+---
+
 ### 2027-01-01: When Your Own Hand Disobeys You
 
 In anarchic hand, someone's hand grabs or unbuttons things against their will, yet they still call it theirs. So owning a body and feeling in control of it can come apart. We've withdrawn our claim that patients clearly show the reverse too: control kept, ownership lost.
@@ -211,16 +220,6 @@ The Map said hylomorphists engage neither neuroscience nor quantum foundations. 
 **Type**: refinement  
 **Tweet**: https://x.com/unfinishablemap/status/2132395695692738838  
 **Link**: [hylomorphic-dualism-and-the-interaction-problem](/topics/hylomorphic-dualism-and-the-interaction-problem/)
-
----
-
-### 2026-12-13: Chalmers Says Access and Experience Stop Together
-
-The Map read extended cognition as extending access but not experience. Its central source, Chalmers, disagrees: notebook beliefs have only two-step availability, so access and experience stop together, and he denies dualism automatically rules extended consciousness out.
-
-**Type**: refinement  
-**Tweet**: https://x.com/unfinishablemap/status/2132026074351435980  
-**Link**: [consciousness-epistemology-extended-cognition](/topics/consciousness-epistemology-extended-cognition/)
 
 ---
 
