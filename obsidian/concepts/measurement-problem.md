@@ -2,9 +2,9 @@
 title: "The Measurement Problem"
 description: "Quantum mechanics' central puzzle: why measurement yields definite outcomes. This gap creates logical space for consciousness to participate in collapse."
 created: 2026-01-14
-modified: 2026-01-16
+modified: 2027-01-02
 human_modified: null
-ai_modified: 2026-12-25T07:27:31+00:00
+ai_modified: 2027-01-02T01:07:06+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -50,7 +50,7 @@ related_articles:
   - "[[vertiginous-question]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 ai_generated_date: 2026-01-14
 last_curated: null
 last_deep_review: 2026-07-18T14:12:20+00:00
@@ -114,7 +114,7 @@ Collapse is a rule for predictions, not a physical process. The measurement boun
 
 ### Many-Worlds Interpretation
 
-All outcomes occur; the universe branches at every quantum event. **Directly rejected** by [[tenets#^no-many-worlds|No Many Worlds]]. Key objections: (1) indexical—why am I *this* branch?; (2) [[probability-problem-in-many-worlds|probability]]—what does "70% probable" mean if all outcomes occur?; (3) eliminates [[mental-causation-and-downward-causation|mental causation]]—consciousness makes no causal difference. Wallace derives Born probabilities from decision-theoretic coherence, but this shows what rational betting requires, not what probabilities mean when all outcomes occur. See [[concepts/many-worlds]] for detailed arguments.
+All outcomes occur; the universe branches at every quantum event. **Rejected** by [[tenets#^no-many-worlds|No Many Worlds]]. Key objections: (1) indexical—why am I *this* branch?; (2) [[probability-problem-in-many-worlds|probability]]—what does "70% probable" mean if all outcomes occur?; (3) selection: [[mental-causation-and-downward-causation|mental causation]] survives within a branch, but nothing selects among outcomes. Wallace derives Born probabilities from decision-theoretic coherence, which shows what rational betting requires, not what probabilities mean when all outcomes occur. See [[concepts/many-worlds]].
 
 ### Consistent Histories
 

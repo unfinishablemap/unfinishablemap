@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-12-27 13:13:46+00:00
+ai_modified: 2027-01-02 01:07:06+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
@@ -27,14 +27,14 @@ concepts:
 - '[[inventory-blindness]]'
 - '[[epistemology-of-limit-knowledge]]'
 created: 2026-01-15
-date: &id001 2026-12-27
+date: &id001 2027-01-02
 description: 'McGinn''s cognitive closure thesis: human minds may be constitutionally
   unable to solve the mind-body problem, as the electron lies beyond a monkey''s grasp.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-12-27 13:13:46+00:00
-lastmod: 2026-12-27 13:13:46+00:00
+lastmod: 2027-01-02 01:07:06+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -186,7 +186,7 @@ Mysterianism connects to all five tenets:
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The quantum mechanism might seem to contradict mysterianism, but the Map proposes consciousness biases quantum outcomes without explaining *why* there's something it's like to do so. The hard problem remains mysterious even if the [causal interface](/voids/causal-interface/) were understood—and as the voids framework explores, even the interface itself may be permanently opaque.
 
-**[No Many Worlds](/tenets/#no-many-worlds)**: Mysterianism provides indirect support. Many-worlds eliminates collapse and any role for consciousness in physics. Mysterianism defends the legitimacy of the indexical question that many-worlds dissolves; it supplies no reason to think many-worlds false. That indexical identity resists explanation is what a mysterian expects of a closed property, not a defect in the question.
+**[No Many Worlds](/tenets/#no-many-worlds)**: Mysterianism provides indirect support. Many-worlds eliminates collapse, and with it the selecting role the Map gives consciousness. Mysterianism defends the legitimacy of the indexical question that many-worlds dissolves; it supplies no reason to think many-worlds false. That indexical identity resists explanation is what a mysterian expects of a closed property, not a defect in the question.
 
 The Map goes further than mysterianism in making specific commitments—but presents tenets as commitments, not proofs. McGinn's property "P" might be void territory that we can map at the *edges* through [apophatic methods](/concepts/apophatic-approaches/), which [apophatic cartography](/voids/apophatic-cartography/) develops with explicit evidential criteria.
 

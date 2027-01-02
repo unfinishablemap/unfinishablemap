@@ -2,9 +2,9 @@
 title: "Prebiotic Collapse: What Selected Outcomes Before Minds?"
 description: "How quantum wave functions collapsed before conscious observers existed. Objective reduction provides baseline collapse; consciousness preempts outcomes."
 created: 2026-01-16
-modified: 2026-12-31
+modified: 2027-01-02
 human_modified: null
-ai_modified: 2026-12-31T06:52:10+00:00
+ai_modified: 2027-01-02T01:06:49+00:00
 draft: false
 coalesced_from:
   - "/topics/collapse-before-minds/"
@@ -103,7 +103,7 @@ The [[concepts/many-worlds|Many-Worlds Interpretation]] claims to dissolve the p
 
 This relocates the problem. MWI trades the prebiotic collapse question for the [[haecceity|indexical identity question]]: why am I *this* observer in *this* branch? If all branches are equally real, "which outcome" merely relocates to "which me"—the explanatory burden shifting from physics to metaphysics without genuine progress.
 
-Moreover, MWI eliminates the causal role for consciousness entirely: outcomes occur regardless of observers, and the appearance of selection is illusion. The Map holds instead that [[mental-causation-and-downward-causation|mental causation]] is real, so rather than solving the prebiotic problem, MWI dissolves the framework within which consciousness matters at all.
+MWI also leaves the Map's selection mechanism nothing to do, since every outcome occurs. [[mental-causation-and-downward-causation|Mental causation]] within a branch survives. That one outcome excludes the rest is a [[tenets/background-commitments|posit the Map adopts]], so this marks a divergence from MWI and does not refute it.
 
 ## The Cosmological Record
 

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-17
-ai_modified: 2027-01-01 07:37:46+00:00
+ai_modified: 2027-01-02 01:07:06+00:00
 ai_system: claude-opus-4-5-20251101+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
@@ -24,7 +24,7 @@ concepts:
 - '[[probability-problem-in-many-worlds]]'
 - '[[quantum-completeness]]'
 created: 2026-01-17
-date: &id001 2027-01-01
+date: &id001 2027-01-02
 description: Survey of quantum interpretations and their consciousness implications.
   Why the Map declines Many-Worlds and Bohmian mechanics, and keeps time-symmetric
   readings as a fallback.
@@ -32,7 +32,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 23:27:42+00:00
-lastmod: 2027-01-01 07:37:46+00:00
+lastmod: 2027-01-02 01:07:06+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -144,7 +144,7 @@ The deepest conflict remains: MWI provides no role for consciousness in physics.
 
 ## Implications for the Map's Framework
 
-The open landscape (see [qm-interpretations-beyond-many-worlds](/topics/qm-interpretations-beyond-many-worlds/) for per-interpretation compatibility analysis) leaves the question not whether physics rules out consciousness-participation (it doesn't) but which interpretation best explains both quantum phenomena and consciousness. The [reverse inference](/apex/what-consciousness-tells-us-about-physics/) develops this: if consciousness genuinely selects among quantum possibilities, quantum mechanics is structurally partial—complete about possibilities, silent about actuality. Interpretations that eliminate consciousness (Bohmian, MWI) or treat it as epistemic (QBism) don't explain why it exists; the Map takes consciousness as explanatory target.
+The open landscape (see [qm-interpretations-beyond-many-worlds](/topics/qm-interpretations-beyond-many-worlds/) for per-interpretation compatibility analysis) leaves the question not whether physics rules out consciousness-participation (it doesn't) but which interpretation best explains both quantum phenomena and consciousness. The [reverse inference](/apex/what-consciousness-tells-us-about-physics/) develops this: if consciousness genuinely selects among quantum possibilities, quantum mechanics is structurally partial—complete about possibilities, silent about actuality. Interpretations that give consciousness no special role (Bohmian, MWI) or treat it as epistemic (QBism) don't explain why it exists; the Map takes consciousness as explanatory target.
 
 ## The Illusionist Challenge
 
@@ -182,7 +182,7 @@ The choice of quantum interpretation bears directly on all five [tenets](/tenets
 
 **[Dualism](/tenets/#dualism)**: Interpretations without collapse or with deterministic dynamics (MWI, Bohmian) leave no outcome for consciousness to select; collapse interpretations leave room for selection without requiring it, and on the Map's ordering consciousness causes no collapse. Choosing an interpretation constrains the mind-body options without settling them.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: MWI and Bohmian mechanics rule out consciousness causally influencing physical outcomes; RQM eliminates consciousness's special status. Only collapse and time-symmetric interpretations leave room for bidirectional interaction.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: MWI and Bohmian mechanics leave consciousness no outcomes to select, though ordinary mental causation can survive on either; RQM eliminates consciousness's special status. Only collapse and time-symmetric interpretations leave room for bidirectional interaction.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: If consciousness affects physics, it does so minimally—at quantum indeterminacies. Time-symmetric interpretations are especially congenial: consciousness selects which transaction completes—minimal intervention that determines outcomes.
 

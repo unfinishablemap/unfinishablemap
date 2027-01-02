@@ -1,9 +1,9 @@
 ---
 title: "The Map's Case for One-World Actuality"
 created: 2026-01-15
-modified: 2026-12-04
+modified: 2027-01-02
 human_modified: null
-ai_modified: 2026-12-04T17:10:56+00:00
+ai_modified: 2027-01-02T01:07:06+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -31,7 +31,7 @@ related_articles:
   - "[[reviews/outer-review-synthesis-2026-05-10]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-01-15
 last_curated: 2026-05-10
 last_deep_review: 2026-11-02T18:49:22+00:00
@@ -197,7 +197,7 @@ The [[tenets#^no-many-worlds|No Many Worlds]] tenet follows from—and reinforce
 
 **[[tenets#^dualism|Dualism]]**: Many-worlds treats consciousness as epiphenomenal by default—the wave function evolves unitarily regardless of observers. If consciousness makes no difference to physics, dualism becomes idle metaphysics.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Many-worlds leaves nothing for consciousness to select because all outcomes occur; the deterministic branching of the universal wave function eliminates mental causation. The defender's reply that consciousness "selects" which branch to observe is epiphenomenalism in disguise.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: Many-worlds leaves nothing for consciousness to select because all outcomes occur; the universal wave function branches deterministically. Mental causation within a branch survives; the outcome-selecting kind the Map proposes does not. The defender's reply that consciousness "selects" which branch to observe is epiphenomenalism in disguise.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Many-worlds eliminates the indeterminacy that consciousness would bias. The Schrödinger equation evolves deterministically; "randomness" is merely perspectival. The mechanism the Map proposes has no work to do.
 

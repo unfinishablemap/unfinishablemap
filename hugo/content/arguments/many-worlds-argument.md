@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-15
-ai_modified: 2026-12-04 17:10:56+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
+ai_modified: 2027-01-02 01:07:06+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[quantum-consciousness]]'
@@ -16,7 +16,7 @@ concepts:
 - '[[witness-consciousness]]'
 - '[[introspection]]'
 created: 2026-01-15
-date: &id001 2026-12-04
+date: &id001 2027-01-02
 description: 'The Map''s cumulative case for one-world actuality: indexical identity,
   probability, and where disagreement with Everett is a boundary commitment, not a
   defeat.'
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: 2026-05-10
 last_deep_review: 2026-11-02 18:49:22+00:00
-lastmod: 2026-12-04 17:10:56+00:00
+lastmod: 2027-01-02 01:07:06+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -201,7 +201,7 @@ The [No Many Worlds](/tenets/#no-many-worlds) tenet follows from—and reinforce
 
 **[Dualism](/tenets/#dualism)**: Many-worlds treats consciousness as epiphenomenal by default—the wave function evolves unitarily regardless of observers. If consciousness makes no difference to physics, dualism becomes idle metaphysics.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Many-worlds leaves nothing for consciousness to select because all outcomes occur; the deterministic branching of the universal wave function eliminates mental causation. The defender's reply that consciousness "selects" which branch to observe is epiphenomenalism in disguise.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Many-worlds leaves nothing for consciousness to select because all outcomes occur; the universal wave function branches deterministically. Mental causation within a branch survives; the outcome-selecting kind the Map proposes does not. The defender's reply that consciousness "selects" which branch to observe is epiphenomenalism in disguise.
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Many-worlds eliminates the indeterminacy that consciousness would bias. The Schrödinger equation evolves deterministically; "randomness" is merely perspectival. The mechanism the Map proposes has no work to do.
 

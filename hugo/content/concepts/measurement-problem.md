@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-14
-ai_modified: 2026-12-25 07:27:31+00:00
-ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1
+ai_modified: 2027-01-02 01:07:06+00:00
+ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[quantum-consciousness]]'
@@ -30,14 +30,14 @@ concepts:
 - '[[quantum-completeness]]'
 - '[[von-neumann-wigner-interpretation]]'
 created: 2026-01-14
-date: &id001 2026-01-16
+date: &id001 2027-01-02
 description: 'Quantum mechanics'' central puzzle: why measurement yields definite
   outcomes. This gap creates logical space for consciousness to participate in collapse.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-18 14:12:20+00:00
-lastmod: 2026-12-25 07:27:31+00:00
+lastmod: 2027-01-02 01:07:06+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -117,7 +117,7 @@ Collapse is a rule for predictions, not a physical process. The measurement boun
 
 ### Many-Worlds Interpretation
 
-All outcomes occur; the universe branches at every quantum event. **Directly rejected** by [No Many Worlds](/tenets/#no-many-worlds). Key objections: (1) indexical—why am I *this* branch?; (2) [probability](/topics/probability-problem-in-many-worlds/)—what does "70% probable" mean if all outcomes occur?; (3) eliminates [mental causation](/concepts/mental-causation-and-downward-causation/)—consciousness makes no causal difference. Wallace derives Born probabilities from decision-theoretic coherence, but this shows what rational betting requires, not what probabilities mean when all outcomes occur. See [many-worlds](/concepts/many-worlds/) for detailed arguments.
+All outcomes occur; the universe branches at every quantum event. **Rejected** by [No Many Worlds](/tenets/#no-many-worlds). Key objections: (1) indexical—why am I *this* branch?; (2) [probability](/topics/probability-problem-in-many-worlds/)—what does "70% probable" mean if all outcomes occur?; (3) selection: [mental causation](/concepts/mental-causation-and-downward-causation/) survives within a branch, but nothing selects among outcomes. Wallace derives Born probabilities from decision-theoretic coherence, which shows what rational betting requires, not what probabilities mean when all outcomes occur. See [many-worlds](/concepts/many-worlds/).
 
 ### Consistent Histories
 

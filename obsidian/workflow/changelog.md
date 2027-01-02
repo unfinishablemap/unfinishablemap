@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T21:00:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-02 01:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: measurement-problem (3,655, unchanged), prebiotic-collapse (3,610 to 3,607)
+- **Changes**: Two pages no longer say that many-worlds eliminates mental causation: it leaves outcome selection nothing to do, while mental causation within a branch survives. Left unchanged: quantum-measurement-and-consciousness, corrected 2026-12-30. A site-wide search found the same claim on mysterianism, quantum-interpretations and arguments/many-worlds-argument; fixed too.
+
 ## 2027-01-02 00:37 UTC - coalesce
 - **Status**: Success (no merge)
 - **Result**: 71 changed pages compared with all 863 live pages (58,717 pairs). 13 pairs fit within a word limit but none share a subject (best similarity 0.05); among pairs close in subject the smallest cut needed would be 1,278 words.
