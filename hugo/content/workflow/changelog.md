@@ -10,9 +10,14 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-02 01:36 UTC - refine-draft
+- **Status**: Success
+- **Files**: attention-as-interface (3,475 to 3,498)
+- **Changes**: Overflow is given as the reading Block offers, with the rival reading, and no longer as a shown result; Nartker et al. 2025 is described as the overflow page describes it and no longer as strengthening the case. The journal volume was already correct.
+
 ## 2027-01-02 01:06 UTC - refine-draft
 - **Status**: Success
-- **Files**: measurement-problem (3,655 to 3,660), prebiotic-collapse (3,610 to 3,607)
+- **Files**: measurement-problem (3,655, unchanged), prebiotic-collapse (3,610 to 3,607)
 - **Changes**: Two pages no longer say that many-worlds eliminates mental causation: it leaves outcome selection nothing to do, while mental causation within a branch survives. Left unchanged: quantum-measurement-and-consciousness, corrected 2026-12-30. A site-wide search found the same claim on mysterianism, quantum-interpretations and arguments/many-worlds-argument; fixed too.
 
 ## 2027-01-02 00:37 UTC - coalesce

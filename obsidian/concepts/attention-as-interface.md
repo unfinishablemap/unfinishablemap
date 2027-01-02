@@ -2,9 +2,9 @@
 title: "Attention as Interface"
 description: "The hypothesis that consciousness acts on the brain through phenomenal attention: the phenomenal/computational distinction, evidence, and what would falsify it."
 created: 2026-01-14
-modified: 2026-12-20
+modified: 2027-01-02
 human_modified: null
-ai_modified: 2026-12-20T12:46:48+00:00
+ai_modified: 2027-01-02T01:36:43+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -63,7 +63,7 @@ related_articles:
   - "[[relevance-void]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-6+claude-fable-5+claude-fable-5-2+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-fable-5+claude-fable-5-2+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-01-14
 last_curated: null
 last_deep_review: 2026-07-25T22:56:09+00:00
@@ -110,7 +110,7 @@ The interface hypothesis rests on a further distinction: attention and conscious
 
 **Computational attention without phenomenal attention**: [[blindsight|Blindsight]] patients orient toward stimuli they deny seeing—computational selection without phenomenal accompaniment.
 
-**Phenomenal attention without focused computational attention**: Ned Block's analysis of iconic memory showed subjects seeing all letters while reporting only 3-4—[[phenomenal-overflow|consciousness overflowing]] the computational bottleneck. A 2025 *eLife* study (Nartker et al.) strengthened the case: inattentionally blind participants retain visual sensitivity to stimuli they deny noticing.
+**Phenomenal attention without focused computational attention**: People briefly shown a letter grid say they saw every letter but can report only 3-4. Block (2011) reads this as [[phenomenal-overflow|consciousness overflowing]] access; critics say the rest were seen only vaguely. Nartker et al. (2025) found that people who deny noticing a stimulus still, as a group, report its features above chance, which weakens inattentional blindness as evidence that awareness requires attention.
 
 **Willed versus instructed computational attention**: Willed attention—internally initiated—shows greater frontal theta, stronger reciprocal frontoparietal interaction, and additional frontal recruitment relative to instructed attention (Rajan et al. 2019). Both are computational attention; the interface hypothesis reads the willed markers as phenomenal engagement. A spectral finding points the same way inside one paradigm: in Wyart and Tallon-Baudry's (2008) MEG study of faint near-threshold gratings, visual awareness modulated mid-frequency gamma (54–64 Hz) over contralateral visual cortex at 240–500 ms post-stimulus, while spatial attention independently modulated high-frequency gamma (76–90 Hz) whether or not the stimulus was consciously seen. Those bands belong to that experiment rather than to consciousness and attention as such; no comparable spectral separation has been established beyond the near-threshold visual case.
 

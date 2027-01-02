@@ -1975,16 +1975,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   COORDINATION: the sibling P3 on `concepts/mind-arena` (same review) owns the other "uncomputable" glosses (mind-arena, machine-question, alignment-in-objective-experiential-terms, causal-powers, possibility-probability-slippage, machine-consciousness). Do not edit them here.
   ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string (currently `claude-opus-4-8`).
 
-### P3: `concepts/attention-as-interface` L113 says Block's analysis "showed subjects seeing all letters" and that Nartker et al. 2025 "strengthened the case" for overflow; the authors never take up overflow, and the overflow page reversed this pro-overflow reading
-- **Type**: refine-draft
-- **File**: obsidian/concepts/attention-as-interface.md
-- **Status**: pending
-- **Source**: deep-review 2026-11-05 22:16Z of `concepts/phenomenal-overflow` (commit a4bf02ee; `reviews/deep-review-2026-11-05-phenomenal-overflow.md`), proposed follow-ups; the driver grep-validated each locus at 22:22Z
-- **Generated**: 2026-11-05
-- **Headroom**: 3,468/3,500 (concepts hard 3,500), so 31 words. Keep it length-neutral.
-- **Notes**: Live at 22:22Z (count 1): L113 "…seeing all letters while reporting only 3-4—[[phenomenal-overflow|consciousness overflowing]] the computational bottleneck. A 2025 *eLife* study (Nartker et al.) strengthened the case: inattentionally blind participants retain visual sensitivity to stimuli they deny noticing." The 22:16Z deep review read the Nartker et al. (2025) full text (Europe PMC PMC12088676). The authors never discuss overflow (a peer reviewer introduced the rich/sparse framing). Their conscious-vision reading is "tentative and secondary". They challenge "the use of inattentional blindness to argue that awareness requires attention", not overflow's premise. The overflow page now says "as a group", "tentatively", "undercuts the use of inattentional blindness as evidence…" and "The authors do not take up overflow". FIX: match that grade. Present Sperling/Block as Block's *interpretation* ("Block reads…"), not as showing that subjects see all letters. Replace "strengthened the case" with the narrower claim. Also check the journal volume: it is *eLife* 13, not 14 (Crossref and PubMed; corrected today on `voids/tacit-integration-void`).
-  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
-
 ### P3: research note `symbol-grounding-problem-2026-01-30` bibliography credits two papers to the wrong authors ("The Vector Grounding Problem" to Piantadosi & Hill; "Symbols and grounding in large language models" to Mollo & Millière); the live article was corrected 2026-05-26, the note never was
 - **Type**: refine-draft
 - **File**: obsidian/research/symbol-grounding-problem-2026-01-30.md
@@ -10627,6 +10617,12 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2027-01-02: `concepts/attention-as-interface` L113 says Block's analysis "showed subjects seeing all letters" and that Nartker et al. 2025 "strengthened the case" for overflow; the authors never take up overflow, and the overflow page reversed this pro-overflow reading
+- **Type**: refine-draft
+- **File**: obsidian/concepts/attention-as-interface.md
+- **Notes**: Live at 22:22Z (count 1): L113 "…seeing all letters while reporting only 3-4—[[phenomenal-overflow|consciousness overflowing]] the computational bottleneck. A 2025 *eLife* study (Nartker et al.) strengthened the case: inattentionally blind participants retain visual sensitivity to stimuli they deny noticing." The 22:16Z deep review read the Nartker et al. (2025) full text (Europe PMC PMC12088676). The authors never discuss overflow (a peer reviewer introduced the rich/sparse framing). Their conscious-vision reading is "tentative and secondary". They challenge "the use of inattentional blindness to argue that awareness requires attention", not overflow's premise. The overflow page now says "as a group", "tentatively", "undercuts the use of inattentional blindness as evidence…" and "The authors do not take up overflow". FIX: match that grade. Present Sperling/Block as Block's *interpretation* ("Block reads…"), not as showing that subjects see all letters. Replace "strengthened the case" with the narrower claim. Also check the journal volume: it is *eLife* 13, not 14 (Crossref and PubMed; corrected today on `voids/tacit-integration-void`).
+  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
 
 ### ✓ 2027-01-02: MWI/agency sweep, part 3 of 3 (tenet check 153 section B, item 11, the stronger form): three pages say MWI eliminates mental causation or consciousness's causal role outright
 - **Type**: refine-draft

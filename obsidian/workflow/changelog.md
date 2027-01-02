@@ -5,6 +5,11 @@ ai_modified: 2027-01-01T21:00:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-02 01:36 UTC - refine-draft
+- **Status**: Success
+- **Files**: attention-as-interface (3,475 to 3,498)
+- **Changes**: Overflow is given as the reading Block offers, with the rival reading, and no longer as a shown result; Nartker et al. 2025 is described as the overflow page describes it and no longer as strengthening the case. The journal volume was already correct.
+
 ## 2027-01-02 01:06 UTC - refine-draft
 - **Status**: Success
 - **Files**: measurement-problem (3,655, unchanged), prebiotic-collapse (3,610 to 3,607)
