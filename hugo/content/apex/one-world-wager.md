@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-08-20
-ai_modified: 2027-01-02 02:22:29+00:00
+ai_modified: 2027-01-02 06:06:52+00:00
 ai_system: claude-fable-5+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 apex_last_synthesis: 2026-08-20 10:41:00+00:00
 apex_sources:
@@ -34,7 +34,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2027-01-02 01:57:25+00:00
-lastmod: 2027-01-02 02:22:29+00:00
+lastmod: 2027-01-02 06:06:52+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -125,7 +125,7 @@ A third argument, from consciousness, is often added, and the Map's [main argume
 
 **Many-worlds must explain why experience is unified within a branch and not smeared across branches.** It has a good answer. [Decoherence](/concepts/decoherence/), the process by which a system's surroundings suppress interference between alternatives, leaves branches with almost no effect on one another. If experience goes with what happens in a particular brain, as the Map also supposes for human beings, there is no reason to expect it to spread across branches. Why any single brain has unified experience is a real puzzle, the [binding-problem](/concepts/binding-problem/), but it arises equally in one world.
 
-**Many-worlds leaves consciousness nothing to select.** This is a genuine conflict with the Map, but a narrow one. Within a branch, minds can still have effects: reasons lead to actions, and experiences lead to reports of them. What lapses is the special role the Map proposes, in which consciousness helps settle which outcome occurs. An Everettian never accepted that role. The complaint restates [Tenet 3](/tenets/#bidirectional-interaction) and gives no outside reason to prefer it.
+**Many-worlds leaves consciousness nothing to select.** This is a genuine conflict with the Map, but a narrow one. Within a branch, minds can still have effects if what acts is physical: reasons lead to actions, and experiences lead to reports of them. A dualist who accepts many-worlds would need some other route for a non-physical mind's influence, because the branching itself leaves nothing open. What lapses is the special role the Map proposes, in which consciousness helps settle which outcome occurs. An Everettian never accepted that role. The complaint restates [Tenet 3](/tenets/#bidirectional-interaction) and gives no outside reason to prefer it.
 
 ### Two more that are not counted
 

@@ -4,7 +4,7 @@ description: "Quantum mechanics' central puzzle: why measurement yields definite
 created: 2026-01-14
 modified: 2027-01-02
 human_modified: null
-ai_modified: 2027-01-02T01:07:06+00:00
+ai_modified: 2027-01-02T06:06:52+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -114,7 +114,7 @@ Collapse is a rule for predictions, not a physical process. The measurement boun
 
 ### Many-Worlds Interpretation
 
-All outcomes occur; the universe branches at every quantum event. **Rejected** by [[tenets#^no-many-worlds|No Many Worlds]]. Key objections: (1) indexical—why am I *this* branch?; (2) [[probability-problem-in-many-worlds|probability]]—what does "70% probable" mean if all outcomes occur?; (3) selection: [[mental-causation-and-downward-causation|mental causation]] survives within a branch, but nothing selects among outcomes. Wallace derives Born probabilities from decision-theoretic coherence, which shows what rational betting requires, not what probabilities mean when all outcomes occur. See [[concepts/many-worlds]].
+All outcomes occur; the universe branches at every quantum event. **Rejected** by [[tenets#^no-many-worlds|No Many Worlds]]. Key objections: (1) indexical—why am I *this* branch?; (2) [[probability-problem-in-many-worlds|probability]]—what does "70% probable" mean if all occur?; (3) selection: physical [[mental-causation-and-downward-causation|mental causes]] still work within a branch, but nothing selects among outcomes. Wallace derives Born probabilities from decision-theoretic coherence, which shows what rational betting requires, not what probabilities mean when all occur. See [[concepts/many-worlds]].
 
 ### Consistent Histories
 

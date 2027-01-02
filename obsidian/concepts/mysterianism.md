@@ -4,7 +4,7 @@ description: "McGinn's cognitive closure thesis: human minds may be constitution
 created: 2026-01-15
 modified: 2027-01-02
 human_modified: null
-ai_modified: 2027-01-02T01:07:06+00:00
+ai_modified: 2027-01-02T06:06:52+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -183,7 +183,7 @@ Mysterianism connects to all five tenets:
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The quantum mechanism might seem to contradict mysterianism, but the Map proposes consciousness biases quantum outcomes without explaining *why* there's something it's like to do so. The hard problem remains mysterious even if the [[causal-interface|causal interface]] were understood—and as the voids framework explores, even the interface itself may be permanently opaque.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: Mysterianism provides indirect support. Many-worlds eliminates collapse, and with it the selecting role the Map gives consciousness. Mysterianism defends the legitimacy of the indexical question that many-worlds dissolves; it supplies no reason to think many-worlds false. That indexical identity resists explanation is what a mysterian expects of a closed property, not a defect in the question.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: Mysterianism is compatible with this tenet and gives it no support. Many-worlds eliminates collapse, and with it the selecting role the Map gives consciousness. Mysterianism defends the legitimacy of the indexical question that many-worlds dissolves. That indexical identity resists explanation is what a mysterian expects of a closed property, not a defect in the question.
 
 The Map goes further than mysterianism in making specific commitments—but presents tenets as commitments, not proofs. McGinn's property "P" might be void territory that we can map at the *edges* through [[apophatic-approaches|apophatic methods]], which [[apophatic-cartography|apophatic cartography]] develops with explicit evidential criteria.
 

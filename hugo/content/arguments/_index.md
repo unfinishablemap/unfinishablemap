@@ -1,7 +1,7 @@
 ---
 ai_contribution: 90
 ai_generated_date: null
-ai_modified: 2027-01-02 02:22:29+00:00
+ai_modified: 2027-01-02 06:06:52+00:00
 ai_system: claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: Andy Southgate
 concepts: []
@@ -14,7 +14,7 @@ draft: false
 human_modified: 2026-01-06
 last_curated: null
 last_deep_review: 2026-06-18 13:18:44+00:00
-lastmod: 2027-01-02 02:22:29+00:00
+lastmod: 2027-01-02 06:06:52+00:00
 modified: *id001
 related_articles: []
 title: Arguments
@@ -53,9 +53,9 @@ A cumulative case for interactionist dualism: consciousness is irreducible to ph
 The many-worlds interpretation of quantum mechanics claims to solve the measurement problem by positing that all quantum outcomes occur in branching universes. This page presses two arguments, from identity and probability, against branch-egalitarian versions and marks where the residual disagreement with sophisticated Everettian variants is a framework-boundary commitment rather than a demonstrated defeat.
 
 **Key claims:**
-- The indexical problem: personal identity becomes incoherent across symmetric branches—decisive against branch-egalitarian versions read as fission, supplementary against List's centred worlds, and conceded not to reach the [diverging-worlds reading](/concepts/diverging-worlds-everettianism/)
-- The probability problem: the Born rule remains unexplained
-- Consciousness has no role in many-worlds, conflicting with Bidirectional Interaction
+- The indexical problem: many-worlds leaves unsaid which successor is you—this presses against branch-egalitarian versions read as fission, if a non-deflationary subject is granted, and does not reach List's centred worlds or the [diverging-worlds reading](/concepts/diverging-worlds-everettianism/)
+- The probability problem: whether many-worlds can recover the Born rule is contested
+- Many-worlds leaves consciousness no outcome to select, which restates a conflict with Bidirectional Interaction and is not a separate argument
 - Ontological extravagance is a registered cost, not a decisive objection—having disowned parsimony under [Tenet 5](/tenets/#occams-limits), the Map cannot wield ontological economy as a knockdown argument
 
 **Discussion:** [The Map's Case for One-World Actuality](/arguments/many-worlds-argument/), [The Many-Worlds Interpretation](/concepts/many-worlds/)
@@ -104,7 +104,7 @@ These arguments directly support the Map's [foundational commitments](/tenets/):
 - **[Dualism](/tenets/#dualism)**: The arguments against materialism and functionalism defend the core tenet that consciousness is not reducible to physical or functional processes.
 - **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: The case against epiphenomenalism presses hard toward consciousness being causally efficacious—it is difficult to see how we could discuss qualia on the basis of qualia if qualia caused nothing, though the phenomenal-concept reply shows this is a relocation of the dispute rather than a closed result.
 - **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: The positive case for interactionist dualism identifies quantum indeterminacy as the interface where mind and matter meet.
-- **[No Many Worlds](/tenets/#no-many-worlds)**: The arguments against many-worlds show why the Map requires collapse to be real—consciousness selecting among outcomes that physics leaves undetermined.
+- **[No Many Worlds](/tenets/#no-many-worlds)**: The arguments against many-worlds explain the Map's commitment to one world. That collapse is real, with consciousness selecting among outcomes physics leaves undetermined, is a further choice.
 - **[Occam's Razor Has Limits](/tenets/#occams-limits)**: The epistemological limits of parsimony remove the most common objection to dualism—that it is less "simple" than physicalism.
 
 The arguments form a cumulative case, but a discounted one. Their structure is directional rather than mutually reinforcing: rejecting materialism motivates dualism; rejecting epiphenomenalism requires interaction; the mechanism for interaction requires collapse interpretations that reject many-worlds. The two treatments outside that chain do not add independent weight to it. The case against functionalism turns at its centre on the same bridge as the case against materialism—if zombies are conceivable, they are metaphysically possible—so if that inference fails the two fail together rather than confirming one another; and the limits of Occam's Razor clear an objection rather than supply a further argument. [P-D1](/positions/arguments-for-dualism/#p-d1) holds this discount as a standing calibration on every article that cites the convergence, and it applies here: the defensible reading is "substantially stronger than any single argument", never that each strengthens the others. Together they defend a coherent framework where consciousness is real, irreducible, and causally relevant.

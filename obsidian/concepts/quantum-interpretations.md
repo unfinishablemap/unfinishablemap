@@ -4,7 +4,7 @@ description: "Survey of quantum interpretations and their consciousness implicat
 created: 2026-01-17
 modified: 2027-01-02
 human_modified: null
-ai_modified: 2027-01-02T01:07:06+00:00
+ai_modified: 2027-01-02T06:06:52+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -178,7 +178,7 @@ The choice of quantum interpretation bears directly on all five [[tenets]]:
 
 **[[tenets#^dualism|Dualism]]**: Interpretations without collapse or with deterministic dynamics (MWI, Bohmian) leave no outcome for consciousness to select; collapse interpretations leave room for selection without requiring it, and on the Map's ordering consciousness causes no collapse. Choosing an interpretation constrains the mind-body options without settling them.
 
-**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: MWI and Bohmian mechanics leave consciousness no outcomes to select, though ordinary mental causation can survive on either; RQM eliminates consciousness's special status. Only collapse and time-symmetric interpretations leave room for bidirectional interaction.
+**[[tenets#^bidirectional-interaction|Bidirectional Interaction]]**: MWI and Bohmian mechanics leave consciousness no outcomes to select, though mental causes that are physical still work on either; RQM eliminates consciousness's special status. Only collapse and time-symmetric interpretations leave room for bidirectional interaction.
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: If consciousness affects physics, it does so minimally—at quantum indeterminacies. Time-symmetric interpretations are especially congenial: consciousness selects which transaction completes—minimal intervention that determines outcomes.
 

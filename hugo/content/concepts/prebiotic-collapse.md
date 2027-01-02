@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2027-01-02 01:06:49+00:00
+ai_modified: 2027-01-02 06:06:52+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -29,7 +29,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 03:09:01+00:00
-lastmod: 2027-01-02 01:06:49+00:00
+lastmod: 2027-01-02 06:06:52+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -106,7 +106,7 @@ The [Many-Worlds Interpretation](/concepts/many-worlds/) claims to dissolve the 
 
 This relocates the problem. MWI trades the prebiotic collapse question for the [indexical identity question](/concepts/haecceity/): why am I *this* observer in *this* branch? If all branches are equally real, "which outcome" merely relocates to "which me"—the explanatory burden shifting from physics to metaphysics without genuine progress.
 
-MWI also leaves the Map's selection mechanism nothing to do, since every outcome occurs. [Mental causation](/concepts/mental-causation-and-downward-causation/) within a branch survives. That one outcome excludes the rest is a [posit the Map adopts](/tenets/background-commitments/), so this marks a divergence from MWI and does not refute it.
+MWI also leaves the Map's selection mechanism nothing to do, since every outcome occurs. [Mental causes](/concepts/mental-causation-and-downward-causation/) that are physical still work within a branch. That one outcome excludes the rest is a [posit the Map adopts](/tenets/background-commitments/), so this diverges from MWI without refuting it.
 
 ## The Cosmological Record
 

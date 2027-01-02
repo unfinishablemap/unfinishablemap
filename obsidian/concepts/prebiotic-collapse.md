@@ -4,7 +4,7 @@ description: "How quantum wave functions collapsed before conscious observers ex
 created: 2026-01-16
 modified: 2027-01-02
 human_modified: null
-ai_modified: 2027-01-02T01:06:49+00:00
+ai_modified: 2027-01-02T06:06:52+00:00
 draft: false
 coalesced_from:
   - "/topics/collapse-before-minds/"
@@ -103,7 +103,7 @@ The [[concepts/many-worlds|Many-Worlds Interpretation]] claims to dissolve the p
 
 This relocates the problem. MWI trades the prebiotic collapse question for the [[haecceity|indexical identity question]]: why am I *this* observer in *this* branch? If all branches are equally real, "which outcome" merely relocates to "which me"—the explanatory burden shifting from physics to metaphysics without genuine progress.
 
-MWI also leaves the Map's selection mechanism nothing to do, since every outcome occurs. [[mental-causation-and-downward-causation|Mental causation]] within a branch survives. That one outcome excludes the rest is a [[tenets/background-commitments|posit the Map adopts]], so this marks a divergence from MWI and does not refute it.
+MWI also leaves the Map's selection mechanism nothing to do, since every outcome occurs. [[mental-causation-and-downward-causation|Mental causes]] that are physical still work within a branch. That one outcome excludes the rest is a [[tenets/background-commitments|posit the Map adopts]], so this diverges from MWI without refuting it.
 
 ## The Cosmological Record
 

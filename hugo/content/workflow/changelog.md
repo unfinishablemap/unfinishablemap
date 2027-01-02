@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-02 06:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: many-worlds-argument (3,864 to 3,866), one-world-wager (4,239 to 4,266), measurement-problem (3,655 to 3,655), prebiotic-collapse (3,607 to 3,607), quantum-interpretations (3,181 to 3,183), many-worlds (3,470 to 3,479), mysterianism (3,482 to 3,481), arguments (1,029 to 1,055)
+- **Changes**: Corrects wording added earlier today. Mental causes survive within a many-worlds branch if they are physical; a non-physical mind would need some route other than selection. This is a conflict with Tenet 3 and no evidence against many-worlds. Older overclaims on the same pages lowered (tenet check 2027-01-02, items 1 and 4).
+
 ## 2027-01-02 05:51 UTC - harvest-research-subjects
 - **Status**: Success
 - **Scanned**: 4 reviews of 2027-01-02

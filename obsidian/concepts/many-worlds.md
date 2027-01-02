@@ -2,9 +2,9 @@
 title: "The Many-Worlds Interpretation"
 description: "Why the Map rejects MWI: caring for every successor settles how to bet but not which successor I become. Born-rule recoveries stay contested; consciousness stays unexplained."
 created: 2026-01-19
-modified: 2026-12-30
+modified: 2027-01-02
 human_modified: null
-ai_modified: 2026-12-30T17:13:09+00:00
+ai_modified: 2027-01-02T06:06:52+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -179,7 +179,7 @@ MWI conflicts with multiple site commitments:
 
 **Minimal Quantum Interaction**: The [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] tenet posits that consciousness influences physical outcomes through the smallest possible intervention—biasing quantum indeterminacies rather than violating conservation laws. MWI eliminates quantum indeterminacy entirely: nothing is undetermined because all outcomes occur. The tenet becomes inapplicable; there's nothing for consciousness to bias.
 
-**Bidirectional Interaction**: The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet holds that consciousness causally influences physical outcomes—on the Map, by Born-preserving selection of which outcome is realised within objective-collapse events rather than triggering collapse itself. MWI denies any such influence: unitary evolution determines outcomes entirely, leaving no indeterminacies for consciousness to bias. If MWI is true, [[mental-causation-and-downward-causation|mental causation]] needs a different story. Consciousness becomes either epiphenomenal (accompanying but not affecting the physics) or eliminable (not a genuine category).
+**Bidirectional Interaction**: The [[tenets#^bidirectional-interaction|Bidirectional Interaction]] tenet holds that consciousness causally influences physical outcomes—on the Map, by Born-preserving selection of which outcome is realised within objective-collapse events rather than triggering collapse itself. MWI leaves nothing to select: every outcome occurs, and unitary evolution has no indeterminacies for consciousness to bias. [[mental-causation-and-downward-causation|Mental causes]] that are physical still work within a branch. A non-physical consciousness would be idle unless it acted by some other route. That is a conflict with the tenet, not evidence against MWI.
 
 **No Many Worlds**: This tenet directly encodes the rejection. The arguments above constitute its rationale. The indexical identity problem carries the rejection; the probability problem and the failure to explain consciousness are registered costs. Its full registration—support, reach, dependency, and price stated together—is [[one-world-wager|The One-World Wager]].
 
