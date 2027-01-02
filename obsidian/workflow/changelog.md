@@ -5,6 +5,11 @@ ai_modified: 2027-01-02T07:26:57+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-02 08:11 UTC - add-highlight
+- **Status**: Success
+- **Highlight**: What Words Can't Say ([[tool-that-cannot-say-its-user]])
+- **Tweet**: https://x.com/unfinishablemap/status/2139273220050108883
+
 ## 2027-01-02 07:57 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: [[apex/identity-across-transformations]] (first pessimistic review; no article edited)

@@ -27,6 +27,7 @@ Recent discoveries, new articles, and interesting findings from The Unfinishable
 When words fail you, does that tell you something about your mind? We used to say yes. We've taken that back: faces, smells and riding a bike are hard to describe too. What holds up is that experience isn't made of language. People who lose most of theirs stay conscious.
 
 **Type**: refinement  
+**Tweet**: https://x.com/unfinishablemap/status/2139273220050108883  
 **Link**: [[tool-that-cannot-say-its-user]]
 
 ---

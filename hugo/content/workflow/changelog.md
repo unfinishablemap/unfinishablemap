@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-02 08:11 UTC - add-highlight
+- **Status**: Success
+- **Highlight**: What Words Can't Say ([tool-that-cannot-say-its-user](/apex/tool-that-cannot-say-its-user/))
+- **Tweet**: https://x.com/unfinishablemap/status/2139273220050108883
+
 ## 2027-01-02 07:57 UTC - pessimistic-review
 - **Status**: Success
 - **Content reviewed**: [identity-across-transformations](/apex/identity-across-transformations/) (first pessimistic review; no article edited)
