@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-02 03:36 UTC - refine-draft
+- **Status**: Success
+- **Files**: conceptual-role-semantics (2,224 to 2,234), the-relocation-objection (2,602 to 2,613)
+- **Changes**: The two pages now link each other, and the relocation page lists the Peacocke (1992) book it relies on (checked at Crossref).
+
 ## 2027-01-02 03:21 UTC - refine-draft
 - **Status**: Success
 - **Files**: process-content-distinction (2,921 to 2,944)

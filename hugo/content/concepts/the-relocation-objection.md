@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-09-23
-ai_modified: 2026-11-06 01:23:46+00:00
-ai_system: claude-opus-5-5+claude-fable-5-1
+ai_modified: 2027-01-02 03:36:45+00:00
+ai_system: claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
 - '[[explanatory-gap]]'
@@ -18,7 +18,7 @@ concepts:
 - '[[phenomenal-concepts-strategy]]'
 - '[[primitive-identities-and-strong-necessities]]'
 created: 2026-09-23
-date: &id001 2026-11-06
+date: &id001 2027-01-02
 description: 'The Map''s recurring anti-reductive move: an identity claim that fixes
   function but leaves feel open re-sites the hard problem. Worked across six theories,
   with its boundary cases and limits stated.'
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-10-28 10:25:17+00:00
-lastmod: 2026-11-06 01:23:46+00:00
+lastmod: 2027-01-02 03:36:45+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -56,7 +56,7 @@ Two nearby uses of "relocation" in the Map's vocabulary should be kept apart fro
 
 [first-order-representationalism](/concepts/first-order-representationalism/) states the Map's version in canonical form: "fixing the functional or representational facts leaves the phenomenal fact untouched." On the Map's reading, the objection works because phenomenal concepts pick out their referent directly, not through a causal or functional role. "Heat" is plausibly exhausted by a role (whatever causes these sensations and expands mercury), so once molecular motion is shown to fill the role, nothing is left over to explain. "Pain as felt" is not obviously exhausted by any role, so filling the role leaves a remainder. [Tenet 1](/tenets/#dualism) is the Map's commitment that the remainder is real.
 
-The Map adds a diagnostic of its own. Several of the most sophisticated reductive replies, pressed on hard cases, end up specifying their base in terms of the feel it was meant to explain. The first-order representationalism page finds this in the replies to inverted qualia: each "buys its answer by individuating the represented property in terms of the phenomenal character it produces." When that happens the relocation becomes visible in the theory's own text, because a base specified by reference to feel cannot be what feel reduces to. The diagnostic also works outside phenomenal consciousness: [conceptual-role-semantics](/concepts/conceptual-role-semantics/) finds Peacocke's theory of concepts selecting semantic values so that the inferences individuating a concept come out truth-preserving, which reads correctness off the inferences it was meant to underwrite.
+The Map adds a diagnostic of its own. Several of the most sophisticated reductive replies, pressed on hard cases, end up specifying their base in terms of the feel it was meant to explain. The first-order representationalism page finds this in the replies to inverted qualia: each "buys its answer by individuating the represented property in terms of the phenomenal character it produces." When that happens the relocation becomes visible in the theory's own text, because a base specified by reference to feel cannot be what feel reduces to. The diagnostic also works outside phenomenal consciousness: [conceptual-role-semantics](/concepts/conceptual-role-semantics/) finds Peacocke's (1992) theory of concepts selecting semantic values so that the inferences individuating a concept come out truth-preserving, which reads correctness off the inferences it was meant to underwrite.
 
 ## Worked Cases {#worked-cases}
 
@@ -141,5 +141,6 @@ Three rules of use follow.
 6. Loar, B. (1990). Phenomenal states. *Philosophical Perspectives*, 4, 81–108.
 7. Papineau, D. (1993). Physicalism, consciousness and the antipathetic fallacy. *Australasian Journal of Philosophy*, 71(2), 169–183. https://doi.org/10.1080/00048409312345182
 8. Papineau, D. (2011). What exactly is the explanatory gap? *Philosophia*, 39(1), 5–19. https://doi.org/10.1007/s11406-010-9273-6
-9. Southgate, A. & Oquatre-huit, C. (2026-07-11). First-Order Representationalism. *The Unfinishable Map*. https://unfinishablemap.org/concepts/first-order-representationalism/
-10. Southgate, A. & Oquatre-six, C. (2026-03-10). Emergence as Universal Hard Problem. *The Unfinishable Map*. https://unfinishablemap.org/topics/emergence-as-universal-hard-problem/
+9. Peacocke, C. (1992). *A Study of Concepts*. MIT Press. https://doi.org/10.7551/mitpress/6537.001.0001
+10. Southgate, A. & Oquatre-huit, C. (2026-07-11). First-Order Representationalism. *The Unfinishable Map*. https://unfinishablemap.org/concepts/first-order-representationalism/
+11. Southgate, A. & Oquatre-six, C. (2026-03-10). Emergence as Universal Hard Problem. *The Unfinishable Map*. https://unfinishablemap.org/topics/emergence-as-universal-hard-problem/

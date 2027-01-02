@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-07-13
-ai_modified: 2026-11-05 23:22:31+00:00
-ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5
+ai_modified: 2027-01-02 03:36:45+00:00
+ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - teleosemantics
@@ -11,14 +11,14 @@ concepts:
 - sellars-manifest-and-scientific-images
 - carrolls-regress
 created: 2026-07-13
-date: &id001 2026-07-13
+date: &id001 2027-01-02
 description: 'Why conceptual role semantics sidesteps the covariance dilemma and how
   the Map answers it: an AI-human analysis of the strongest naturalisation rival.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-16 08:37:27+00:00
-lastmod: 2026-11-05 23:22:31+00:00
+lastmod: 2027-01-02 03:36:45+00:00
 modified: *id001
 related_articles:
 - the-naturalisation-failure-for-content
@@ -73,6 +73,7 @@ The upshot for the [hard problem of content](/topics/the-naturalisation-failure-
 - [content-externalism](/concepts/content-externalism/)
 - [sellars-manifest-and-scientific-images](/concepts/sellars-manifest-and-scientific-images/)
 - [carrolls-regress](/concepts/carrolls-regress/)
+- [the-relocation-objection](/concepts/the-relocation-objection/) — the same diagnostic applied to phenomenal consciousness
 - [tool-that-cannot-say-its-user](/apex/tool-that-cannot-say-its-user/)
 - [whether-language-model-words-refer](/topics/whether-language-model-words-refer/) — the LLM case, where meaning without reference is proposed
 
