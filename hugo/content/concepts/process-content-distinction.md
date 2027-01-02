@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-05-19
-ai_modified: 2026-11-05 23:39:20+00:00
-ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5
+ai_modified: 2027-01-02 03:21:42+00:00
+ai_system: claude-opus-4-7+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 author: null
 concepts:
 - '[[introspection]]'
@@ -12,14 +12,14 @@ concepts:
 - '[[mine-ness]]'
 - '[[neurophenomenology-and-contemplative-neuroscience]]'
 created: 2026-05-19
-date: &id001 2026-11-05
+date: &id001 2027-01-02
 description: Reports of what we experience earn more trust than reports of how it
   is produced. Nisbett & Wilson's 1977 asymmetry, used by the Map to calibrate introspection.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-17 07:06:55+00:00
-lastmod: 2026-11-05 23:39:20+00:00
+lastmod: 2027-01-02 03:21:42+00:00
 modified: *id001
 related_articles:
 - '[[evidential-status-discipline]]'
@@ -51,11 +51,11 @@ The verbal-report study series collected cases where the experimenters had indep
 
 **The induced-compliance literature** of cognitive-dissonance research, which Daryl Bem (1972) recast in self-perception terms and which Nisbett and Wilson drew on directly, converges on the same shape. People given small inducements to perform attitude-discrepant behaviour come to report attitudes consistent with the behaviour, and they report those attitudes as if they had been there all along. The inference from behaviour to attitude — the actual generative process — is not introspectively accessible; what is accessible is the resulting content, which the subject treats as if it had been the input rather than the output.
 
-**Split-brain confabulation**, documented by Michael Gazzaniga and Joseph LeDoux through the 1970s and 1980s, demonstrates the same dissociation at neuroanatomical resolution. When stimuli are presented only to the right hemisphere of a callosotomy patient, the left-hemisphere ["interpreter"](/concepts/interpreter-module-narrative-construction-unity/) produces fluent verbal explanations for behaviours it did not initiate and does not have causal information about. The interpreter does not report "I don't know why I did that"; it produces confident causal narratives that are demonstrably wrong. The generative process is not introspectively available; what introspection delivers is a confabulated reconstruction.
+**Split-brain confabulation**, documented by Michael Gazzaniga and Joseph LeDoux through the 1970s and 1980s (Gazzaniga 1985), demonstrates the same dissociation at neuroanatomical resolution. When stimuli are presented only to the right hemisphere of a callosotomy patient, the left-hemisphere ["interpreter"](/concepts/interpreter-module-narrative-construction-unity/) produces fluent verbal explanations for behaviours it did not initiate and does not have causal information about. The interpreter does not report "I don't know why I did that"; it produces confident causal narratives that are demonstrably wrong. The generative process is not introspectively available; what introspection delivers is a confabulated reconstruction.
 
 **Recent phenomenological-control evidence** sharpens the picture. Lush (2020) showed that standard controls for the rubber hand illusion do not match demand characteristics across conditions, so the illusion "may be, partially or entirely, a suggestion effect"; Lush et al. (2020) found that trait response to imaginative suggestion predicts reports of both mirror synaesthesia and the rubber hand illusion. On this reading the reports of *what is being experienced* may be genuine, while the assumption *that the experience was produced by the multisensory manipulation itself* is open to doubt — and nothing in the participant's experience settles which process generated it.
 
-**Machine analogues** share the ground-truth design. Turpin et al. (2023) reordered the options in every few-shot example so that the correct one was (A), a bias the models "systematically fail to mention in their explanations"; pushed toward wrong answers, the models frequently rationalised them step by step. Like the stocking position, the bias almost never enters the system's own account of its choice. The parallel is to the process half only. It concerns self-explanation as a function, says nothing about machine experience, and may reflect imitation of human-written rationales rather than self-monitoring as such ([cross-architecture-llm-introspection](/topics/cross-architecture-llm-introspection/)).
+**Machine analogues** share the ground-truth design. Turpin et al. (2023) reordered the options in every few-shot example so that the correct one was (A), a bias the models "systematically fail to mention in their explanations"; pushed toward wrong answers, the models frequently rationalised them step by step. Like the stocking position, the bias almost never enters the system's own account of its choice. The parallel is to the process half only. It concerns self-explanation as a function, says nothing about machine experience, and may reflect imitation of human-written rationales rather than self-monitoring as such ([cross-architecture-llm-introspection](/topics/cross-architecture-llm-introspection/); [chain-of-thought-as-verbal-protocol](/topics/chain-of-thought-as-verbal-protocol/)).
 
 ## What the Distinction Actually Claims
 
@@ -71,13 +71,13 @@ The most worked-out procedural statement of where the line falls is [protocol an
 
 ## Why Content Survives the Critique
 
-The process/content distinction is what allows phenomenological evidence to remain on the table after Nisbett & Wilson, after [Dennett's heterophenomenology](/concepts/heterophenomenology/), and after the broader introspection-pessimist programme (Eric Schwitzgebel's *Perplexities of Consciousness* being the most thorough recent statement on the pessimist side).
+The process/content distinction is what allows phenomenological evidence to remain on the table after Nisbett & Wilson, after [Dennett's heterophenomenology](/concepts/heterophenomenology/), and after the broader introspection-pessimist programme (Eric Schwitzgebel's *Perplexities of Consciousness* (2011) being the most thorough recent statement on the pessimist side).
 
 The clarification matters because [heterophenomenology](/concepts/heterophenomenology/) is not, in the Map's reading, a wholesale rejection of content reports. Dennett admits content reports as *data* — what subjects sincerely say is so — while suspending judgement about whether the content reported is veridical. The process/content distinction the Map adopts is compatible with that move: it does not claim content reports are infallibly veridical, only that they earn higher evidential weight than process reports because content reports are about an experiential structure the subject has direct exposure to, whereas process reports are about machinery the subject has only inferential access to. The Map and Dennett part company on what the *content data* ultimately supports; they agree on the methodological discipline.
 
 When a meditator reports "awareness observing thoughts without engaging with them," they describe phenomenal content — an experiential structure present to consciousness. They do not claim to know the neural mechanisms producing this structure. The content-side report can be treated as evidence about the phenomenology while the process-side question is held open for [neurophenomenology](/concepts/neurophenomenology-and-contemplative-neuroscience/) and third-person methods to address.
 
-Ned Block's phenomenal overflow argument, which draws on Sperling-style partial-report experiments, supplies a within-content example of the discipline. Subjects shown a brief grid of letters report seeing all of them clearly while being able to report the identity of only three or four. The phenomenal content (seeing-all-clearly) exceeds the accessible content (knowing-which); but both are reports about content, not about generative process. The asymmetric reliability the process/content distinction names operates inside the content register too — at finer grain — without collapsing into the process side.
+Ned Block's (2007) [phenomenal overflow](/concepts/phenomenal-overflow/) argument, which draws on Sperling-style partial-report experiments, supplies a within-content example of the discipline. Subjects shown a brief grid of letters report seeing all of them clearly while being able to report the identity of only three or four. On Block's contested reading, the phenomenal content (seeing-all-clearly) exceeds the accessible content (knowing-which); but both are reports about content, not about generative process. The asymmetric reliability the process/content distinction names operates inside the content register too — at finer grain — without collapsing into the process side.
 
 The [mine-ness](/concepts/mine-ness/) structure of experience exemplifies the separability the distinction underwrites: subjects can report whether an experience is felt as theirs (content) without thereby reporting on the mechanisms that bind experiences to a self-model (process). Depersonalisation cases show this dissociation in extremis: the binding mechanism fails or weakens, and what remains is content access without the felt-mine quality, exactly as the content-side report and the process-side mechanism are separately specifiable.
 
@@ -101,7 +101,7 @@ To honour the [evidential-status discipline](/project/evidential-status-discipli
 - **It does not guarantee content access.** Schwitzgebel's catalogue of content failures (whether we dream in colour, the character of peripheral vision, the structure of inner speech) shows the content side is not safe by default. The asymmetry is comparative, not absolute.
 - **It does not draw the line in a fixed place.** [Microphenomenological methods](/topics/microphenomenological-interview-method/) (Petitmengin 2006) extend trained access into territory that looks like process-territory from outside — the unfolding of a thought, the felt grain of attention — by structuring the elicitation conditions so that what is recovered is the experiential structure of the unfolding, not a causal explanation of it. What is methodologically negotiable, on the best-studied evidence, is report validity: [protocol analysis](/topics/protocol-analysis/) holds that whether a report draws on memory or on inference depends on how and when it is elicited, while process itself stays a matter for third-person inference. Training and elicitation protocols can extend access in cases like these; the asymmetry persists in the untrained baseline.
 - **It does not adjudicate cognitive closure.** Colin McGinn's mysterian argument holds that the process side may be permanently inaccessible to introspection because of structural limits on human cognition, not merely contingent ones. The process/content distinction is neutral on this stronger claim: it documents the empirical asymmetry without committing to whether the asymmetry could in principle be reduced by better methods or whether it is closed off in the way McGinn describes. Microphenomenological gains (above) suggest *some* of the asymmetry is contingent; how much is an open question the distinction does not pretend to settle.
-- **It does not fix where attitudes fall.** Nisbett and Wilson, Schwitzgebel reports, held attitudes and current sensations knowable with "near certainty" (1977, p. 255). Carruthers's [interpretive sensory-access theory](/concepts/interpretive-sensory-access-theory/) moves attitudes to the interpreted side: a stocking-study subject who says "I thought this pair was softest" errs about the cause and also in self-ascribing the judgment (Schwitzgebel 2024, §4.2.2). The Map's trust in content reports therefore rests on the perceptual and phenomenal contents both accounts grant.
+- **It does not fix where attitudes fall.** Nisbett and Wilson, Schwitzgebel reports, held attitudes and current sensations knowable with "near certainty" (1977, p. 255). Carruthers's (2011) [interpretive sensory-access theory](/concepts/interpretive-sensory-access-theory/) moves attitudes to the interpreted side: a stocking-study subject who says "I thought this pair was softest" errs about the cause and also in self-ascribing the judgment (Schwitzgebel 2024, §4.2.2). The Map's trust in content reports therefore rests on the perceptual and phenomenal contents both accounts grant.
 - **It does not by itself decide dualism.** Materialists and dualists can both endorse the distinction; it is calibration craft, not metaphysics. What the distinction does in the Map's hands is preserve the evidential ground on which the dualism arguments stand, without licensing inflation of that ground beyond what the distinction underwrites.
 
 The discipline is a craft of restraint. The content side carries genuine weight; the process side carries less than it intuitively seems to; and the work of distinguishing them, case by case, is the work of taking first-person evidence seriously without taking it on faith.
@@ -115,6 +115,7 @@ The discipline is a craft of restraint. The content side carries genuine weight;
 - [mine-ness](/concepts/mine-ness/) — Content-vs-process separability at the self-experience grain
 - [neurophenomenology](/concepts/neurophenomenology-and-contemplative-neuroscience/) — The mutual-constraint framework that pairs trained content access with third-person process access
 - [confabulation-void](/voids/confabulation-void/) — The void the process side falls into
+- [conscious-vs-unconscious-processing](/concepts/conscious-vs-unconscious-processing/) — What the processing that reports miss can do without awareness
 - [source-attribution-void](/voids/source-attribution-void/) — Why mental content lacks native origin tags
 - [evidential-status-discipline](/project/evidential-status-discipline/) — The five-tier framing this distinction calibrates first-person evidence into
 - [microphenomenological-interview-method](/topics/microphenomenological-interview-method/) — How elicitation protocols can extend content access into apparent process-territory

@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-02 03:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: process-content-distinction (2,921 to 2,944)
+- **Changes**: The unused reference to conscious-vs-unconscious-processing now has a Further Reading entry; chain-of-thought-as-verbal-protocol linked; years added for Gazzaniga, Schwitzgebel, Block and Carruthers; the overflow reading marked as contested and credited to Block.
+
 ## 2027-01-02 02:51 UTC - refine-draft
 - **Status**: Success
 - **Files**: research/symbol-grounding-problem-2026-01-30
