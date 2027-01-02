@@ -531,9 +531,9 @@
   commissioned_at: '2027-01-02T02:08:12.303535+00:00'
   prompt_summary: Hostile referee audit of closure-types-void
   target_filename: outer-review-2027-01-02-chatgpt-6-3-astra-extra-high.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2027-01-02T04:39:10.109865+00:00'
   failure_reason: null
   prompt_text: 'Act as a hostile pre-publication referee for a journal of philosophy
     of mind and epistemology and review one article: https://unfinishablemap.org/voids/closure-types-void/

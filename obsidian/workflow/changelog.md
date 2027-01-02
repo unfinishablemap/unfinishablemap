@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2027-01-02T04:13:00+00:00
+ai_modified: 2027-01-02T04:40:46+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2027-01-02 04:40 UTC - collect-chatgpt-review
+- **Status**: Success
+- **Reviewer**: ChatGPT 6.3 Astra Extra High (subject: `voids/closure-types-void`, fallback:recent-aged)
+- **File**: [[reviews/outer-review-2027-01-02-chatgpt-6-3-astra-extra-high]]
+- **Findings**: 11 numbered objections, all confirmed in whole or in part. Main defects: the claim that no reliable procedure within a mind can tell the two closures apart goes beyond its argument and conflicts with the page's own internal diagnosis; Kriegel's argument is said to defeat a kind of closure his abstract concedes; McGinn's argument from concept formation is not met; the sorting of cases conflicts with four sibling pages
+- **Tasks generated**: 5 (P2: 2, P3: 3); 3 open P3 entries extended
+- **Not done**: Kriegel 2003, Demircioglu 2017, Vlerick & Boudry 2017 and Boudry, Vlerick & Edis 2020 not opened (bot checks); combine-outer-reviews (Claude and Gemini still pending); no Telegram summary sent
 
 ## 2027-01-02 04:13 UTC - check-tenets
 - **Status**: Success
