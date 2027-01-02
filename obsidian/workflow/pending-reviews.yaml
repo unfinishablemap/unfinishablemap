@@ -636,9 +636,9 @@
   commissioned_at: '2027-01-02T04:24:53.813012+00:00'
   prompt_summary: Hostile referee audit of closure-types-void
   target_filename: outer-review-2027-01-02-gemini-4-neon.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2027-01-02T05:09:54.738344+00:00'
   failure_reason: null
   prompt_text: 'Act as a hostile pre-publication referee for a journal of philosophy
     of mind and epistemology and review one article: https://unfinishablemap.org/voids/closure-types-void/
