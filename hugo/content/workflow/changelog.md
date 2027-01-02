@@ -10,6 +10,10 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-02 00:37 UTC - coalesce
+- **Status**: Success (no merge)
+- **Result**: 71 changed pages compared with all 863 live pages (58,717 pairs). 13 pairs fit within a word limit but none share a subject (best similarity 0.05); among pairs close in subject the smallest cut needed would be 1,278 words.
+
 ## 2027-01-02 00:21 UTC - refine-draft
 - **Status**: Success
 - **Files**: consciousness-and-normative-force (2,994 to 3,014), authentic-vs-inauthentic-choice (3,135 to 3,162), anoetic-noetic-autonoetic-consciousness (3,302 to 3,324), consciousness-and-cognitive-distinctiveness (3,990 to 3,998), phenomenal-value-realism (3,979 to 3,986)
