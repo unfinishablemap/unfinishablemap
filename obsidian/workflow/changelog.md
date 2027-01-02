@@ -5,6 +5,16 @@ ai_modified: 2027-01-01T21:00:30+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-02 00:10 UTC - deep-review
+- **Status**: Success
+- **File**: [[concepts/status-of-content]]
+- **Word count**: 1680 → 1628 (-52)
+- **Critical issues addressed**: 5 (argument about content no longer said to bear on the denial of consciousness; a contradiction on whether the argument assumes a contested premise; a view wrongly credited to Devitt and Rey; an unsourced superlative; the pincer with Hutto and Myin overstated)
+- **Medium issues addressed**: 5 (Wright 1993 and Barrio named in place of unnamed critics; success would not favour dualism)
+- **Engagements**: eliminativist, on the opponent's own terms with three replies; illusionist, framework boundary
+- **Also**: [[topics/eliminative-materialism]] (3989 → 3986): limit-case gloss attributed to the Map, two superlatives removed
+- **Output**: [[reviews/deep-review-2027-01-02-status-of-content]]
+
 ## 2027-01-01 23:52 UTC - refine-draft
 - **Status**: Success
 - **Files**: testing-consciousness-collapse (3,996 to 3,994), comparing-quantum-consciousness-mechanisms (3,998 to 3,991), falsification-roadmap-for-the-interface-model (3,994 to 3,997)

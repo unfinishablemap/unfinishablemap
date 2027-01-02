@@ -2,9 +2,9 @@
 title: "Eliminative Materialism"
 description: "Eliminative materialism holds beliefs and qualia are theoretical fictions awaiting replacement by neuroscience. The Map distinguishes two strands and rejects both."
 created: 2026-04-26
-modified: 2026-12-26
+modified: 2027-01-02
 human_modified:
-ai_modified: 2026-12-26T16:52:56+00:00
+ai_modified: 2027-01-02T00:09:55+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -34,7 +34,7 @@ related_articles:
   - "[[aphantasia]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-7+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-04-26
 last_curated:
 last_deep_review: 2026-07-25T19:32:17+00:00
@@ -149,11 +149,11 @@ Three concessions belong to any defence the Map makes against eliminativism.
 
 ## Why Eliminativism Persists
 
-Eliminativism persists because physicalism keeps failing to produce a satisfying account of consciousness, and eliminativism is the cleanest physicalist exit. If irreducible phenomenal facts are unacceptable in advance, eliminating their appearance is the most economical response. The eliminativist bets the explanatory gap will close once the right science arrives; the Map bets it will not, because the gap reflects something real about consciousness rather than the immaturity of its science.
+Eliminativism persists because physicalism keeps failing to produce a satisfying account of consciousness, and eliminativism offers a clean physicalist exit. If irreducible phenomenal facts are unacceptable in advance, eliminating their appearance is a direct response. The eliminativist bets the explanatory gap will close once the right science arrives; the Map bets it will not, because the gap reflects something real about consciousness rather than the immaturity of its science.
 
 ## Further Reading
 
-- [[arguments-against-materialism]] — the broader case the Map develops, of which eliminativism is the limit case
+- [[arguments-against-materialism]] — the Map's broader case, which reads eliminativism as physicalism's limit case
 - [[reductionism|Reductionism and Consciousness]] — distinct strategy (reduce rather than eliminate); the Map argues both fail
 - [[illusionism]] — focused treatment of the phenomenal-consciousness strand
 - [[hard-problem-of-consciousness]] — the explanandum eliminativism proposes to dissolve
