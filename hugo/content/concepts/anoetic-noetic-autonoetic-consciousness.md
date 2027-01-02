@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-15
-ai_modified: 2026-12-31 17:21:56+00:00
+ai_modified: 2027-01-02 00:21:53+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 coalesced_from:
@@ -21,7 +21,7 @@ concepts:
 - '[[temporal-consciousness]]'
 - '[[self-and-self-consciousness]]'
 created: 2026-02-15
-date: &id001 2026-12-31
+date: &id001 2027-01-02
 description: 'Tulving''s tripartite hierarchy classifies consciousness by self-awareness
   depth: anoetic (procedural), noetic (knowing), autonoetic (self-knowing). The qualitative
   transitions and the constitutive role of autonoetic phenomenology resist reductive
@@ -30,7 +30,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-17 12:11:17+00:00
-lastmod: 2026-12-31 17:21:56+00:00
+lastmod: 2027-01-02 00:21:53+00:00
 modified: *id001
 related_articles:
 - '[[personal-identity]]'
@@ -132,7 +132,7 @@ Whether any non-human animals achieve genuine autonoetic consciousness remains d
 
 **[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Klein's argument that autonoetic consciousness is the "causally determinative factor" in future self-projection is consistent with the Map's commitment to [mental causation](/concepts/mental-causation-and-downward-causation/). The hierarchy shows consciousness becoming increasingly *active* at higher levels—from anoetic receptivity through noetic recognition to autonoetic temporal projection—consistent with increasing causal efficacy.
 
-**[No Many Worlds](/tenets/#no-many-worlds)**: Autonoetic consciousness presupposes a determinate personal history and a singular future self. Klein and Nichols (2012) tie the *sense* of personal identity directly to autonoetic ownership—the felt mineness of a remembered episode, not merely its content, is what grounds the subject's identification with their past self. Many-worlds fragmentation—where every quantum event spawns branching versions of the subject—undermines the indexical "I" that this ownership requires. If every plan is executed by countless branching copies, the felt urgency of deliberation loses its rational basis.
+**[No Many Worlds](/tenets/#no-many-worlds)**: Autonoetic consciousness presents a determinate personal history and a single future self. Klein and Nichols (2012) tie the *sense* of personal identity directly to autonoetic ownership—the felt mineness of a remembered episode, not merely its content, is what grounds the subject's identification with their past self. Branching would leave much of this intact: each successor remembers one past as its own, and within its branch deliberates and carries out one plan. What branching cannot supply is a single future self and the global exclusion of the plans not carried out. The Map adopts these as a [posit](/tenets/background-commitments/) rather than deriving them from autonoetic experience.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: The "simpler" explanation—that all three levels are just different complexities of information processing—fails to account for the qualitative character each introduces. Semanticisation suggests that a propositional core can outlast the reliving that once came with it, which a physicalist can also grant. While that felt character remains unexplained, parsimony cannot decide for or against either view.
 

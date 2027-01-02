@@ -2,9 +2,9 @@
 title: "Phenomenology of Authentic vs. Inauthentic Choice"
 description: "Authentic choice feels like genuine self-expression; inauthentic choice follows external scripts. The Map proposes, speculatively, that only authentic choice engages consciousness's selection function."
 created: 2026-01-30
-modified: 2026-12-26
+modified: 2027-01-02
 human_modified: null
-ai_modified: 2026-12-26T01:36:51+00:00
+ai_modified: 2027-01-02T00:21:53+00:00
 draft: false
 topics:
   - "[[free-will]]"
@@ -24,7 +24,7 @@ related_articles:
   - "[[phenomenology-of-moral-life]]"
 ai_contribution: 100
 author: null
-ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2
+ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-01-30
 last_curated: null
 last_deep_review: 2026-08-20T18:52:01+00:00
@@ -197,7 +197,7 @@ The authentic-inauthentic distinction aligns with the Map's framework at several
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: The quantum selection mechanism requires time and engagement. Authentic choice's deliberative character—the "gathering oneself" before decision—may correspond to the interval where consciousness interfaces with neural superpositions. Quick, scripted responses may not allow this interface.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: The existentialist weight of authentic choice presupposes that alternatives are genuine but only one becomes actual. The anguish Sartre describes—the dizzying awareness that nothing determines the choice but oneself—presupposes that choice genuinely selects. On the Map's reading, which Everettians contest, many-worlds makes every alternative equally real, dissolving the weight authentic choice carries.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: The existentialist weight of authentic choice presupposes that alternatives are genuine but only one becomes actual. The anguish Sartre describes—the dizzying awareness that nothing determines the choice but oneself—presupposes that choice genuinely selects. Much of this survives branching: within each branch the agent chooses one option, owns it and lives with it. What branching cannot supply is the global exclusion of the unchosen options, which the Map adopts as a [[tenets/background-commitments|posit]] rather than derives from the experience of anguish.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: The authentic-inauthentic distinction might seem eliminable: just call everything "behaviour" and drop the phenomenological elaboration. But this parsimony obscures the data. The experiential difference between "I chose this" and "I did what one does" is phenomenally vivid. A framework that takes this difference seriously—even at some ontological cost—explains what elimination merely dismisses.
 

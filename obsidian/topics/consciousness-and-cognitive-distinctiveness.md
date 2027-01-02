@@ -2,9 +2,9 @@
 title: "Consciousness and Cognitive Distinctiveness"
 description: "The ape–human cognitive gap admits three rival readings. The Map defends phenomenal causation, concedes the comparative data cannot decide, and proposes a test."
 created: 2026-01-29
-modified: 2026-12-30
+modified: 2027-01-02
 human_modified:
-ai_modified: 2026-12-30T16:51:58+00:00
+ai_modified: 2027-01-02T00:21:53+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -185,7 +185,7 @@ The consciousness-intelligence-creativity thesis would weaken if:
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Selection at quantum indeterminacies is the minimal form the Map proposes, with [[post-decoherence-selection|post-decoherence selection]] ranked above Stapp's Zeno mechanism. Whether neural tissue can host such effects is the empirical question that [[topics/quantum-biology-and-neural-consciousness|quantum biology and neural consciousness]] surveys; the threshold argument here is consistent with the post-decoherence-selection reading developed there, which does not require sustained coherence at neural timescales. Selection would need little bandwidth: measured [[consciousness-bandwidth-architecture|behavioural throughput]] is ~10 bits/second.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: Genuine creativity presupposes that some possibilities actualise while others remain merely possible. Many-worlds eliminates this distinction. The phenomenology of creative choice—the felt stakes, the relief or regret after selection—presupposes that possibilities were genuinely narrowed.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: Creativity, on the Map's reading, makes some possibilities actual while others remain merely possible. Within an Everettian branch a creator still settles on one option and feels the relief or regret. That the others occur nowhere is a [[tenets/background-commitments|posit]] the Map adopts.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Epiphenomenalism seems simpler—consciousness does nothing, behaviour is fully physical—but this apparent simplicity creates puzzles the threshold and creativity evidence sharpens rather than resolves: the accompaniment reading survives that evidence intact, [as audited above](#what-the-comparative-pattern-can-and-cannot-establish). What the tenet blocks is the further step of treating the leaner ontology as thereby the likelier one. Treating the human-ape creative difference as merely quantitative still mistakes a qualitative distinction.
 

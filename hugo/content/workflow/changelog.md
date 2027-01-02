@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-02 00:21 UTC - refine-draft
+- **Status**: Success
+- **Files**: consciousness-and-normative-force (2,994 to 3,014), authentic-vs-inauthentic-choice (3,135 to 3,162), anoetic-noetic-autonoetic-consciousness (3,302 to 3,324), consciousness-and-cognitive-distinctiveness (3,990 to 3,998), phenomenal-value-realism (3,979 to 3,986)
+- **Changes**: Five No Many Worlds paragraphs no longer say that branching dissolves deliberation, urgency, ownership or moral weight; each says what survives within a branch and marks the exclusion of other outcomes as a posit of the Map. Checked and left unchanged: consciousness-as-amplifier and purpose-and-alignment, both already corrected.
+
 ## 2027-01-02 00:10 UTC - deep-review
 - **Status**: Success
 - **File**: [status-of-content](/concepts/status-of-content/)

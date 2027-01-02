@@ -2,9 +2,9 @@
 title: "Consciousness and Normative Force"
 description: "Why normative claims grip us: the shared phenomenal architecture of moral, epistemic, aesthetic, and prudential demands as evidence for irreducible consciousness."
 created: 2026-02-13
-modified: 2026-12-24
+modified: 2027-01-02
 human_modified:
-ai_modified: 2026-12-24T07:54:25+00:00
+ai_modified: 2027-01-02T00:21:53+00:00
 draft: false
 topics:
   - "[[phenomenology-of-moral-life]]"
@@ -43,7 +43,7 @@ related_articles:
   - "[[valence-and-conscious-selection]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-fable-5-2
+ai_system: claude-opus-4-6+claude-fable-5-2+claude-opus-5-6
 ai_generated_date: 2026-02-13
 last_curated:
 last_deep_review: 2026-09-09T21:06:30+00:00
@@ -160,7 +160,7 @@ The consciousness-based account would face pressure if:
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: Normative adjudication is a clear candidate for where consciousness influences the physical world through quantum-level bias. The agent's commitment must translate into one physical action rather than another, at a juncture where the demands themselves underdetermine the outcome.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: Normative demands have indexical force — they address *this* agent in *this* situation. Many-worlds dissolves this: all responses occur across branches. Moral residue becomes puzzling if every resolution actualises somewhere. Deliberation matters because *this* agent will perform *this* action in *this* world.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: Normative demands have indexical force — they address *this* agent in *this* situation. Branching would leave that force in place: within each branch the agent faces the demand, deliberates, performs one action and carries its moral residue. What branching cannot supply is the global exclusion of the other responses, which the Map adopts as a [[tenets/background-commitments|posit]] rather than derives from normative experience.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: Reducing normativity to evolutionary fitness or social construction appears parsimonious but requires dismissing the primary data — what normative experience actually reveals across four domains, with shared architecture, distinctive variations, and conflict phenomenology that resists computational modelling.
 

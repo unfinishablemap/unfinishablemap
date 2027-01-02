@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-04-12
-ai_modified: 2026-12-30 16:51:58+00:00
+ai_modified: 2027-01-02 00:21:53+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
@@ -34,7 +34,7 @@ concepts:
 - '[[mental-imagery]]'
 - '[[philosophical-zombies]]'
 created: 2026-01-29
-date: &id001 2026-12-30
+date: &id001 2027-01-02
 description: The ape–human cognitive gap admits three rival readings. The Map defends
   phenomenal causation, concedes the comparative data cannot decide, and proposes
   a test.
@@ -42,7 +42,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-10 17:08:54+00:00
-lastmod: 2026-12-30 16:51:58+00:00
+lastmod: 2027-01-02 00:21:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -189,7 +189,7 @@ The consciousness-intelligence-creativity thesis would weaken if:
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Selection at quantum indeterminacies is the minimal form the Map proposes, with [post-decoherence selection](/concepts/post-decoherence-selection/) ranked above Stapp's Zeno mechanism. Whether neural tissue can host such effects is the empirical question that [quantum biology and neural consciousness](/topics/quantum-biology-and-neural-consciousness/) surveys; the threshold argument here is consistent with the post-decoherence-selection reading developed there, which does not require sustained coherence at neural timescales. Selection would need little bandwidth: measured [behavioural throughput](/concepts/consciousness-bandwidth-architecture/) is ~10 bits/second.
 
-**[No Many Worlds](/tenets/#no-many-worlds)**: Genuine creativity presupposes that some possibilities actualise while others remain merely possible. Many-worlds eliminates this distinction. The phenomenology of creative choice—the felt stakes, the relief or regret after selection—presupposes that possibilities were genuinely narrowed.
+**[No Many Worlds](/tenets/#no-many-worlds)**: Creativity, on the Map's reading, makes some possibilities actual while others remain merely possible. Within an Everettian branch a creator still settles on one option and feels the relief or regret. That the others occur nowhere is a [posit](/tenets/background-commitments/) the Map adopts.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: Epiphenomenalism seems simpler—consciousness does nothing, behaviour is fully physical—but this apparent simplicity creates puzzles the threshold and creativity evidence sharpens rather than resolves: the accompaniment reading survives that evidence intact, [as audited above](#what-the-comparative-pattern-can-and-cannot-establish). What the tenet blocks is the further step of treating the leaner ontology as thereby the likelier one. Treating the human-ape creative difference as merely quantitative still mistakes a qualitative distinction.
 

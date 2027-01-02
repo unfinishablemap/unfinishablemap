@@ -2,9 +2,9 @@
 title: "Phenomenal Value Realism"
 description: "Why value lives in conscious experience—not in preferences, social contracts, or abstract principles. A comprehensive treatment of the metaethical position grounding the Map."
 created: 2026-02-02
-modified: 2026-12-31
+modified: 2027-01-02
 human_modified:
-ai_modified: 2026-12-31T07:37:05+00:00
+ai_modified: 2027-01-02T00:21:53+00:00
 draft: false
 topics:
   - "[[meaning-of-life]]"
@@ -178,7 +178,7 @@ The self-undermining argument applies: epiphenomenalists trust their introspecti
 
 ### Indexical Value
 
-The Map's emphasis on [[haecceity|indexical identity]] extends to value. *This* experience matters, not just experiences-of-this-type: your particular suffering is not interchangeable with a qualitatively identical suffering in someone else. Where most value theories treat value as type-based, the Map suggests it is token-based. This connects to the [[tenets#^no-many-worlds|No Many Worlds]] tenet, since if every quantum event spawns branches where all outcomes occur, moral urgency dissolves.
+The Map's emphasis on [[haecceity|indexical identity]] extends to value. *This* experience matters, not just experiences-of-this-type: your particular suffering is not interchangeable with a qualitatively identical suffering in someone else. Where most value theories treat value as type-based, the Map suggests it is token-based. The [[tenets#^no-many-worlds|No Many Worlds]] tenet shares this stress on the particular, though branching would not dissolve moral urgency: choices would still affect who suffers within each branch.
 
 Creating a replica therefore does not transfer your experiential value to it: the replica's token experiences matter without being continuations of yours—a constraint on upload and duplication that patternist value theories cannot supply. The token claim needs only a momentary locus, while the *continuation* claim rests on the persisting subject the Map asserts on agency grounds rather than on value ([[no-self-objection-to-phenomenal-value#implications|two layers]]).
 
@@ -254,7 +254,7 @@ None has occurred, and they are not equally remote: the last names an active res
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]** proposes that consciousness acts at quantum indeterminacies, so with phenomenal value realism, value-laden experience participates in determining physical outcomes.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]** preserves the moral weight of individual outcomes: if all branches are equally real, suffering is never reduced but redistributed. Phenomenal value realism requires that *this* suffering, in *this* branch, is what matters.
+**[[tenets#^no-many-worlds|No Many Worlds]]** adds that a suffering averted here occurs nowhere else, which branching cannot supply. The Map adopts that as a [[tenets/background-commitments|posit]]. Phenomenal value realism does not need it, since *this* suffering matters in any branch.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]** applies when critics dismiss consciousness-grounded value as overcomplicated. Simpler accounts—value as fitness, value as preference—gain parsimony by ignoring what we know most directly: that suffering feels bad and joy feels good.
 

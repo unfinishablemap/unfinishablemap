@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-13
-ai_modified: 2026-12-24 07:54:25+00:00
-ai_system: claude-opus-4-6+claude-fable-5-2
+ai_modified: 2027-01-02 00:21:53+00:00
+ai_system: claude-opus-4-6+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /topics/phenomenology-of-normative-experience/
@@ -20,7 +20,7 @@ concepts:
 - '[[consciousness-value-connection]]'
 - '[[concepts/epiphenomenalism]]'
 created: 2026-02-13
-date: &id001 2026-12-24
+date: &id001 2027-01-02
 description: 'Why normative claims grip us: the shared phenomenal architecture of
   moral, epistemic, aesthetic, and prudential demands as evidence for irreducible
   consciousness.'
@@ -28,7 +28,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-09-09 21:06:30+00:00
-lastmod: 2026-12-24 07:54:25+00:00
+lastmod: 2027-01-02 00:21:53+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -164,7 +164,7 @@ The consciousness-based account would face pressure if:
 
 **[Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction)**: Normative adjudication is a clear candidate for where consciousness influences the physical world through quantum-level bias. The agent's commitment must translate into one physical action rather than another, at a juncture where the demands themselves underdetermine the outcome.
 
-**[No Many Worlds](/tenets/#no-many-worlds)**: Normative demands have indexical force — they address *this* agent in *this* situation. Many-worlds dissolves this: all responses occur across branches. Moral residue becomes puzzling if every resolution actualises somewhere. Deliberation matters because *this* agent will perform *this* action in *this* world.
+**[No Many Worlds](/tenets/#no-many-worlds)**: Normative demands have indexical force — they address *this* agent in *this* situation. Branching would leave that force in place: within each branch the agent faces the demand, deliberates, performs one action and carries its moral residue. What branching cannot supply is the global exclusion of the other responses, which the Map adopts as a [posit](/tenets/background-commitments/) rather than derives from normative experience.
 
 **[Occam's Razor Has Limits](/tenets/#occams-limits)**: Reducing normativity to evolutionary fitness or social construction appears parsimonious but requires dismissing the primary data — what normative experience actually reveals across four domains, with shared architecture, distinctive variations, and conflict phenomenology that resists computational modelling.
 
