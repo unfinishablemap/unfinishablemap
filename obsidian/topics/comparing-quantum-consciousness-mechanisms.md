@@ -2,9 +2,9 @@
 title: "Comparing Quantum Consciousness Mechanisms"
 description: "Head-to-head evaluation of Orch OR, Stapp's Zeno model, Fisher's nuclear spins, and spontaneous collapse hybrids against empirical, philosophical, and tenet criteria."
 created: 2026-02-09
-modified: 2027-01-01
+modified: 2027-01-02
 human_modified:
-ai_modified: 2027-01-01T23:52:00+00:00
+ai_modified: 2027-01-02T06:36:48+00:00
 last_deep_review: 2026-07-19T03:28:47+00:00
 draft: false
 topics:
@@ -160,7 +160,7 @@ The ordering follows from the [[#the-post-decoherence-gap|post-decoherence gap]]
 
 2. **Stapp's quantum Zeno model** and **CSL-IIT hybrids** (co-preferred fallbacks). CSL-IIT satisfies four outright (MQI only on its fallback reading, P-Q2); Stapp's model four. Neither claims to need sustained coherence, though Georgiev (2015) calls Stapp's projection in the decoherence basis redundant. They rank just below the post-decoherence framing because each carries an additional debt the bare post-decoherence move avoids: Stapp's literal-Zeno reading owes the Tenet 3 qualification and attention-rate-dependent signatures not yet exhibited brain-internally, and CSL-IIT's consciousness-modulation component is currently untestable.
 
-3. **Orch OR** (live but dispreferred). Penrose-Hameroff's gravitational collapse in microtubules is the most empirically active proposal — growing anaesthetic and superradiance evidence — but it sits uneasily with [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] and stakes everything on the contested decoherence-timescale dispute. It is dispreferred not because it is refuted but because it pays the highest tenet-fit cost; should its microtubule-coherence evidence consolidate, the ordering would update.
+3. **Orch OR** (live but dispreferred). Penrose-Hameroff's gravitational collapse in microtubules is the most empirically active proposal — growing anaesthetic and superradiance evidence — but it sits uneasily with [[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]] and stakes everything on the contested decoherence-timescale dispute. It is dispreferred, though not refuted, chiefly on the biophysical record about coherence; should its microtubule-coherence evidence consolidate, the ordering would update.
 
 4. **Fisher's nuclear-spin hypothesis** (peripheral). Strong on decoherence resistance and falsifiability, but its minutes-to-hours timescale and undeveloped connection to dualism leave it explaining the wrong grain of experience for the Map's purposes.
 

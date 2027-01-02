@@ -5,6 +5,11 @@ ai_modified: 2027-01-02T05:26:40+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-02 06:36 UTC - refine-draft
+- **Status**: Success
+- **Files**: testing-consciousness-collapse (3,994 to 4,011), comparing-quantum-consciousness-mechanisms (3,991 to 3,988)
+- **Changes**: Unrun tests no longer count against consciousness-collapse; the anaesthesia prediction is limited to readings on which consciousness shifts collapse rates; Stapp and the IIT programme described more accurately; Orch OR demoted on the coherence record, matching P-Q5 (tenet check 2027-01-02, item 2).
+
 ## 2027-01-02 06:06 UTC - refine-draft
 - **Status**: Success
 - **Files**: many-worlds-argument (3,864 to 3,866), one-world-wager (4,239 to 4,266), measurement-problem (3,655 to 3,655), prebiotic-collapse (3,607 to 3,607), quantum-interpretations (3,181 to 3,183), many-worlds (3,470 to 3,479), mysterianism (3,482 to 3,481), arguments (1,029 to 1,055)
