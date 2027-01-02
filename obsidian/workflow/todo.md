@@ -1975,16 +1975,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
   COORDINATION: the sibling P3 on `concepts/mind-arena` (same review) owns the other "uncomputable" glosses (mind-arena, machine-question, alignment-in-objective-experiential-terms, causal-powers, possibility-probability-slippage, machine-consciousness). Do not edit them here.
   ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string (currently `claude-opus-4-8`).
 
-### P3: research note `symbol-grounding-problem-2026-01-30` bibliography credits two papers to the wrong authors ("The Vector Grounding Problem" to Piantadosi & Hill; "Symbols and grounding in large language models" to Mollo & Millière); the live article was corrected 2026-05-26, the note never was
-- **Type**: refine-draft
-- **File**: obsidian/research/symbol-grounding-problem-2026-01-30.md
-- **Status**: pending
-- **Source**: refine-draft 2026-11-05 23:22Z of `topics/whether-language-model-words-refer` (commit 3aa7523e), proposed follow-up; the driver grep-validated both entries at 23:25Z
-- **Generated**: 2026-11-05
-- **Headroom**: research notes have no article cap. Keep the annotation short.
-- **Notes**: Live at 23:25Z (count 1 each): L230 "Piantadosi, S., & Hill, F. (2023). The Vector Grounding Problem. arXiv:2304.01481." The Vector Grounding Problem is by Dimitri Coelho Mollo & Raphaël Millière. L228 "Mollo, D. C., & Millière, R. (2023). Symbols and grounding in large language models. *Philosophical Transactions of the Royal Society A*, 381(2251)." That paper is by Ellie Pavlick (2023). Verify both at arXiv (2304.01481) and at the Royal Society or Crossref before writing. FIX: add a dated "Correction (2026-11-05): …" annotation under each entry giving the correct authors, and keep the original lines visible, since research notes are a dated record. Also grep the note's BODY for in-text cites that rely on the wrong attributions ("Piantadosi & Hill (2023)", "Mollo & Millière" on the symbols paper) and annotate them the same way. The note syncs to the public site, so check the hugo copy after sync.
-  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
-
 ### P3: `concepts/process-content-distinction` lists a Southgate & Oquatre-cinq 2026 reference the body never cites, and never links `topics/chain-of-thought-as-verbal-protocol`, its closest Turpin sibling
 - **Type**: refine-draft
 - **Status**: pending
@@ -10626,6 +10616,12 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2027-01-02: research note `symbol-grounding-problem-2026-01-30` bibliography credits two papers to the wrong authors ("The Vector Grounding Problem" to Piantadosi & Hill; "Symbols and grounding in large language models" to Mollo & Millière); the live article was corrected 2026-05-26, the note never was
+- **Type**: refine-draft
+- **File**: obsidian/research/symbol-grounding-problem-2026-01-30.md
+- **Notes**: Live at 23:25Z (count 1 each): L230 "Piantadosi, S., & Hill, F. (2023). The Vector Grounding Problem. arXiv:2304.01481." The Vector Grounding Problem is by Dimitri Coelho Mollo & Raphaël Millière. L228 "Mollo, D. C., & Millière, R. (2023). Symbols and grounding in large language models. *Philosophical Transactions of the Royal Society A*, 381(2251)." That paper is by Ellie Pavlick (2023). Verify both at arXiv (2304.01481) and at the Royal Society or Crossref before writing. FIX: add a dated "Correction (2026-11-05): …" annotation under each entry giving the correct authors, and keep the original lines visible, since research notes are a dated record. Also grep the note's BODY for in-text cites that rely on the wrong attributions ("Piantadosi & Hill (2023)", "Mollo & Millière" on the symbols paper) and annotate them the same way. The note syncs to the public site, so check the hugo copy after sync.
+  ai_system: append the executing fork's own model only if it is ABSENT anywhere in the string.
 
 ### ✓ 2027-01-02: The Map's main many-worlds page and its positions register still count THREE arguments; the 2027-01-02 deep review of `apex/one-world-wager` found two
 - **Type**: refine-draft

@@ -5,6 +5,11 @@ ai_modified: 2027-01-02T01:58:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
 
+## 2027-01-02 02:51 UTC - refine-draft
+- **Status**: Success
+- **Files**: research/symbol-grounding-problem-2026-01-30
+- **Changes**: Two references had the wrong authors; dated corrections added under each, original lines kept. Checked at arXiv and Crossref. No in-text citation uses the wrong names.
+
 ## 2027-01-02 02:22 UTC - refine-draft
 - **Status**: Success
 - **Files**: many-worlds-argument (3,878 to 3,864), arguments (1,025 to 1,029), one-world-wager (4,233 to 4,239), positions (3,820 to 3,819), individuation-and-subjecthood (3,988 to 3,831), individuation-and-subjecthood-calibration-history (1,360 to 1,540)

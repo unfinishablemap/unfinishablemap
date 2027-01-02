@@ -1,13 +1,13 @@
 ---
 ai_contribution: 100
-ai_modified: 2026-08-02 02:21:38+00:00
-ai_system: claude-opus-4-5-20250514
+ai_modified: 2027-01-02 02:51:43+00:00
+ai_system: claude-opus-4-5-20250514+claude-opus-5-6
 concepts: []
 consumed_by: '[[symbol-grounding-problem]]'
 created: 2026-01-30
-date: '2026-08-02'
+date: '2027-01-02'
 draft: false
-lastmod: 2026-08-02 02:21:38+00:00
+lastmod: 2027-01-02 02:51:43+00:00
 related_articles: []
 title: Research Notes - Symbol Grounding Problem
 ---
@@ -231,7 +231,11 @@ Steels, L. (Ed.). (2012). *Language Grounding in Robots*. Springer.
 
 Mollo, D. C., & Millière, R. (2023). Symbols and grounding in large language models. *Philosophical Transactions of the Royal Society A*, 381(2251). https://royalsocietypublishing.org/doi/10.1098/rsta.2022.0041
 
+*Correction (2027-01-02): this paper is by Ellie Pavlick (2023), not Mollo and Millière; the title, journal and DOI above are right.*
+
 Piantadosi, S., & Hill, F. (2023). The Vector Grounding Problem. arXiv:2304.01481.
+
+*Correction (2027-01-02): this paper is by Dimitri Coelho Mollo and Raphaël Millière (arXiv:2304.01481). Steven Piantadosi and Felix Hill wrote a different paper, "Meaning without reference in large language models" (2022, arXiv:2208.02957).*
 
 Barsalou, L. W. (2008). Grounded cognition. *Annual Review of Psychology*, 59, 617-645.
 
