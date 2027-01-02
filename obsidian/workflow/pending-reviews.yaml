@@ -583,9 +583,9 @@
   commissioned_at: '2027-01-02T03:08:04.668048+00:00'
   prompt_summary: Hostile referee audit of closure-types-void
   target_filename: outer-review-2027-01-02-claude-fable-5-2.md
-  status: pending
+  status: collected
   collect_attempts: 0
-  last_attempt_at: null
+  last_attempt_at: '2027-01-02T04:53:50.782598+00:00'
   failure_reason: null
   prompt_text: 'Act as a hostile pre-publication referee for a journal of philosophy
     of mind and epistemology and review one article: https://unfinishablemap.org/voids/closure-types-void/

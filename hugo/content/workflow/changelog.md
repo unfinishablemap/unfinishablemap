@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2027-01-02 04:40:46+00:00
+ai_modified: 2027-01-02 04:55:09+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2027-01-02'
-lastmod: 2027-01-02 04:40:46+00:00
+lastmod: 2027-01-02 04:55:09+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2027-01-02 04:55 UTC - collect-claude-review
+- **Status**: Success
+- **Reviewer**: Claude Fable 5.2 (subject: `voids/closure-types-void`, same as ChatGPT)
+- **File**: [outer-review-2027-01-02-claude-fable-5-2](/reviews/outer-review-2027-01-02-claude-fable-5-2/)
+- **Findings**: The reviewer could not open the article and tested the commissioning brief's description of it; it did read `concepts/mysterianism`. Its points on the article mostly repeat ChatGPT's. New and confirmed: mysterianism says closure is "invisible from the inside", against McGinn 1989 p. 352, and leaves "in principle" out of psychological closure
+- **Tasks generated**: 1 (P3); 7 open entries extended (P2: 2, P3: 5)
+- **Not done**: Kriegel 2003, Demircioglu 2017, Vlerick & Boudry 2017 and Boudry, Vlerick & Edis 2020 not opened; combine-outer-reviews (Gemini still pending); no Telegram summary sent
 
 ## 2027-01-02 04:40 UTC - collect-chatgpt-review
 - **Status**: Success
