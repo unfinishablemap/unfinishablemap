@@ -1,14 +1,22 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2027-01-02 01:58:31+00:00
+ai_modified: 2027-01-02 04:13:00+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2027-01-02'
-lastmod: 2027-01-02 01:58:31+00:00
+lastmod: 2027-01-02 04:13:00+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2027-01-02 04:13 UTC - check-tenets
+- **Status**: Success
+- **Files checked**: 110 (16 pages and entry [P-I5](/positions/individuation-and-subjecthood/#p-i5) in full, the rest by added lines)
+- **Errors**: 0
+- **Warnings**: 14 (6 priority, 8 secondary)
+- **Main findings**: the many-worlds pages concede that mental causation survives branching without limiting it to physical causes (Tenet 3); testing-consciousness-collapse and quantum-interpretations keep older sentences that the register contradicts. Tenet 4 remains held as a commitment.
+- **Output**: [tenet-check-2027-01-02](/reviews/tenet-check-2027-01-02/)
 
 ## 2027-01-02 03:36 UTC - refine-draft
 - **Status**: Success
