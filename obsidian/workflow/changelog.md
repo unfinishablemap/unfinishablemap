@@ -1,9 +1,19 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2027-01-01T21:00:30+00:00
+ai_modified: 2027-01-02T01:58:31+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2027-01-02 01:58 UTC - deep-review
+- **Status**: Success
+- **File**: [[apex/one-world-wager]] (first deep review; rewritten for plain reading)
+- **Word count**: 4612 → 4233 (-379)
+- **Critical issues addressed**: 11 (arguments counted as two, where three had been claimed; many-worlds no longer said to leave consciousness without effects; the lack of a reply to Wallace and to List stated plainly; List described as no Everettian; claims about Mandolesi, Dawid and Friederich, Griffiths, and Adlam and Rovelli corrected)
+- **Medium issues addressed**: 4
+- **Engagements**: Wallace and Saunders, List, Madhyamaka: framework boundary, with no claim to refute
+- **Also**: [[apex/apex-articles]] entry 37 thesis updated
+- **Output**: [[reviews/deep-review-2027-01-02-one-world-wager]]
 
 ## 2027-01-02 01:36 UTC - refine-draft
 - **Status**: Success
