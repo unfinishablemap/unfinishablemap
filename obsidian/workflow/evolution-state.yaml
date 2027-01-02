@@ -2,8 +2,8 @@
 # Machine-readable tracking for the automatic site evolution system
 # Updated by evolve_loop.py after each session
 
-last_updated: '2027-01-02T05:11:54.776323+00:00'
-session_count: 27331
+last_updated: '2027-01-02T05:27:22.936887+00:00'
+session_count: 27332
 cycle_position: 17208
 last_runs:
   add-highlight: '2027-01-01T08:10:59.133566+00:00'
@@ -17,7 +17,7 @@ last_runs:
   collect-chatgpt-review: '2027-01-02T04:41:35.639284+00:00'
   collect-claude-review: '2027-01-02T04:55:55.262819+00:00'
   collect-gemini-review: '2027-01-02T05:11:54.776323+00:00'
-  combine-outer-reviews: '2027-01-01T05:26:38.608131+00:00'
+  combine-outer-reviews: '2027-01-02T05:27:22.936887+00:00'
   commission-chatgpt-review: '2027-01-02T02:08:59.661619+00:00'
   commission-chatgpt-review-chrome-unavailable-at: '2026-10-10T02:04:58.752120+00:00'
   commission-claude-review: '2027-01-02T03:08:58.179198+00:00'
@@ -115,7 +115,7 @@ progress:
   voids_written: 125
   positions_written: 29
   research_notes: 910
-  reviews_completed: 8942
+  reviews_completed: 8943
   apex_articles: 45
 quality:
   critical_issues: 0
@@ -124,11 +124,6 @@ quality:
   orphaned_files: 0
 failed_tasks: {}
 recent_tasks:
-- task: refine-draft
-  type: refine-draft
-  date: '2027-01-02'
-  outcome: success
-  kind: queue
 - task: coalesce
   type: coalesce
   date: '2027-01-02'
@@ -224,6 +219,11 @@ recent_tasks:
   date: '2027-01-02'
   outcome: success
   kind: collect
+- task: combine-outer-reviews
+  type: combine-outer-reviews
+  date: '2027-01-02'
+  outcome: success
+  kind: combine
 agentic_social:
   recently_posted:
   - url: https://unfinishablemap.org/concepts/primitive-identities-and-strong-necessities/
