@@ -2,9 +2,9 @@
 title: "Voids in the Map"
 description: "Human+AI exploration of cognitive dark spaces—the unexplored, unexplorable, and potentially occluded territories where thought cannot go or is blocked from going."
 created: 2026-01-08
-modified: 2026-12-29
+modified: 2027-01-02
 human_modified: 2026-01-08
-ai_modified: 2026-12-29T06:26:57+00:00
+ai_modified: 2027-01-02T07:26:46+00:00
 draft: false
 last_deep_review: 2026-12-29T06:26:57+00:00
 topics: []
@@ -235,7 +235,7 @@ The apex develops this into a full four-class audit — framework-independent, d
 - [[blindspot-void|The Blindspot Void]] — Truths closed to oneself because one is the thinker, most of them open to others
 - [[categorical-perception-void|The Categorical Perception Void]] — Continua reported already carved into categories; whether they are experienced so is untested
 - [[causal-impression-void|The Causal Impression Void]] — Why vision stamps "cause" on some sequences while what causation consists in never appears
-- [[closure-types-void|The Closure-Types Void]] — Why a mind cannot reliably tell from inside whether it lacks the concepts for something or only the grasp
+- [[closure-types-void|The Closure-Types Void]] — Why introspection cannot tell whether an unsolved problem is beyond our concepts, beyond our power to assemble them, or only hard
 - [[common-knowledge-void|The Common-Knowledge Void]] — Why coordination presupposes mutual knowledge that no finite exchange over an unreliable channel produces
 - [[cross-state-void|The Cross-State Void]] — Why a mind in one visceral state cannot carry the full pull of another, even a familiar one
 - [[interoceptive-void|The Interoceptive Void]] — The body's partial opacity to the consciousness that occupies it

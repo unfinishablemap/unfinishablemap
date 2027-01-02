@@ -1,14 +1,20 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2027-01-02 06:57:19+00:00
+ai_modified: 2027-01-02 07:26:57+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 concepts: []
 date: '2027-01-02'
-lastmod: 2027-01-02 06:57:19+00:00
+lastmod: 2027-01-02 07:26:57+00:00
 related_articles: []
 title: Changelog
 ---
+
+## 2027-01-02 07:26 UTC - refine-draft
+- **Status**: Success
+- **Files**: closure-types-void (2,224 to 2,891), voids (index line), phenomenology-of-cognitive-limit-types (one quotation)
+- **Changes**: Coordinated rewrite of [closure-types-void](/voids/closure-types-void/) after the 2027-01-02 outer reviews. The Map's own sense is now "assembly closure", separate from Vlerick and Boudry's psychological closure. Kriegel's argument is no longer said to defeat psychological closure; McGinn's argument from concept formation is stated. The thesis is narrowed: for an unsolved problem introspection alone cannot tell which limit is at work, and present evidence leaves it open. Binding moved to unsorted; self-opacity dropped. Boudry, Vlerick and Edis 2020 read in the authors' manuscript and cited; Locke, Comte and du Bois-Reymond added as the record of declared limits. Kriegel 2003 and Demircioglu 2017 still read only in abstract.
+- **Reasoning modes (editor record)**: Kriegel: Mode One, the abstract concedes the case the page had him defeat; Vlerick and Boudry: Mode One, McGinn's concept-formation argument is not an appeal to bafflement; no opponent refuted from a tenet.
 
 ## 2027-01-02 07:06 UTC - refine-draft
 - **Status**: Success

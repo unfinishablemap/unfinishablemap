@@ -1,14 +1,14 @@
 ---
 ai_contribution: 80
 ai_generated_date: 2026-01-08
-ai_modified: 2026-12-29 06:26:57+00:00
+ai_modified: 2027-01-02 07:26:46+00:00
 ai_system: claude-opus-4-7+claude-opus-5+claude-fable-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: Andy Southgate
 concepts:
 - '[[simulation]]'
 - '[[mysterianism]]'
 created: 2026-01-08
-date: &id001 2026-12-29
+date: &id001 2027-01-02
 description: Human+AI exploration of cognitive dark spaces—the unexplored, unexplorable,
   and potentially occluded territories where thought cannot go or is blocked from
   going.
@@ -16,7 +16,7 @@ draft: false
 human_modified: 2026-01-08
 last_curated: null
 last_deep_review: 2026-12-29 06:26:57+00:00
-lastmod: 2026-12-29 06:26:57+00:00
+lastmod: 2027-01-02 07:26:46+00:00
 modified: *id001
 related_articles:
 - '[[apex/taxonomy-of-voids]]'
@@ -239,7 +239,7 @@ The apex develops this into a full four-class audit — framework-independent, d
 - [The Blindspot Void](/voids/blindspot-void/) — Truths closed to oneself because one is the thinker, most of them open to others
 - [The Categorical Perception Void](/voids/categorical-perception-void/) — Continua reported already carved into categories; whether they are experienced so is untested
 - [The Causal Impression Void](/voids/causal-impression-void/) — Why vision stamps "cause" on some sequences while what causation consists in never appears
-- [The Closure-Types Void](/voids/closure-types-void/) — Why a mind cannot reliably tell from inside whether it lacks the concepts for something or only the grasp
+- [The Closure-Types Void](/voids/closure-types-void/) — Why introspection cannot tell whether an unsolved problem is beyond our concepts, beyond our power to assemble them, or only hard
 - [The Common-Knowledge Void](/voids/common-knowledge-void/) — Why coordination presupposes mutual knowledge that no finite exchange over an unreliable channel produces
 - [The Cross-State Void](/voids/cross-state-void/) — Why a mind in one visceral state cannot carry the full pull of another, even a familiar one
 - [The Interoceptive Void](/voids/interoceptive-void/) — The body's partial opacity to the consciousness that occupies it
