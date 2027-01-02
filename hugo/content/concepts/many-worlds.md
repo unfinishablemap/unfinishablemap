@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-19
-ai_modified: 2027-01-02 06:06:52+00:00
+ai_modified: 2027-01-02 07:06:57+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-opus-5-6
 author: null
 concepts:
@@ -26,7 +26,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-08-20 21:12:00+00:00
-lastmod: 2027-01-02 06:06:52+00:00
+lastmod: 2027-01-02 07:06:57+00:00
 modified: *id001
 related_articles:
 - '[[one-world-wager]]'
@@ -119,13 +119,13 @@ The answer usually invokes decoherence: environmental interaction selects a "poi
 
 ### 5. Consciousness Remains Unexplained
 
-The deepest problem: MWI explains why measurement *appears* to collapse the wave function ([decoherence](/concepts/decoherence/) hides other branches from us) but doesn't explain why there is conscious experience at all.
+MWI explains why measurement *appears* to collapse the wave function ([decoherence](/concepts/decoherence/) hides other branches from us) but doesn't explain why there is conscious experience at all.
 
 Every interpretation faces the [hard problem](/topics/hard-problem-of-consciousness/). But interpretations that give consciousness a role—selecting outcomes, modulating collapse, participating in the physics—at least connect the existence of consciousness to the physics. MWI provides no such connection.
 
-Why do branches contain conscious observers rather than philosophical zombies? The wave function evolves unitarily; nothing in that evolution distinguishes conscious from unconscious processes. MWI is consistent with consciousness but doesn't explain it.
+Why do branches contain conscious observers rather than philosophical zombies? The wave function evolves unitarily; nothing in that evolution distinguishes conscious from unconscious processes. MWI is consistent with consciousness but doesn't explain it, and collapse theories don't either, so this is no separate argument against MWI.
 
-**For the Map**: The framework holds that consciousness participates in determining physical outcomes ([Bidirectional Interaction](/tenets/#bidirectional-interaction)). MWI explicitly denies this—consciousness plays no role in the physics; all outcomes occur regardless. This incompatibility is a cost; Tenet 4 rests on the indexical objection.
+**For the Map**: The framework holds that consciousness participates in determining physical outcomes ([Bidirectional Interaction](/tenets/#bidirectional-interaction)). MWI leaves it no outcome to determine. This incompatibility is a cost; Tenet 4 rests on the indexical objection.
 
 ## The Illusionist Challenge
 

@@ -4,7 +4,7 @@ description: "Survey of quantum interpretations and their consciousness implicat
 created: 2026-01-17
 modified: 2027-01-02
 human_modified: null
-ai_modified: 2027-01-02T06:06:52+00:00
+ai_modified: 2027-01-02T07:06:57+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -45,7 +45,7 @@ last_deep_review: 2026-07-18T23:27:42+00:00
 
 Quantum mechanics is our best physical theory, yet physicists fundamentally disagree about what it means—a 2025 Nature survey found no interpretation commands majority support. Different interpretations have radically different implications for whether consciousness plays any role in physics.
 
-The Unfinishable Map rejects the [[concepts/many-worlds|Many-Worlds Interpretation]] (MWI) on five grounds. The load-bearing one is the indexical identity problem—why am *I* on this branch rather than any other?—joined by the probability problem, the preferred-basis problem, and MWI's failure to explain why consciousness exists at all. Ontological extravagance is the fifth and the weakest: [[tenets#^occams-limits|Tenet 5]] bars the Map from invoking parsimony against many-worlds while disarming parsimony arguments against dualism, so extravagance stands as a registered cost rather than a refutation. What are the alternatives, and which best aligns with the framework that consciousness participates in physical reality?
+The Unfinishable Map rejects the [[concepts/many-worlds|Many-Worlds Interpretation]] (MWI) as a commitment, and gives two arguments that bear on its branch-egalitarian forms: the indexical identity problem (why am *I* on this branch rather than any other?) and the probability problem. The preferred-basis problem and ontological extravagance are registered costs. [[tenets#^occams-limits|Tenet 5]] bars the Map from invoking parsimony against many-worlds while disarming parsimony arguments against dualism, so extravagance refutes nothing. What are the alternatives, and which best aligns with the framework that consciousness participates in physical reality?
 
 ## The Measurement Problem
 
@@ -105,7 +105,7 @@ These interpretations take seriously the [[time-symmetric-physics|time-symmetry 
 
 ## How Interpretations Handle Probability
 
-Each interpretation must account for the Born rule. The [[born-rule-and-the-consciousness-interface|interpretation-invariance of the Born rule]] across all seven major frameworks confirms that no interpretation derives it from non-probabilistic, observer-independent premises—a pattern the Map reads as evidence that the rule encodes the consciousness-physics interface. See [[quantum-probability-consciousness]] for depth; [[probability-problem-in-many-worlds]] covers the circularity objections facing MWI's decision-theoretic, self-locating, and envariance recoveries.
+Each interpretation must account for the Born rule. The [[born-rule-and-the-consciousness-interface|interpretation-invariance of the Born rule]] across all seven major frameworks suggests that no interpretation derives it from non-probabilistic, observer-independent premises without contested assumptions—a pattern compatible with the rule marking a consciousness-physics interface, but no evidence that it does. See [[quantum-probability-consciousness]] for depth; [[probability-problem-in-many-worlds]] covers the circularity objections facing MWI's decision-theoretic, self-locating, and envariance recoveries.
 
 The Map proposes that Born probabilities describe the objective structure of the consciousness-quantum interface—neither purely subjective beliefs (QBism) nor features independent of consciousness (standard views). Probability reflects the conditions under which consciousness actualises one possibility among many.
 
@@ -115,7 +115,7 @@ The Map proposes that Born probabilities describe the objective structure of the
 |---------------|-----------|----------------|-------------------|----------------|
 | Copenhagen | Yes (undefined) | No | Possible but unclear | Moderate |
 | Bohmian | No | Yes | None | Low |
-| MWI | No (global) | Yes | None (all outcomes occur) | **Rejected** (five arguments) |
+| MWI | No (global) | Yes | None (all outcomes occur) | **Rejected** (by commitment, with two arguments) |
 | QBism | Epistemic only | N/A | Agent-centered but anti-realist | **Low** |
 | Relational QM | Relational | No | **None** (observer = any physical system) | **Low** |
 | **Transactional/TSVF** | Via transaction | No | **Atemporal selection** | **High** (conceptual fit; fallback) |
@@ -128,7 +128,7 @@ The Map's preferred candidate is [[forward-in-time-conscious-selection|forward-i
 
 ## Why the Map Rejects MWI
 
-The [[concepts/many-worlds]] article presents five arguments; see also [[many-worlds-argument]] for formal structure.
+The [[concepts/many-worlds]] article weighs five objections, of which two carry the case; see also [[many-worlds-argument]] for formal structure.
 
 ### Engaging self-locating uncertainty
 
@@ -140,7 +140,7 @@ The deepest conflict remains: MWI provides no role for consciousness in physics.
 
 ## Implications for the Map's Framework
 
-The open landscape (see [[qm-interpretations-beyond-many-worlds]] for per-interpretation compatibility analysis) leaves the question not whether physics rules out consciousness-participation (it doesn't) but which interpretation best explains both quantum phenomena and consciousness. The [[what-consciousness-tells-us-about-physics|reverse inference]] develops this: if consciousness genuinely selects among quantum possibilities, quantum mechanics is structurally partial—complete about possibilities, silent about actuality. Interpretations that give consciousness no special role (Bohmian, MWI) or treat it as epistemic (QBism) don't explain why it exists; the Map takes consciousness as explanatory target.
+The open landscape (see [[qm-interpretations-beyond-many-worlds]] for per-interpretation compatibility analysis) leaves the question not whether physics rules out consciousness-participation (it doesn't) but which interpretation best explains both quantum phenomena and consciousness. The [[what-consciousness-tells-us-about-physics|reverse inference]] develops this: if consciousness genuinely selects among quantum possibilities, quantum mechanics is structurally partial—complete about possibilities, silent about actuality. Bohmian mechanics and MWI give consciousness no outcome-selecting role. No interpretation, collapse theories included, explains why consciousness exists.
 
 ## The Illusionist Challenge
 
@@ -182,7 +182,7 @@ The choice of quantum interpretation bears directly on all five [[tenets]]:
 
 **[[tenets#^minimal-quantum-interaction|Minimal Quantum Interaction]]**: If consciousness affects physics, it does so minimally—at quantum indeterminacies. Time-symmetric interpretations are especially congenial: consciousness selects which transaction completes—minimal intervention that determines outcomes.
 
-**[[tenets#^no-many-worlds|No Many Worlds]]**: The core concern: MWI cannot explain why *this* branch is mine. The [[haecceity|haecceitistic]] question—why am I this one?—is meaningful on collapse interpretations and meaningless on MWI.
+**[[tenets#^no-many-worlds|No Many Worlds]]**: The core concern: MWI leaves open why *this* branch is mine. The [[haecceity|haecceitistic]] question—why am I this one?—is one the Map takes as meaningful; an Everettian can consistently call it ill-formed.
 
 **[[tenets#^occams-limits|Occam's Razor Has Limits]]**: MWI's "parsimony" values law-simplicity over entity-parsimony. The interpretive landscape's openness (no majority view in 2025) suggests physics hasn't settled what "simple" means here.
 

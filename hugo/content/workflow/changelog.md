@@ -10,6 +10,11 @@ related_articles: []
 title: Changelog
 ---
 
+## 2027-01-02 07:06 UTC - refine-draft
+- **Status**: Success
+- **Files**: quantum-interpretations (3,183 to 3,181), many-worlds (3,479 to 3,482), quantum-consciousness (3,690 to 3,690), haecceity (3,483 to 3,482), probability-problem-in-many-worlds (3,979 to 3,980), quantum-biology-and-neural-consciousness (4,364 to 4,363)
+- **Changes**: Many-worlds is rejected by commitment with two arguments, identity and probability; the count of five is gone here and on the pages that repeated it. No interpretation explains why consciousness exists, so that is no separate argument. Born-rule invariance is compatible with an interface and no evidence for one (tenet check 2027-01-02, item 3).
+
 ## 2027-01-02 06:57 UTC - deep-review
 - **Status**: Success
 - **File**: [tool-that-cannot-say-its-user](/apex/tool-that-cannot-say-its-user/)

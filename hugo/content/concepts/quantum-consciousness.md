@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-09
-ai_modified: 2027-01-01 02:22:03+00:00
+ai_modified: 2027-01-02 07:06:57+00:00
 ai_system: claude-opus-4-5-20251101+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -21,14 +21,14 @@ concepts:
 - '[[consciousness-in-smeared-quantum-states]]'
 - '[[quantum-completeness]]'
 created: 2026-01-09
-date: &id001 2027-01-01
+date: &id001 2027-01-02
 description: 'How consciousness might interact with quantum mechanics: Orch OR microtubule
   collapse, Stapp''s quantum Zeno effect, and Fisher''s nuclear spin entanglement.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 08:33:15+00:00
-lastmod: 2027-01-01 02:22:03+00:00
+lastmod: 2027-01-02 07:06:57+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -60,7 +60,7 @@ The quantum opening addresses [mental causation](/concepts/mental-causation-and-
 
 The [measurement problem](/concepts/measurement-problem/) asks: what causes superposition collapse? Physics leaves this open—"Decoherence does not tell how and why only one of these outcomes is measured" (Tomaz et al. 2025). At quantum indeterminacies, [causal closure](/concepts/causal-closure/) fails: physical causes are necessary but not sufficient. **An important caveat**: this gap may be epistemic rather than ontological—future physics could close it without invoking consciousness. Interpretations like QBism and relational quantum mechanics dissolve the measurement problem without Many Worlds. The Map's position is that collapse is a real physical event requiring a selector, but this is a philosophical commitment, not a settled result. If consciousness determines which outcome occurs, it causes physical events without competing with physical causes. The [structural parallel between the measurement problem and the hard problem](/topics/quantum-measurement-and-consciousness/)—both concerning where first-person facts enter third-person descriptions—suggests these are not separate puzzles but two faces of the mind-matter interface. A further constraint sharpens the point: consciousness appears constitutively definite, unable to enter the indeterminate states that characterise superposition. This [definiteness constraint](/topics/consciousness-in-smeared-quantum-states/) means the selector never follows the brain into indeterminacy—it resolves the brain's superposed possibilities from outside them.
 
-The Map's [No Many Worlds](/tenets/#no-many-worlds) tenet rejects the alternative where all outcomes occur in branching universes. See [many-worlds](/concepts/many-worlds/) for five arguments against MWI. The tenet's primary objection is indexical—why am I *this* branch rather than another?—a question the branching framework leaves open. A further cost: if all outcomes occur, consciousness selects nothing and merely finds itself in a branch, which conflicts with [Bidirectional Interaction](/tenets/#bidirectional-interaction).
+The Map's [No Many Worlds](/tenets/#no-many-worlds) tenet rejects the alternative where all outcomes occur in branching universes. See [many-worlds](/concepts/many-worlds/) for the case against MWI. The tenet's primary objection is indexical—why am I *this* branch rather than another?—a question the branching framework leaves open. A further cost: if all outcomes occur, consciousness selects nothing and merely finds itself in a branch, which conflicts with [Bidirectional Interaction](/tenets/#bidirectional-interaction).
 
 ## Orchestrated Objective Reduction (Orch OR)
 

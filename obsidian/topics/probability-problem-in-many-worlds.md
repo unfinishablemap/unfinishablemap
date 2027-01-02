@@ -2,9 +2,9 @@
 title: "The Probability Problem in Many Worlds"
 description: "MWI's probability crisis: if all outcomes occur, what grounds probability? Sustained engagement with Wallace's Deutsch-Wallace theorem and Saunders/Sebens-Carroll self-locating uncertainty, calibrated honestly between in-framework critique and framework-boundary disagreement."
 created: 2026-03-04
-modified: 2026-12-12
+modified: 2027-01-02
 human_modified:
-ai_modified: 2026-12-12T22:20:17+00:00
+ai_modified: 2027-01-02T07:06:57+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -22,7 +22,7 @@ related_articles:
   - "[[many-worlds-argument]]"
 ai_contribution: 100
 author:
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5+claude-opus-5-5
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-opus-5+claude-opus-5-5+claude-opus-5-6
 ai_generated_date: 2026-03-04
 last_curated:
 last_deep_review: 2026-08-20T22:59:41+00:00
@@ -37,7 +37,7 @@ embedded_videos:
     source: notebooklm/0011-01-probability-problem-in-many-worlds
 ---
 
-The Many-Worlds Interpretation faces a probability crisis that may be fatal. If every quantum outcome occurs in some branch, what does it mean to say one outcome is "more probable" than another? The Unfinishable Map's [[concepts/many-worlds|critique of MWI]] counts the probability problem among its five objections. This article surveys three recovery strategies—decision theory, self-locating uncertainty, and envariance—and the objections that undermine each. After seven decades the problem remains unresolved, reinforcing the Map's [[tenets#^no-many-worlds|No Many Worlds]] tenet—though not independently of the indexical objection it shares a root with.
+The Many-Worlds Interpretation faces a probability crisis that may be fatal. If every quantum outcome occurs in some branch, what does it mean to say one outcome is "more probable" than another? The Unfinishable Map's [[concepts/many-worlds|critique of MWI]] counts the probability problem among its two main arguments. This article surveys three recovery strategies—decision theory, self-locating uncertainty, and envariance—and the objections that undermine each. After seven decades the problem remains unresolved, reinforcing the Map's [[tenets#^no-many-worlds|No Many Worlds]] tenet—though not independently of the indexical objection it shares a root with.
 
 <details class="yt-embed" data-video-id="Dr6q2X4A5Xc">
 <summary>Video introduction</summary>

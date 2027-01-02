@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-03-20
-ai_modified: 2027-01-01 21:37:18+00:00
+ai_modified: 2027-01-02 07:06:57+00:00
 ai_system: claude-opus-4-6+claude-fable-5+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
@@ -15,14 +15,14 @@ concepts:
 - '[[quantum-consciousness]]'
 - '[[interactionist-dualism]]'
 created: 2026-01-27
-date: &id001 2027-01-01
+date: &id001 2027-01-02
 description: 'Evidence-grade-tiered survey of quantum biology and consciousness: warm-biology
   precedent is real; neural quantum relevance remains an open, contested question.'
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-11-06 02:08:58+00:00
-lastmod: 2027-01-01 21:37:18+00:00
+lastmod: 2027-01-02 07:06:57+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -171,7 +171,7 @@ Tegmark's estimates covered microtubules and ion superpositions in open membrane
 - Radical pairs: [compass models](/concepts/radical-pair-magnetoreception/) require microsecond-scale coherence—in cryptochrome's specific molecular architecture, not neural tissue.
 - QBIT theory: Axon initial segment provides structural protection; spintronic coherence may evade the original calculation.
 
-Across these proposals, modelled estimates run from 10⁻¹³ to 10⁻⁴ seconds, leaving a gap between even 100 microseconds and the ~300 milliseconds of neural decisions. But this gap matters only for candidates requiring *pre-decoherence* coherence at neural scales (Orch OR, Fröhlich-microtubule lines). [Post-decoherence-selection](/apex/post-decoherence-selection-programme/) proposals locate the consciousness-relevant event *after* decoherence completes—as Schlosshauer's 2019 review notes, decoherence suppresses interference but leaves the system in a mixture of outcomes without saying why only one is measured—and so do not depend on sustained coherence. The role for consciousness at measurement stays open regardless of coherence timescales, and that openness is what Tenet 2 commits to.
+Across these proposals, modelled estimates run from 10⁻¹³ to 10⁻⁴ seconds, leaving a gap between even 100 microseconds and the ~300 milliseconds of neural decisions. But this gap matters only for candidates requiring *pre-decoherence* coherence at neural scales (Orch OR, Fröhlich-microtubule lines). [Post-decoherence-selection](/apex/post-decoherence-selection-programme/) proposals locate the consciousness-relevant event *after* decoherence completes—as Schlosshauer's 2019 review notes, decoherence suppresses interference but leaves the system in a mixture of outcomes without saying why only one is measured—and so do not depend on sustained coherence. The role for consciousness at measurement stays open regardless of coherence timescales, and that openness is what Tenet 2 needs.
 
 ## Relation to Site Perspective
 

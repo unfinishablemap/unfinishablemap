@@ -2,9 +2,9 @@
 title: "Quantum Consciousness Mechanisms"
 description: "How consciousness might interact with quantum mechanics: Orch OR microtubule collapse, Stapp's quantum Zeno effect, and Fisher's nuclear spin entanglement."
 created: 2026-01-09
-modified: 2027-01-01
+modified: 2027-01-02
 human_modified: null
-ai_modified: 2027-01-01T02:22:03+00:00
+ai_modified: 2027-01-02T07:06:57+00:00
 draft: false
 topics:
   - "[[hard-problem-of-consciousness]]"
@@ -57,7 +57,7 @@ The quantum opening addresses [[mental-causation-and-downward-causation|mental c
 
 The [[measurement-problem|measurement problem]] asks: what causes superposition collapse? Physics leaves this open—"Decoherence does not tell how and why only one of these outcomes is measured" (Tomaz et al. 2025). At quantum indeterminacies, [[causal-closure|causal closure]] fails: physical causes are necessary but not sufficient. **An important caveat**: this gap may be epistemic rather than ontological—future physics could close it without invoking consciousness. Interpretations like QBism and relational quantum mechanics dissolve the measurement problem without Many Worlds. The Map's position is that collapse is a real physical event requiring a selector, but this is a philosophical commitment, not a settled result. If consciousness determines which outcome occurs, it causes physical events without competing with physical causes. The [[quantum-measurement-and-consciousness|structural parallel between the measurement problem and the hard problem]]—both concerning where first-person facts enter third-person descriptions—suggests these are not separate puzzles but two faces of the mind-matter interface. A further constraint sharpens the point: consciousness appears constitutively definite, unable to enter the indeterminate states that characterise superposition. This [[consciousness-in-smeared-quantum-states|definiteness constraint]] means the selector never follows the brain into indeterminacy—it resolves the brain's superposed possibilities from outside them.
 
-The Map's [[tenets#^no-many-worlds|No Many Worlds]] tenet rejects the alternative where all outcomes occur in branching universes. See [[concepts/many-worlds]] for five arguments against MWI. The tenet's primary objection is indexical—why am I *this* branch rather than another?—a question the branching framework leaves open. A further cost: if all outcomes occur, consciousness selects nothing and merely finds itself in a branch, which conflicts with [[tenets#^bidirectional-interaction|Bidirectional Interaction]].
+The Map's [[tenets#^no-many-worlds|No Many Worlds]] tenet rejects the alternative where all outcomes occur in branching universes. See [[concepts/many-worlds]] for the case against MWI. The tenet's primary objection is indexical—why am I *this* branch rather than another?—a question the branching framework leaves open. A further cost: if all outcomes occur, consciousness selects nothing and merely finds itself in a branch, which conflicts with [[tenets#^bidirectional-interaction|Bidirectional Interaction]].
 
 ## Orchestrated Objective Reduction (Orch OR)
 

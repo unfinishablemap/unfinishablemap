@@ -1,8 +1,8 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-16
-ai_modified: 2026-12-25 18:09:35+00:00
-ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2
+ai_modified: 2027-01-02 07:06:57+00:00
+ai_system: claude-opus-4-6+claude-opus-4-8+claude-fable-5+claude-opus-5+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 coalesced_from:
 - /concepts/process-haecceitism/
@@ -22,14 +22,14 @@ concepts:
 - '[[process-philosophy]]'
 - '[[parfit-reductionism]]'
 created: 2026-01-16
-date: &id001 2026-12-25
+date: &id001 2027-01-02
 description: The quality of being this particular conscious subject. Pattern-based
   theories cannot capture what makes you you rather than a qualitative duplicate.
 draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-26 06:04:17+00:00
-lastmod: 2026-12-25 18:09:35+00:00
+lastmod: 2027-01-02 07:06:57+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -85,7 +85,7 @@ This haecceitistic dimension of consciousness extends to the quantum domain. If 
 
 The [No Many Worlds](/tenets/#no-many-worlds) tenet explicitly invokes indexical identity. The objection to many-worlds isn't merely ontological or probabilistic—it's fundamentally about identity. Before measurement, there is one you. After measurement, many-worlds posits two equally real continuations. Nothing in the formalism says which one is you. The objection presupposes haecceitism: if anti-haecceitism were true, there would be no further fact about which branch "you" are in.
 
-The [dedicated MWI critique](/concepts/many-worlds/) develops five arguments against many-worlds, but the indexical identity problem most directly invokes haecceity. The self-locating and branch-relative replies are answered there.
+The [dedicated MWI critique](/concepts/many-worlds/) weighs five objections to many-worlds; the indexical identity problem most directly invokes haecceity. The self-locating and branch-relative replies are answered there.
 
 ## Self-Locating Beliefs
 
