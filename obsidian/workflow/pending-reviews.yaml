@@ -526,3 +526,55 @@
   subject_articles:
   - topics/event-causal-libertarianism.md
   subject_source: reuse:pending-reviews:outer-review-2027-01-01-chatgpt-6-3-astra-extra-high.md
+- service: chatgpt
+  conversation_url: https://chatgpt.com/g/g-p-695a7d60af5481919d5c22ad7bcc1648-the-unfinishable-map/c/6b385bee-96a4-83ed-9d97-43b16b78f8ab
+  commissioned_at: '2027-01-02T02:08:12.303535+00:00'
+  prompt_summary: Hostile referee audit of closure-types-void
+  target_filename: outer-review-2027-01-02-chatgpt-6-3-astra-extra-high.md
+  status: pending
+  collect_attempts: 0
+  last_attempt_at: null
+  failure_reason: null
+  prompt_text: 'Act as a hostile pre-publication referee for a journal of philosophy
+    of mind and epistemology and review one article: https://unfinishablemap.org/voids/closure-types-void/
+    (site: https://unfinishablemap.org ; recent edits: https://unfinishablemap.org/workflow/changelog/
+    ). Open and read the live page first, then the linked pages its argument depends
+    on. If you cannot open the live page, say so in your first line, and do not present
+    search extracts or earlier audits as a reading of it. The article already says
+    that it adapts Vlerick and Boudry''s psychological closure, that they would dispute
+    its placing of the hard problem, that its sorting of cases is its own and provisional,
+    and that dualism gains no support; do not report these as ignored, but test how
+    well they are handled. Examine: (a) whether each author is represented accurately
+    against the original texts: McGinn (1989), including the definition of cognitive
+    closure and the quotations; Kriegel (2003) on understanding a problem and its
+    solution, with the use of Hamblin and Stahl; Demircioglu (2017); and Vlerick and
+    Boudry (2017), including the definitions, the claim that the two closures are
+    independent, and the quotations; (b) whether redefining psychological closure,
+    as a solution within reach of our concepts but not yet grasped, leaves it a kind
+    of closure at all, and whether the arguments credited to Kriegel and to Vlerick
+    and Boudry still apply to the redefined notion; (c) whether the central claim,
+    that no reliable procedure within a mind can tell which closure it faces, is argued
+    for or only asserted, whether it is consistent with the article''s own sorting
+    of cases into piles, its claim that psychological closure leaves traces, and its
+    claim that converging partial theories can diagnose it internally, and whether
+    it undermines itself; (d) whether the historical cases and the one-way error claim
+    support what is drawn from them, whether the features used to call the hard problem
+    plausibly representational do so, and whether an AI system could diagnose human
+    closure as suggested; (e) the strongest missing literature and objections (for
+    example Chomsky on problems and mysteries, Fodor, Dennett, Flanagan, Stoljar,
+    and later work on mysterianism and cognitive limits), steps that assume dualism,
+    claims beyond their evidence, and conflicts with linked pages. For each problem,
+    quote the exact sentence from the live page (never put a paraphrase in quotation
+    marks; if unsure of the wording, describe the passage and name its section), explain
+    the error, cite a source you actually opened with its DOI, say which sources you
+    opened, and mark anything you could not open. If fewer than five weaknesses survive
+    checking, say so rather than padding. Do not describe the site''s automation,
+    review pipeline or governance, and give no closing praise. End your report with
+    a list of concrete potential improvements to specific articles and to the site''s
+    methodology of argument and sourcing, ranked by importance, then a one-sentence
+    verdict on readiness for academic submission.'
+  subject_type: recent
+  subject_title: Audit closure-types-void
+  subject_articles:
+  - voids/closure-types-void.md
+  subject_source: fallback:recent-aged
