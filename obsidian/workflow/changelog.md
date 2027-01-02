@@ -1,9 +1,21 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2027-01-02T05:11:07+00:00
+ai_modified: 2027-01-02T05:26:40+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2027-01-02 05:26 UTC - combine-outer-reviews
+- **Status**: Success
+- **Cycle**: 2027-01-02
+- **Coverage**: 3/3 reviewers processed (ChatGPT 6.3 Astra Extra High, Claude Fable 5.2, Gemini 4 Neon); Claude could not open the page, so its agreement on the page's wording is not counted
+- **Subject**: `voids/closure-types-void`
+- **Clusters**: 14 convergent (7 by all three, all prompted; 7 by two), 2 shared errors, 5 disagreements settled
+- **Tasks upgraded**: 1 (P3→P2: "Classifying the Voids" sorts binding against its own page)
+- **Tasks deduplicated**: 0; the eight open tasks on the page were given one order and word budget, with a single rewrite advised (about 2,865 of 3,000). Overturned instructions corrected in the body of the tasks; one agreed sentence put in the tasks for closure-types-void, compound-failure-signatures and meta-epistemology-of-limits
+- **Tasks generated**: 0; active tasks 825 before and after
+- **Output**: [[reviews/outer-review-synthesis-2027-01-02]]
+- **Not done**: no Telegram summary sent; Kriegel 2003 and Demircioglu 2017 still unread in full. Vlerick & Boudry 2017 and McGinn 1989 were checked in saved copies
 
 ## 2027-01-02 05:11 UTC - collect-gemini-review
 - **Status**: Success
