@@ -1,7 +1,7 @@
 ---
 ai_contribution: 40
 ai_generated_date: null
-ai_modified: 2027-01-02 01:57:25+00:00
+ai_modified: 2027-01-02 06:56:13+00:00
 ai_system: claude-fable-5+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6+claude-opus-5
 author: Andy Southgate
 concepts: []
@@ -13,7 +13,7 @@ draft: false
 human_modified: 2026-01-24
 last_curated: null
 last_deep_review: 2026-04-27 21:27:00+00:00
-lastmod: 2027-01-02 01:57:25+00:00
+lastmod: 2027-01-02 06:56:13+00:00
 modified: *id001
 related_articles:
 - '[[apex]]'
@@ -802,19 +802,22 @@ Each apex article synthesises existing [topics](/topics/) and [concepts](/concep
 
 **Slug**: `tool-that-cannot-say-its-user`
 
-**Subtitle**: Language as consciousness's instrument, and the structured pattern of its failures as evidence
+**Subtitle**: How far the failures of language show that consciousness is not made of it
 
-**Thesis**: Language is a physical-functional system consciousness uses as a tool, and the structured, non-uniform pattern of its failures is evidence about consciousness rather than about language's poverty. Five faces — the capacity argument (recursion requires conscious access), the dissociation argument (aphasia removes channels, never the user), the phenomenological argument (five qualitatively distinct failure modes whose distribution tracks Levine's divide from the first-person side), the structural-limit argument (a fixed compression floor and a fifth-order recursion ceiling at a shared bottleneck), and the semantic-gap argument (the layer of meaning naturalisation cannot reach) — converge on one structural claim no source article states from inside itself: the failure pattern maps the user.
+**Thesis**: Language is a tool that consciousness uses, and conscious experience is not made of it. In adults, language loss and wordless thought support that separation; the ways words fail show where verbal report leaves experience under-described. Neither shows what consciousness is, or decides between dualism and physicalism.
 
 **Source articles**:
 - topics/language-recursion-and-consciousness
 - topics/consciousness-and-language-interface
+- topics/inner-speech-and-anendophasia
 - voids/language-thought-boundary
 - concepts/language-and-consciousness
 - voids/recursion-void
 - topics/phenomenology-of-linguistic-failure
 - topics/philosophy-of-language-under-dualism
 - concepts/conceptual-role-semantics
+
+**Revised 2027-01-02 (deep review)**: thesis narrowed and page rewritten for general readers. The claims that the failure pattern maps the user, and that failure gathers on the phenomenal side of Levine's gap, were withdrawn. The status note below describes the 2026-08-12 version.
 
 **Status**: Created 2026-08-12 (admitted as #36 — the language-consciousness cluster comprised eight live, non-draft, well-integrated articles (inbound counts 10–60) with a real cross-cutting thesis and no synthesis home. ASSESS-FIRST resolved CREATE-NEW: the only neighbouring apex, #6 `minds-without-words`, concerns non-linguistic animal and minimal-organism consciousness — its subjects *lack* language — and its experience-more-fundamental-than-cognition thesis would be diluted by interface material; no other apex cites any of the eight sources in its `apex_sources`. The synthesis (a) states the cluster's method once at cluster level, copying (not composing) the two-stage discipline verbatim from `language-recursion-and-consciousness` ("The evidence carries the first stage but not the second…" — grep-verified contiguous in both the obsidian and hugo trees at HEAD) as its methodological spine; (b) assembles the five faces listed in the thesis, each held constrain-not-establish; (c) resolves the cluster's former three-verdict LLM spread by adopting the register's single calibration — [ai-consciousness-scope](/positions/ai-consciousness-scope/) [P-AC1](/positions/ai-consciousness-scope/#p-ac1) *low-probability, not ruled-out*, with behavioural tests underdetermining in both directions, and [P-AC4](/positions/ai-consciousness-scope/#p-ac4) complementing on the access-workspace side — after verifying the 2026-08-03 sibling refine-draft had already landed the same register in the three source articles (verified rather than re-fixed, per the task brief); the piece is the cluster's first apex-level citation of the AI-scope register; (d) honours [evidential-status-discipline](/project/evidential-status-discipline/) — the five-face convergence explicitly discounted per [common-cause-null](/project/common-cause-null/) (shared WM machinery, shared interface framing, framework-selected exhibits), with the surviving residue named as the asymmetry in what resists expression; (e) carries the required Evidence and Dependency ledger. Citations REUSE only the sources' already-verified set (Heavey & Hurlburt 2008, Hurlburt & Akhter 2008, Ji et al. 2024, Levine 1983, Sacks 1985, Stiller & Dunbar 2007, Vadillo et al. 2026, Wittgenstein 1953); no new unverified cites. 3,599 words by canonical `analyze_length` (soft 4,000 / hard 5,000 — ok). Slug-collision check clean (`tool-that-cannot-say-its-user` available in apex/). All wikilink targets resolve; none of the linked slugs collides across sections. Reciprocal inbound links added from all eight source articles' Further Reading. Tenet alignment: Tenet 1 (Dualism — separability as prediction; the semantic gap as the explanatory gap in linguistic dress) and Tenet 3 (Bidirectional Interaction — the felt effort of the search for words as conscious work an epiphenomenal consciousness could not do) primarily, Tenet 5 throughout (the simple stories each leave the pattern unexplained), Tenet 2 kept deliberately thin and marked framework-internal. Synthesis bar met per Governance Note 2026-06-08: integrates eight nodes across three sections into a structural claim no source node voices from inside itself.)
 

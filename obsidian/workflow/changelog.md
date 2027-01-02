@@ -1,9 +1,17 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-01-05
-ai_modified: 2027-01-02T05:26:40+00:00
+ai_modified: 2027-01-02T06:57:19+00:00
 ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-opus-5-5+claude-fable-5-2+claude-opus-5-6
 ---
+
+## 2027-01-02 06:57 UTC - deep-review
+- **Status**: Success
+- **File**: [[apex/tool-that-cannot-say-its-user]]
+- **Word count**: 4,694 → 4,207
+- **Critical issues addressed**: 10
+- **Changes**: Rewritten for general readers and thesis narrowed. The page no longer says that the failures of language map the user or gather on the side of experience; it says that conscious experience is not made of language, and that the evidence does not decide between dualism and physicalism. Ceiling on nested thought regraded; Majid et al. 2018, Fedorenko & Varley 2016 and ten other sources added to the page; Kinderman 1998 and Redshaw 2024 removed. Entry in apex-articles updated.
+- **Output**: [[reviews/deep-review-2027-01-02-tool-that-cannot-say-its-user]]
 
 ## 2027-01-02 06:36 UTC - refine-draft
 - **Status**: Success
