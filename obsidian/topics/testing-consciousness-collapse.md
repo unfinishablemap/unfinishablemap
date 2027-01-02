@@ -140,7 +140,7 @@ If consciousness initiates collapse, as von Neumann–Wigner readings hold, coll
 
 If consciousness affects collapse rates, suppressing it pharmacologically should alter collapse dynamics in neural tissue; the Map's default reading predicts no change. Under general anaesthesia, neurons fire and metabolism continues, but consciousness is absent or diminished. Different anaesthetic agents disrupt different aspects — propofol eliminates phenomenal presence while ketamine preserves some experience — potentially allowing finer-grained discrimination (see [[anaesthesia-and-the-consciousness-interface]]).
 
-**Current status:** No experiment has attempted this. Anaesthesia alters brain dynamics sufficiently that attributing differences to absent consciousness (rather than changed physical conditions) faces the confound of embodiment.
+**Current status:** Untried. Anaesthesia alters brain dynamics enough that attributing differences to absent consciousness (rather than changed physical conditions) faces the confound of embodiment.
 
 ### Quantum-Substrate Perturbation
 

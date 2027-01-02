@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-19
-ai_modified: 2027-01-01 23:52:00+00:00
+ai_modified: 2027-01-02 06:36:48+00:00
 ai_system: claude-opus-4-6+claude-opus-5+claude-fable-5-1+claude-opus-5-5+claude-opus-5-6
 author: null
 coalesced_from:
@@ -22,7 +22,7 @@ concepts:
 - '[[consciousness-selecting-neural-patterns]]'
 - '[[post-decoherence-selection]]'
 created: 2026-02-19
-date: &id001 2027-01-01
+date: &id001 2027-01-02
 description: Can experiments distinguish consciousness-driven collapse from decoherence?
   Predictions fall into three tiers—collapse existence, consciousness-dependence,
   and logical constraints—with the consciousness-specific tier remaining the hardest
@@ -31,7 +31,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-25 14:16:42+00:00
-lastmod: 2027-01-01 23:52:00+00:00
+lastmod: 2027-01-02 06:36:48+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -143,9 +143,9 @@ If consciousness initiates collapse, as von Neumann–Wigner readings hold, coll
 
 ### Anaesthesia-Modulated Collapse Dynamics
 
-If consciousness participates in collapse, suppressing it pharmacologically should alter collapse dynamics in neural tissue. Under general anaesthesia, neurons fire and metabolism continues, but consciousness is absent or diminished. Different anaesthetic agents disrupt different aspects — propofol eliminates phenomenal presence while ketamine preserves some experience — potentially allowing finer-grained discrimination (see [anaesthesia-and-the-consciousness-interface](/topics/anaesthesia-and-the-consciousness-interface/)).
+If consciousness affects collapse rates, suppressing it pharmacologically should alter collapse dynamics in neural tissue; the Map's default reading predicts no change. Under general anaesthesia, neurons fire and metabolism continues, but consciousness is absent or diminished. Different anaesthetic agents disrupt different aspects — propofol eliminates phenomenal presence while ketamine preserves some experience — potentially allowing finer-grained discrimination (see [anaesthesia-and-the-consciousness-interface](/topics/anaesthesia-and-the-consciousness-interface/)).
 
-**Current status:** No experiment has attempted this. Anaesthesia alters brain dynamics sufficiently that attributing differences to absent consciousness (rather than changed physical conditions) faces the confound of embodiment.
+**Current status:** Untried. Anaesthesia alters brain dynamics enough that attributing differences to absent consciousness (rather than changed physical conditions) faces the confound of embodiment.
 
 ### Quantum-Substrate Perturbation
 
@@ -155,7 +155,7 @@ Neven et al. (2024) propose an inverse test: rather than checking whether consci
 
 ### Attention-Based Selection (Stapp)
 
-Stapp's [quantum Zeno](/concepts/quantum-zeno-effect/) approach proposes that conscious attention holds neural assemblies in specific quantum states through repeated observation. It aligns with the Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet — no energy injection, only outcome selection — but makes no quantitative prediction diverging from decoherence-only neuroscience. This may be a permanent limitation.
+Stapp's [quantum Zeno](/concepts/quantum-zeno-effect/) approach proposes that conscious attention holds neural assemblies in specific quantum states through repeated observation. It aligns with the Map's [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) tenet — no energy injection, only the choice and timing of observations — but makes no quantitative prediction diverging from decoherence-only neuroscience. This may be a permanent limitation.
 
 ### The Decoherence Timescale Objection
 
@@ -231,11 +231,11 @@ The persistent failure to design a clean consciousness-collapse experiment refle
 
 The minimality commitment is double-edged, and its two edges differ in kind. On the corridor reading the Map endorses, the *unconditioned aggregate* register carries no differential prediction: per-trial selection leaves the aggregate Born measure intact, so nothing there separates it from the chance baseline it is built to match — by construction, not by any sensitivity limit. Preservation binds only that marginal, leaving the consciousness-conditioned distributions free, so a deviation conditioned on intention, task or subject would test the endorsed corridor itself ([P-Q3](/positions/quantum-interface/#mechanism-debt)) — conditionally testable rather than untestable. The minimum-outside-corridor branch predicts a difference in the unconditioned register instead, where minimality does make the effect faint. Minimality also constrains which positive results the Map can claim — a large, dramatic consciousness-dependent effect would conflict with it as much as a null result would conflict with bidirectional interaction.
 
-**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Five pathways bear on this, mostly on its fallback reading: levitated nanoparticle experiments, the MAQRO mission, the Kremnizer-Ranchin Phi-dependent test, the Chalmers-McQueen Q-shape test, and Neven et al.'s (2024) quantum-substrate perturbation — the only proposed test probing the reverse direction (quantum → consciousness). The IIT-CSL programme provides the most direct consciousness-to-physics path because it predicts Φ-correlated collapse rates that no purely physical mechanism would produce.
+**[Bidirectional Interaction](/tenets/#bidirectional-interaction)**: Five pathways bear on this, mostly on its fallback reading: levitated nanoparticle experiments, the MAQRO mission, the Kremnizer-Ranchin Phi-dependent test, the Chalmers-McQueen Q-shape test, and Neven et al.'s (2024) quantum-substrate perturbation — the only proposed test probing the reverse direction (quantum → consciousness). The IIT-CSL programme provides the most direct consciousness-to-physics path because it predicts Φ-correlated collapse rates, though a physicalist could accept such a law.
 
-**[No Many Worlds](/tenets/#no-many-worlds)**: Load-bearing for this entire analysis — many-worlds dissolves the distinction by denying collapse occurs at all. Every prediction here presupposes collapse is real. Tier 3 shows no-collapse interpretations carry their own costs around indexical identity and probability, but the case against many-worlds rests on the [indexical arguments](/topics/indexical-identity-quantum-measurement/), not parsimony.
+**[No Many Worlds](/tenets/#no-many-worlds)**: This analysis depends on it: many-worlds dissolves the distinction by denying collapse occurs at all. Every prediction here presupposes collapse is real. No-collapse interpretations carry costs around [indexical identity](/topics/indexical-identity-quantum-measurement/) and probability, and the case against many-worlds rests on those, not parsimony.
 
-**[Occam's Razor Has Limits](/tenets/#occams-limits)**: Practical untestability is an epistemic cost, not a neutral feature. The absence of Tier 2 evidence *should* lower credence in consciousness-collapse — standard scientific methodology. The Map's response: the convergence strategy provides an alternative evidential pathway, and the difficulty of testing may reflect the same structural feature generating the hard problem. But if Tier 2 predictions prove untestable in principle, the epistemic cost compounds rather than stabilises.
+**[Occam's Razor Has Limits](/tenets/#occams-limits)**: Practical untestability is an epistemic cost. A clean null *should* lower credence in the readings that predict a rate shift; no such test has yet been run. The Map's response: the convergence strategy provides an alternative evidential pathway, and the difficulty of testing may reflect the same structural feature generating the hard problem. But if Tier 2 predictions prove untestable in principle, the epistemic cost compounds rather than stabilises.
 
 ## Further Reading
 

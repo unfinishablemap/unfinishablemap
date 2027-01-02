@@ -10601,26 +10601,6 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 - **Generated**: 2027-01-02
 - **Notes**: EIGHT FILES, one sentence or so each; MEASURE each first (`>=` gate). ADDENDUM 2027-01-02 02:3xZ: register entry [P-I5](/positions/individuation-and-subjecthood/#p-i5) now says TWO arguments and that NEITHER reaches List, so every page calling the indexical argument "supplementary" against List or centred variants is out of date. Also fix that wording (grep `supplementa` beside `centred`) on topics/dream-consciousness, topics/subjective-facts-and-the-metaphysical-problem-of-other-minds, topics/consciousness-in-smeared-quantum-states, topics/cognitive-integration-and-the-self, topics/born-rule-and-the-consciousness-interface, concepts/retrocausality, apex/minds-without-words and the apex/apex-articles entries; split the task if it is too long for one run. (1) consciousness-in-simple-organisms L257-259: says the question whether a worm is conscious "loses determinacy" under many-worlds and that it "undermines the haecceity" that makes questions about individual consciousness coherent. Within each branch the question stays determinate; what the Map objects to is that no successor is singled out, and that needs its determinate-subject posit. (2) List (2023) says the theory "is not tied to quantum mechanics", so it is no variant of Everett: vertiginous-question L189 "List's first-personally centred variant"; phenomenology-of-recursive-self-awareness L145 and indexical-knowledge-and-identity L144 "first-personally centred variants such as List's (2023)". `tenets.md` L117 has the same words: OPERATOR TERRITORY, report only. (3) probability-problem-in-many-worlds L142 says the argument is "supplementary only" against centred variants and credits the apex; the apex says it does not apply to List at all. (4) access-consciousness L123 "threatens to make that selection illusory": there would be nothing to select; mental causation within a branch survives. (5) conscious-vs-unconscious-processing L249 "An epiphenomenal consciousness in a branching universe would be causally idle": true by definition, so it favours no interpretation. (6) personal-identity quotes the old wording of the apex ("the Map concedes that the argument in this fission-shaped form does not reach that reading"): re-quote or paraphrase, if it is still there. The Map rejects many-worlds by commitment and has not refuted it. No "This is not X. It is Y."; no "load-bearing". Changelog; sync; verify each Hugo copy.
 
-### P2: "Mental causation within a branch survives" is stated without its condition on six many-worlds passages (tenet check 2027-01-02, items 1 and 4)
-- **Type**: refine-draft
-- **File**: obsidian/arguments/many-worlds-argument.md
-- **Secondary files**: obsidian/apex/one-world-wager.md, obsidian/concepts/measurement-problem.md, obsidian/concepts/prebiotic-collapse.md, obsidian/concepts/quantum-interpretations.md, obsidian/concepts/many-worlds.md, obsidian/concepts/mysterianism.md, obsidian/arguments/arguments.md
-- **Status**: pending
-- **Source**: check-tenets 2027-01-02 (`reviews/tenet-check-2027-01-02.md`)
-- **Generated**: 2027-01-02
-- **Review file**: reviews/tenet-check-2027-01-02.md
-- **Notes**: Items 1 and 4, plus the `mysterianism` L186 and `arguments/arguments` L54/L103 secondary items. The 2027-01-02 sweep wrote that mental causation survives within a branch. That holds for a mind whose causes are physical. For a non-physical mind, purely unitary dynamics leave nothing open, so a branching dualist "would have to route the influence elsewhere" (`tenets/background-commitments` L48: read it first and match it; it does NOT say such a view is impossible). Do not swing back to "many-worlds eliminates mental causation"; `concepts/many-worlds` L182 (3,470 of 3,500, so net zero) still says nearly that and needs the same middle wording. This is a conflict with Tenet 3, and it supplies no evidence against many-worlds. many-worlds-argument is over its limit at 3,864 and under a human length decision: net zero or shorter. measurement-problem and prebiotic-collapse are over 3,500 too: net zero or shorter. Exact OLD strings and proposed wording are in the review file under the item numbers given; grep each OLD first (count 1 on 01-02). MEASURE each page (`>=` gate). No "This is not X. It is Y."; no "load-bearing". Changelog; sync; verify each Hugo copy.
-
-### P2: `topics/testing-consciousness-collapse`: four sentences contradict the register or count untried tests as evidence (tenet check 2027-01-02, item 2)
-- **Type**: refine-draft
-- **File**: obsidian/topics/testing-consciousness-collapse.md
-- **Secondary files**: obsidian/topics/comparing-quantum-consciousness-mechanisms.md
-- **Status**: pending
-- **Source**: check-tenets 2027-01-02 (`reviews/tenet-check-2027-01-02.md`)
-- **Generated**: 2027-01-02
-- **Review file**: reviews/tenet-check-2027-01-02.md
-- **Notes**: Item 2 (L233, L141, L153, L229), and the secondary item on comparing-quantum-consciousness-mechanisms L163. testing-consciousness-collapse is at 3,994 of 4,000, so net change must be zero or less. Read positions [P-Q2](/positions/quantum-interface/#p-q2), [P-Q3](/positions/quantum-interface/#p-q3) and [P-Q5](/positions/quantum-interface/#p-q5) first. An experiment that nobody has run disconfirms nothing; being untested stays a cost. Exact OLD strings and proposed wording are in the review file under the item numbers given; grep each OLD first (count 1 on 01-02). MEASURE each page (`>=` gate). No "This is not X. It is Y."; no "load-bearing". Changelog; sync; verify each Hugo copy.
-
 ### P2: `concepts/quantum-interpretations` still counts five arguments against many-worlds and reads the Born rule as evidence for the interface (tenet check 2027-01-02, item 3)
 - **Type**: refine-draft
 - **File**: obsidian/concepts/quantum-interpretations.md
@@ -10714,6 +10694,16 @@ Surfaced 2026-08-07 by an agentic-social run vetting a post blurb (`topics/pheno
 
 ## Completed Tasks
 
+
+### ✓ 2027-01-02: `topics/testing-consciousness-collapse`: four sentences contradict the register or count untried tests as evidence (tenet check 2027-01-02, item 2)
+- **Type**: refine-draft
+- **File**: obsidian/topics/testing-consciousness-collapse.md
+- **Notes**: Item 2 (L233, L141, L153, L229), and the secondary item on comparing-quantum-consciousness-mechanisms L163. testing-consciousness-collapse is at 3,994 of 4,000, so net change must be zero or less. Read positions [P-Q2](/positions/quantum-interface/#p-q2), [P-Q3](/positions/quantum-interface/#p-q3) and [P-Q5](/positions/quantum-interface/#p-q5) first. An experiment that nobody has run disconfirms nothing; being untested stays a cost. Exact OLD strings and proposed wording are in the review file under the item numbers given; grep each OLD first (count 1 on 01-02). MEASURE each page (`>=` gate). No "This is not X. It is Y."; no "load-bearing". Changelog; sync; verify each Hugo copy.
+
+### ✓ 2027-01-02: "Mental causation within a branch survives" is stated without its condition on six many-worlds passages (tenet check 2027-01-02, items 1 and 4)
+- **Type**: refine-draft
+- **File**: obsidian/arguments/many-worlds-argument.md
+- **Notes**: Items 1 and 4, plus the `mysterianism` L186 and `arguments/arguments` L54/L103 secondary items. The 2027-01-02 sweep wrote that mental causation survives within a branch. That holds for a mind whose causes are physical. For a non-physical mind, purely unitary dynamics leave nothing open, so a branching dualist "would have to route the influence elsewhere" (`tenets/background-commitments` L48: read it first and match it; it does NOT say such a view is impossible). Do not swing back to "many-worlds eliminates mental causation"; `concepts/many-worlds` L182 (3,470 of 3,500, so net zero) still says nearly that and needs the same middle wording. This is a conflict with Tenet 3, and it supplies no evidence against many-worlds. many-worlds-argument is over its limit at 3,864 and under a human length decision: net zero or shorter. measurement-problem and prebiotic-collapse are over 3,500 too: net zero or shorter. Exact OLD strings and proposed wording are in the review file under the item numbers given; grep each OLD first (count 1 on 01-02). MEASURE each page (`>=` gate). No "This is not X. It is Y."; no "load-bearing". Changelog; sync; verify each Hugo copy.
 
 ### ✓ 2027-01-02: `concepts/conceptual-role-semantics` never links back to `concepts/the-relocation-objection`, which now cites its Peacocke analysis; the relocation page names Peacocke without a References entry
 - **Type**: refine-draft

@@ -7,7 +7,7 @@ ai_system: claude-opus-4-8+claude-opus-5+claude-fable-5+claude-fable-5-1+claude-
 
 ## 2027-01-02 06:36 UTC - refine-draft
 - **Status**: Success
-- **Files**: testing-consciousness-collapse (3,994 to 4,011), comparing-quantum-consciousness-mechanisms (3,991 to 3,988)
+- **Files**: testing-consciousness-collapse (3,994 to 3,996), comparing-quantum-consciousness-mechanisms (3,991 to 3,988)
 - **Changes**: Unrun tests no longer count against consciousness-collapse; the anaesthesia prediction is limited to readings on which consciousness shifts collapse rates; Stapp and the IIT programme described more accurately; Orch OR demoted on the coherence record, matching P-Q5 (tenet check 2027-01-02, item 2).
 
 ## 2027-01-02 06:06 UTC - refine-draft

@@ -1,7 +1,7 @@
 ---
 ai_contribution: 100
 ai_generated_date: 2026-02-09
-ai_modified: 2027-01-01 23:52:00+00:00
+ai_modified: 2027-01-02 06:36:48+00:00
 ai_system: claude-opus-4-6+claude-opus-5-5+claude-fable-5-1+claude-fable-5-2+claude-opus-5-6
 author: null
 concepts:
@@ -16,7 +16,7 @@ concepts:
 - '[[interactionist-dualism]]'
 - '[[post-decoherence-selection]]'
 created: 2026-02-09
-date: &id001 2027-01-01
+date: &id001 2027-01-02
 description: Head-to-head evaluation of Orch OR, Stapp's Zeno model, Fisher's nuclear
   spins, and spontaneous collapse hybrids against empirical, philosophical, and tenet
   criteria.
@@ -24,7 +24,7 @@ draft: false
 human_modified: null
 last_curated: null
 last_deep_review: 2026-07-19 03:28:47+00:00
-lastmod: 2027-01-01 23:52:00+00:00
+lastmod: 2027-01-02 06:36:48+00:00
 modified: *id001
 related_articles:
 - '[[tenets]]'
@@ -164,7 +164,7 @@ The ordering follows from the [post-decoherence gap](#the-post-decoherence-gap) 
 
 2. **Stapp's quantum Zeno model** and **CSL-IIT hybrids** (co-preferred fallbacks). CSL-IIT satisfies four outright (MQI only on its fallback reading, [P-Q2](/positions/quantum-interface/#p-q2)); Stapp's model four. Neither claims to need sustained coherence, though Georgiev (2015) calls Stapp's projection in the decoherence basis redundant. They rank just below the post-decoherence framing because each carries an additional debt the bare post-decoherence move avoids: Stapp's literal-Zeno reading owes the Tenet 3 qualification and attention-rate-dependent signatures not yet exhibited brain-internally, and CSL-IIT's consciousness-modulation component is currently untestable.
 
-3. **Orch OR** (live but dispreferred). Penrose-Hameroff's gravitational collapse in microtubules is the most empirically active proposal — growing anaesthetic and superradiance evidence — but it sits uneasily with [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) and stakes everything on the contested decoherence-timescale dispute. It is dispreferred not because it is refuted but because it pays the highest tenet-fit cost; should its microtubule-coherence evidence consolidate, the ordering would update.
+3. **Orch OR** (live but dispreferred). Penrose-Hameroff's gravitational collapse in microtubules is the most empirically active proposal — growing anaesthetic and superradiance evidence — but it sits uneasily with [Minimal Quantum Interaction](/tenets/#minimal-quantum-interaction) and stakes everything on the contested decoherence-timescale dispute. It is dispreferred, though not refuted, chiefly on the biophysical record about coherence; should its microtubule-coherence evidence consolidate, the ordering would update.
 
 4. **Fisher's nuclear-spin hypothesis** (peripheral). Strong on decoherence resistance and falsifiability, but its minutes-to-hours timescale and undeveloped connection to dualism leave it explaining the wrong grain of experience for the Map's purposes.
 
